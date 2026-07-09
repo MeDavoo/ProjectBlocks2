@@ -273,7 +273,8 @@ public class PlayerController : MonoBehaviour
 
         _onWall = !_grounded &&
           _frameVelocity.y < 0f &&
-          (wallLeft || wallRight);
+          (wallLeft || wallRight) && 
+          IsCarryingBuilder;
 
         if (wallLeft)
             _wallDirection = -1;
