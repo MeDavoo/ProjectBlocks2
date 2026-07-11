@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: df78625ceb40b884a8d502f55ea2d643, type: 3}
+  m_Name: Block2
+  m_EditorClassIdentifier: Assembly-CSharp::BlockDefinition
+  blockName: 2
+  uiIcon: {fileID: 1448050249, guid: 0a4c08740f80c4a4aa073bb7317fd8ae, type: 3}
+  worldPrefab: {fileID: 4225487867539433834, guid: 5f518262a2b469f43813cbb364c16eef, type: 3}
+  powerCost: 10
+  footprint:
+  - {x: 6, y: 3}

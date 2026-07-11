@@ -41,6 +41,8 @@ public class BuilderController : MonoBehaviour
     [SerializeField] private Sprite clickSprite;
     [SerializeField] private Sprite hoverSprite;
 
+    [SerializeField] private Vector2 mouseOffset = new Vector2(0.5f, -0.5f);
+
     private Rigidbody2D _rb;
     private CapsuleCollider2D _col;
     private Vector2 _frameVelocity;
@@ -137,7 +139,7 @@ public class BuilderController : MonoBehaviour
         Vector3 mouseWorldPos = builderCamera.ScreenToWorldPoint(mouseScreenPos);
         mouseWorldPos.z = handTransform.position.z;
 
-        handTransform.position = mouseWorldPos;
+        handTransform.position = mouseWorldPos + (Vector3)mouseOffset;
     }
 
     private void UpdateHandSprite()

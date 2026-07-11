@@ -9,8 +9,6 @@ public class BuildAreaHover : MonoBehaviour
     {
         Debug.Log("ENTER");
 
-        builder.SetHoveringBuildArea(true);
-
         if (zoneAnimator != null)
         {
             zoneAnimator.SetBool("Hovering", true);
@@ -24,9 +22,17 @@ public class BuildAreaHover : MonoBehaviour
     {
         Debug.Log("EXIT");
 
-        builder.SetHoveringBuildArea(false);
-
         if (zoneAnimator != null)
             zoneAnimator.SetBool("Hovering", false);
+    }
+
+    public void BuilderMouseIsHovering()
+    {
+        builder.SetHoveringBuildArea(true);
+    }
+
+        public void BuilderMouseNotHovering()
+    {
+        builder.SetHoveringBuildArea(false);
     }
 }
