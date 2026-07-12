@@ -27,6 +27,11 @@ public class GameManager : MonoBehaviour
     [SerializeField] private PlayerController playerController;   // the Player's movement
     [SerializeField] private BuilderController builderController; // the Builder's hand/mouse control
 
+    [Header("Building")]
+    [Tooltip("Solo-mode only: cancels any in-progress block selection when Tab-swapping focus, " +
+             "same as right-clicking to cancel. Prevents leaving a ghost block active on the wrong screen.")]
+    [SerializeField] private BuildPlacementController buildPlacementController;
+
     [Header("UI (swaps based on focus)")]
     [SerializeField] private GameObject playerGUI;
     [SerializeField] private GameObject builderGUI;
@@ -64,6 +69,8 @@ public class GameManager : MonoBehaviour
     {
         if (isMultiplayer) return; // real co-op: roles are fixed, ignore Tab entirely
 
+        CancelActiveBlockSelection();
+
         CurrentFocus = CurrentFocus == Focus.Player ? Focus.Builder : Focus.Player;
         Debug.Log($"Current Focus = {CurrentFocus}");
         ApplyFocus();
@@ -73,8 +80,20 @@ public class GameManager : MonoBehaviour
     {
         if (isMultiplayer) return;
 
+        CancelActiveBlockSelection();
+
         CurrentFocus = focus;
         ApplyFocus();
+    }
+
+    // Solo-only: unselects any block currently being placed, same as right-click,
+    // so switching to the Player mid-placement doesn't leave a ghost hanging around
+    // or cause weird input state on the wrong screen.
+    private void CancelActiveBlockSelection()
+    {
+        if (isMultiplayer) return;
+        if (buildPlacementController != null)
+            buildPlacementController.CancelSelection();
     }
 
     private void ApplyFocus()
