@@ -43,6 +43,11 @@ public class BuilderController : MonoBehaviour
 
     [SerializeField] private Vector2 mouseOffset = new Vector2(0.5f, -0.5f);
 
+    [Header("Death / Recall")]
+    [Tooltip("Any collider with this tag recalls the Builder back to the Player's carry slot on touch.")]
+    [SerializeField] private string deathTag = "Death";
+    [SerializeField] private ParticleSystem deathParticlesPrefab;
+
     private Rigidbody2D _rb;
     private CapsuleCollider2D _col;
     private Vector2 _frameVelocity;
@@ -126,6 +131,20 @@ public class BuilderController : MonoBehaviour
 
         HandleGravity();
         ApplyMovement();
+    }
+
+    // ── Death / Recall ───────────────────────────────────────────────────
+    private void OnTriggerEnter2D(Collider2D other)
+    {
+        if (_isCarried) return; // already safe on the Player's back
+        if (!other.CompareTag(deathTag)) return;
+
+        Debug.Log("Builder touched a hazard - recalling to Player");
+
+        if (deathParticlesPrefab != null)
+            Instantiate(deathParticlesPrefab, transform.position, Quaternion.identity);
+
+        RecallToPlayer();
     }
 
     // hand
