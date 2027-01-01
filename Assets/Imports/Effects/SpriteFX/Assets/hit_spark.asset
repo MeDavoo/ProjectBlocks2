@@ -1,0 +1,106 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c817e140dbb084419594142282a6cd8, type: 3}
+  m_Name: hit_spark
+  m_EditorClassIdentifier: Assembly-CSharp::SpriteFX.SpriteFxAsset
+  effectName: hit_spark
+  effectType: hit
+  groupName: main
+  layerSummary: star:shape, streaks:particles
+  frameSize: {x: 34, y: 26}
+  anchorPixels: {x: 17, y: 13}
+  fps: 30
+  pixelsPerUnit: 16
+  loop: 0
+  hasAddLayer: 0
+  hasEmissiveLayer: 1
+  palette:
+  - {r: 0.61960787, g: 0.15686275, b: 0.20784314, a: 1}
+  - {r: 0.96862745, g: 0.4627451, b: 0.13333334, a: 1}
+  - {r: 0.99607843, g: 0.68235296, b: 0.20392157, a: 1}
+  - {r: 0.99607843, g: 0.90588236, b: 0.38039216, a: 1}
+  - {r: 1, g: 1, b: 1, a: 1}
+  frames:
+  - ticks: 1
+    durationMs: 33
+    phase: flash
+  - ticks: 1
+    durationMs: 34
+    phase: flash
+  - ticks: 1
+    durationMs: 33
+    phase: burst
+  - ticks: 1
+    durationMs: 33
+    phase: burst
+  - ticks: 1
+    durationMs: 34
+    phase: burst
+  - ticks: 1
+    durationMs: 33
+    phase: fade
+  - ticks: 1
+    durationMs: 33
+    phase: fade
+  - ticks: 1
+    durationMs: 34
+    phase: fade
+  - ticks: 1
+    durationMs: 33
+    phase: fade
+  - ticks: 1
+    durationMs: 33
+    phase: fade
+  tags:
+  - name: flash
+    from: 0
+    to: 1
+    loop: 0
+  - name: burst
+    from: 2
+    to: 4
+    loop: 0
+  - name: fade
+    from: 5
+    to: 9
+    loop: 0
+  events:
+  - frame: 0
+    name: hit
+  sprites:
+  - {fileID: -1040773512489440622, guid: a408bb034f2374541a1e1a268312d13d, type: 3}
+  - {fileID: 2704911162792298973, guid: a408bb034f2374541a1e1a268312d13d, type: 3}
+  - {fileID: 4708607047591291265, guid: a408bb034f2374541a1e1a268312d13d, type: 3}
+  - {fileID: 9152277614714821356, guid: a408bb034f2374541a1e1a268312d13d, type: 3}
+  - {fileID: -6041875895095616049, guid: a408bb034f2374541a1e1a268312d13d, type: 3}
+  - {fileID: 5906005021383917377, guid: a408bb034f2374541a1e1a268312d13d, type: 3}
+  - {fileID: 8691030422169630821, guid: a408bb034f2374541a1e1a268312d13d, type: 3}
+  - {fileID: 153492930, guid: a408bb034f2374541a1e1a268312d13d, type: 3}
+  - {fileID: -1889161274, guid: a408bb034f2374541a1e1a268312d13d, type: 3}
+  - {fileID: -1661883241, guid: a408bb034f2374541a1e1a268312d13d, type: 3}
+  baseNoAddSprites: []
+  addSprites: []
+  emissiveSprites:
+  - {fileID: -6570473317299328725, guid: 6ad028e3521af6f4e8cf35b4304be5ba, type: 3}
+  - {fileID: 1514870068695175236, guid: 6ad028e3521af6f4e8cf35b4304be5ba, type: 3}
+  - {fileID: -1965855945898637499, guid: 6ad028e3521af6f4e8cf35b4304be5ba, type: 3}
+  - {fileID: -2484482223767883517, guid: 6ad028e3521af6f4e8cf35b4304be5ba, type: 3}
+  - {fileID: 1784101440, guid: 6ad028e3521af6f4e8cf35b4304be5ba, type: 3}
+  - {fileID: 308792557, guid: 6ad028e3521af6f4e8cf35b4304be5ba, type: 3}
+  - {fileID: -589096460, guid: 6ad028e3521af6f4e8cf35b4304be5ba, type: 3}
+  - {fileID: -1768934272, guid: 6ad028e3521af6f4e8cf35b4304be5ba, type: 3}
+  - {fileID: -937567083, guid: 6ad028e3521af6f4e8cf35b4304be5ba, type: 3}
+  - {fileID: 2005726688, guid: 6ad028e3521af6f4e8cf35b4304be5ba, type: 3}
+  mainClip: {fileID: 7400000, guid: 62e90ae72f459fa4d8809444c9ff0958, type: 2}
+  startClip: {fileID: 0}
+  loopClip: {fileID: 0}
+  endClip: {fileID: 0}

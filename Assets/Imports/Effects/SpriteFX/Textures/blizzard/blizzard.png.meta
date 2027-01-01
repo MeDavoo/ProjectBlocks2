@@ -1,0 +1,2700 @@
+fileFormatVersion: 2
+guid: c0962049204824b418954c2ce4c81872
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5919234792489944331
+    second: blizzard_0
+  - first:
+      213: 8343697819779066290
+    second: blizzard_1
+  - first:
+      213: 4403866081641286502
+    second: blizzard_2
+  - first:
+      213: -4764247157934909068
+    second: blizzard_3
+  - first:
+      213: 3630747564550791185
+    second: blizzard_4
+  - first:
+      213: -1808052159201714137
+    second: blizzard_5
+  - first:
+      213: 2247719494468522414
+    second: blizzard_6
+  - first:
+      213: -1432210499849771675
+    second: blizzard_7
+  - first:
+      213: 2787970891057884432
+    second: blizzard_8
+  - first:
+      213: 2889727695670850714
+    second: blizzard_9
+  - first:
+      213: -4087974365529485352
+    second: blizzard_10
+  - first:
+      213: -352505190555043849
+    second: blizzard_11
+  - first:
+      213: 5476230192745431210
+    second: blizzard_12
+  - first:
+      213: -5554356039918213563
+    second: blizzard_13
+  - first:
+      213: 5235729562560382661
+    second: blizzard_14
+  - first:
+      213: -2596944914465670885
+    second: blizzard_15
+  - first:
+      213: 4564950641249179445
+    second: blizzard_16
+  - first:
+      213: 9116372873177704988
+    second: blizzard_17
+  - first:
+      213: 4532499995235425902
+    second: blizzard_18
+  - first:
+      213: -981358935022840798
+    second: blizzard_19
+  - first:
+      213: 6753683242578264962
+    second: blizzard_20
+  - first:
+      213: -2599083841233955673
+    second: blizzard_21
+  - first:
+      213: -3952326014612824438
+    second: blizzard_22
+  - first:
+      213: -1893476188960819846
+    second: blizzard_23
+  - first:
+      213: 8418471828590774466
+    second: blizzard_24
+  - first:
+      213: -3793961512608767130
+    second: blizzard_25
+  - first:
+      213: -1017751725070687661
+    second: blizzard_26
+  - first:
+      213: 2408465195357232048
+    second: blizzard_27
+  - first:
+      213: 6063470476069099447
+    second: blizzard_28
+  - first:
+      213: 6554790834137312707
+    second: blizzard_29
+  - first:
+      213: 5300674310217104812
+    second: blizzard_30
+  - first:
+      213: 2652125814577572851
+    second: blizzard_31
+  - first:
+      213: 3192232112240558533
+    second: blizzard_32
+  - first:
+      213: -6415579275340707984
+    second: blizzard_33
+  - first:
+      213: 4173383826752445628
+    second: blizzard_34
+  - first:
+      213: 8556601133527092570
+    second: blizzard_35
+  - first:
+      213: -3786854415936379438
+    second: blizzard_36
+  - first:
+      213: -4832834840770471789
+    second: blizzard_37
+  - first:
+      213: 3376634506093657995
+    second: blizzard_38
+  - first:
+      213: -8981947303748540534
+    second: blizzard_39
+  - first:
+      213: 5640154987054565407
+    second: blizzard_40
+  - first:
+      213: 552890357034029629
+    second: blizzard_41
+  - first:
+      213: -5442646911212683295
+    second: blizzard_42
+  - first:
+      213: -4373868592517289907
+    second: blizzard_43
+  - first:
+      213: 6718656495402964786
+    second: blizzard_44
+  - first:
+      213: -6493641501040007087
+    second: blizzard_45
+  - first:
+      213: 7492692227951344127
+    second: blizzard_46
+  - first:
+      213: -2211716281623542821
+    second: blizzard_47
+  - first:
+      213: -9048432985434099338
+    second: blizzard_48
+  - first:
+      213: 8218736571837838134
+    second: blizzard_49
+  - first:
+      213: -6184038458681811241
+    second: blizzard_50
+  - first:
+      213: 403501481451428166
+    second: blizzard_51
+  - first:
+      213: 1063006105803695492
+    second: blizzard_52
+  - first:
+      213: -2754849324955330352
+    second: blizzard_53
+  - first:
+      213: 3924000488752583680
+    second: blizzard_54
+  - first:
+      213: 1136748398588418532
+    second: blizzard_55
+  - first:
+      213: 5917120852097863634
+    second: blizzard_56
+  - first:
+      213: -1556940416055635959
+    second: blizzard_57
+  - first:
+      213: 2008429705262333703
+    second: blizzard_58
+  - first:
+      213: 8849661999947883429
+    second: blizzard_59
+  - first:
+      213: 4080811970455979323
+    second: blizzard_60
+  - first:
+      213: 5743942731456000935
+    second: blizzard_61
+  - first:
+      213: 379182302143539777
+    second: blizzard_62
+  - first:
+      213: 6345412945261037134
+    second: blizzard_63
+  - first:
+      213: -989258317058191097
+    second: blizzard_64
+  - first:
+      213: 8557419080521189694
+    second: blizzard_65
+  - first:
+      213: 2663647355542405335
+    second: blizzard_66
+  - first:
+      213: -6711527886426033723
+    second: blizzard_67
+  - first:
+      213: 6730006238235428824
+    second: blizzard_68
+  - first:
+      213: 3267552134465373431
+    second: blizzard_69
+  - first:
+      213: -4402221456072406256
+    second: blizzard_70
+  - first:
+      213: 391586122237601255
+    second: blizzard_71
+  - first:
+      213: 3632935582427647565
+    second: blizzard_72
+  - first:
+      213: 8987467085142565262
+    second: blizzard_73
+  - first:
+      213: -3498321489545917158
+    second: blizzard_74
+  - first:
+      213: 1073692176364615211
+    second: blizzard_75
+  - first:
+      213: 3699708006946123740
+    second: blizzard_76
+  - first:
+      213: -7882158557090114790
+    second: blizzard_77
+  - first:
+      213: 3627112809487395209
+    second: blizzard_78
+  - first:
+      213: 5802943648307507727
+    second: blizzard_79
+  - first:
+      213: 2533154196236343085
+    second: blizzard_80
+  - first:
+      213: -3300414168212134639
+    second: blizzard_81
+  - first:
+      213: 7968199916549379159
+    second: blizzard_82
+  - first:
+      213: 3488558232619621451
+    second: blizzard_83
+  - first:
+      213: -959868090874375736
+    second: blizzard_84
+  - first:
+      213: 1252962825869160322
+    second: blizzard_85
+  - first:
+      213: -8969517486087934028
+    second: blizzard_86
+  - first:
+      213: -3658195383354431852
+    second: blizzard_87
+  - first:
+      213: -5344793437591540750
+    second: blizzard_88
+  - first:
+      213: 1868649570755871898
+    second: blizzard_89
+  - first:
+      213: 8275793767375486170
+    second: blizzard_90
+  - first:
+      213: 1723757631532508158
+    second: blizzard_91
+  - first:
+      213: -554948286316296170
+    second: blizzard_92
+  - first:
+      213: -4332991614812351573
+    second: blizzard_93
+  - first:
+      213: 122279071015625052
+    second: blizzard_94
+  - first:
+      213: 528604987491509994
+    second: blizzard_95
+  - first:
+      213: -1606427631360882138
+    second: blizzard_96
+  - first:
+      213: -3375813521276333953
+    second: blizzard_97
+  - first:
+      213: 719075656038966947
+    second: blizzard_98
+  - first:
+      213: -3756284450862630010
+    second: blizzard_99
+  - first:
+      213: -6529538334260292291
+    second: blizzard_100
+  - first:
+      213: -2850901159287968377
+    second: blizzard_101
+  - first:
+      213: -8427512658683436786
+    second: blizzard_102
+  - first:
+      213: -3459332854957839824
+    second: blizzard_103
+  - first:
+      213: 5844564980143271792
+    second: blizzard_104
+  - first:
+      213: 5408597356337731917
+    second: blizzard_105
+  - first:
+      213: 5139059816313742639
+    second: blizzard_106
+  - first:
+      213: -7296544366427993527
+    second: blizzard_107
+  - first:
+      213: 4269638192075323841
+    second: blizzard_108
+  - first:
+      213: 1306989444969551456
+    second: blizzard_109
+  - first:
+      213: 3141188709058867886
+    second: blizzard_110
+  - first:
+      213: -6943527903031529797
+    second: blizzard_111
+  - first:
+      213: -1412526554632203498
+    second: blizzard_112
+  - first:
+      213: 3427524939478230305
+    second: blizzard_113
+  - first:
+      213: -4424854767949816987
+    second: blizzard_114
+  - first:
+      213: 7700454021880021176
+    second: blizzard_115
+  - first:
+      213: 9457832614322517
+    second: blizzard_116
+  - first:
+      213: -3743436917402207856
+    second: blizzard_117
+  - first:
+      213: 7449446237044125587
+    second: blizzard_118
+  - first:
+      213: -6484014921370910975
+    second: blizzard_119
+  - first:
+      213: -7120783635022429299
+    second: blizzard_120
+  - first:
+      213: -4700882217152194861
+    second: blizzard_121
+  - first:
+      213: -3564103395151131783
+    second: blizzard_122
+  - first:
+      213: 8767908763320124379
+    second: blizzard_123
+  - first:
+      213: 824679986341521370
+    second: blizzard_124
+  - first:
+      213: 2021148459884887705
+    second: blizzard_125
+  - first:
+      213: -5694271228114375077
+    second: blizzard_126
+  - first:
+      213: 8599875324819094558
+    second: blizzard_127
+  - first:
+      213: 626298532251614859
+    second: blizzard_128
+  - first:
+      213: -8480278971235345627
+    second: blizzard_129
+  - first:
+      213: -2107663780602070609
+    second: blizzard_130
+  - first:
+      213: -8777827985798649052
+    second: blizzard_131
+  - first:
+      213: 755387052255500605
+    second: blizzard_132
+  - first:
+      213: 229684546701275163
+    second: blizzard_133
+  - first:
+      213: -5261041445368189775
+    second: blizzard_134
+  - first:
+      213: 601290181419889119
+    second: blizzard_135
+  - first:
+      213: 5583209253068479727
+    second: blizzard_136
+  - first:
+      213: -2497926321047107741
+    second: blizzard_137
+  - first:
+      213: 5969746031397372439
+    second: blizzard_138
+  - first:
+      213: -7681946737659274306
+    second: blizzard_139
+  - first:
+      213: 7075322614913610234
+    second: blizzard_140
+  - first:
+      213: -931731075227837434
+    second: blizzard_141
+  - first:
+      213: -8599156667072806740
+    second: blizzard_142
+  - first:
+      213: -8669726650636552961
+    second: blizzard_143
+  - first:
+      213: 5606757197902181782
+    second: blizzard_144
+  - first:
+      213: 2787196017679724593
+    second: blizzard_145
+  - first:
+      213: -5667734786358779299
+    second: blizzard_146
+  - first:
+      213: -596287000821032910
+    second: blizzard_147
+  - first:
+      213: 1968523820672735943
+    second: blizzard_148
+  - first:
+      213: -2886127442244431299
+    second: blizzard_149
+  - first:
+      213: 2213374619601225561
+    second: blizzard_150
+  - first:
+      213: -8135068108955456729
+    second: blizzard_151
+  - first:
+      213: 5993279771961035805
+    second: blizzard_152
+  - first:
+      213: -4233357668217784521
+    second: blizzard_153
+  - first:
+      213: -1861708324531176381
+    second: blizzard_154
+  - first:
+      213: -8280815020519272818
+    second: blizzard_155
+  - first:
+      213: 4245935459895515766
+    second: blizzard_156
+  - first:
+      213: 8799251897387580708
+    second: blizzard_157
+  - first:
+      213: 3643846490162833588
+    second: blizzard_158
+  - first:
+      213: 6257240185431175439
+    second: blizzard_159
+  - first:
+      213: 3348699918235012446
+    second: blizzard_160
+  - first:
+      213: 7632181135591506103
+    second: blizzard_161
+  - first:
+      213: -1479675992002623832
+    second: blizzard_162
+  - first:
+      213: -516454309458614603
+    second: blizzard_163
+  - first:
+      213: -6593722771915882421
+    second: blizzard_164
+  - first:
+      213: 9215334934545189605
+    second: blizzard_165
+  - first:
+      213: -4641471058927962218
+    second: blizzard_166
+  - first:
+      213: 3188563152139945618
+    second: blizzard_167
+  - first:
+      213: 610264244165307615
+    second: blizzard_168
+  - first:
+      213: 2818231311494937713
+    second: blizzard_169
+  - first:
+      213: -3264636958156776364
+    second: blizzard_170
+  - first:
+      213: -6489061696388582681
+    second: blizzard_171
+  - first:
+      213: -8807112211539375716
+    second: blizzard_172
+  - first:
+      213: 375858372813895137
+    second: blizzard_173
+  - first:
+      213: -9166920831991156263
+    second: blizzard_174
+  - first:
+      213: -2055387820045337147
+    second: blizzard_175
+  - first:
+      213: 4077643320278056080
+    second: blizzard_176
+  - first:
+      213: -2315269914516203952
+    second: blizzard_177
+  - first:
+      213: 4466819771800024659
+    second: blizzard_178
+  - first:
+      213: 719747351432138150
+    second: blizzard_179
+  - first:
+      213: -5977830414380090070
+    second: blizzard_180
+  - first:
+      213: -1876979247606462526
+    second: blizzard_181
+  - first:
+      213: 2057385777478698212
+    second: blizzard_182
+  - first:
+      213: 2232442189327460444
+    second: blizzard_183
+  - first:
+      213: 8725883608264233512
+    second: blizzard_184
+  - first:
+      213: -4250438175184091665
+    second: blizzard_185
+  - first:
+      213: 7468762202595321773
+    second: blizzard_186
+  - first:
+      213: -3328029330270987542
+    second: blizzard_187
+  - first:
+      213: 4249686883514933554
+    second: blizzard_188
+  - first:
+      213: -159500460189910643
+    second: blizzard_189
+  - first:
+      213: -3755891499694293739
+    second: blizzard_190
+  - first:
+      213: 4917318459922762943
+    second: blizzard_191
+  - first:
+      213: -3238906180812287142
+    second: blizzard_192
+  - first:
+      213: 8616850996995992246
+    second: blizzard_193
+  - first:
+      213: -6330883598099087703
+    second: blizzard_194
+  - first:
+      213: -8986671584265305675
+    second: blizzard_195
+  - first:
+      213: -7197842724420978455
+    second: blizzard_196
+  - first:
+      213: 4170510285265472036
+    second: blizzard_197
+  - first:
+      213: 7486863852998676398
+    second: blizzard_198
+  - first:
+      213: 7730080716916706492
+    second: blizzard_199
+  - first:
+      213: -8699614536198455896
+    second: blizzard_200
+  - first:
+      213: -5280538430930106090
+    second: blizzard_201
+  - first:
+      213: -2341339290836905513
+    second: blizzard_202
+  - first:
+      213: -3240422522265000097
+    second: blizzard_203
+  - first:
+      213: -1546690864012961435
+    second: blizzard_204
+  - first:
+      213: 8948709991119189356
+    second: blizzard_205
+  - first:
+      213: 1592973118045131544
+    second: blizzard_206
+  - first:
+      213: 5218883829125784834
+    second: blizzard_207
+  - first:
+      213: 1848058059388668310
+    second: blizzard_208
+  - first:
+      213: 8358422950833797636
+    second: blizzard_209
+  - first:
+      213: -5894330148260699797
+    second: blizzard_210
+  - first:
+      213: 7693458705374871979
+    second: blizzard_211
+  - first:
+      213: 2184911304214537450
+    second: blizzard_212
+  - first:
+      213: 802202982380063364
+    second: blizzard_213
+  - first:
+      213: 6498547260035167402
+    second: blizzard_214
+  - first:
+      213: -3613102606496103007
+    second: blizzard_215
+  - first:
+      213: 951496746229963205
+    second: blizzard_216
+  - first:
+      213: -205833770462518871
+    second: blizzard_217
+  - first:
+      213: 430989410535284505
+    second: blizzard_218
+  - first:
+      213: -3325334229600646447
+    second: blizzard_219
+  - first:
+      213: -1523038496207917303
+    second: blizzard_220
+  - first:
+      213: 4622441046660860060
+    second: blizzard_221
+  - first:
+      213: -7022212054408087146
+    second: blizzard_222
+  - first:
+      213: -2612762433656768399
+    second: blizzard_223
+  - first:
+      213: 7603841273045133412
+    second: blizzard_224
+  - first:
+      213: -2937854481888820236
+    second: blizzard_225
+  - first:
+      213: 9053693570118485468
+    second: blizzard_226
+  - first:
+      213: -5124529316163163033
+    second: blizzard_227
+  - first:
+      213: -6417504416762014835
+    second: blizzard_228
+  - first:
+      213: -2964533950598107135
+    second: blizzard_229
+  - first:
+      213: 90808917037400951
+    second: blizzard_230
+  - first:
+      213: -5009449117688752586
+    second: blizzard_231
+  - first:
+      213: 7263385995635607934
+    second: blizzard_232
+  - first:
+      213: 4130422371606146455
+    second: blizzard_233
+  - first:
+      213: 2418805123994023972
+    second: blizzard_234
+  - first:
+      213: 5218464560966081513
+    second: blizzard_235
+  - first:
+      213: -5553455244342187539
+    second: blizzard_236
+  - first:
+      213: -5838177344105102307
+    second: blizzard_237
+  - first:
+      213: -881950003878429061
+    second: blizzard_238
+  - first:
+      213: 771406557231128687
+    second: blizzard_239
+  - first:
+      213: -4472156715541269763
+    second: blizzard_240
+  - first:
+      213: 2242607836952910965
+    second: blizzard_241
+  - first:
+      213: 3245146151103415925
+    second: blizzard_242
+  - first:
+      213: -3448215150376181580
+    second: blizzard_243
+  - first:
+      213: -3715927859091297000
+    second: blizzard_244
+  - first:
+      213: -4641476263319100104
+    second: blizzard_245
+  - first:
+      213: 7380335562607819569
+    second: blizzard_246
+  - first:
+      213: 8622830900330227805
+    second: blizzard_247
+  - first:
+      213: 8168255107425787050
+    second: blizzard_248
+  - first:
+      213: 5833388830726114979
+    second: blizzard_249
+  - first:
+      213: 4365991203774114655
+    second: blizzard_250
+  - first:
+      213: -5021090016301684660
+    second: blizzard_251
+  - first:
+      213: -7293865744247106586
+    second: blizzard_252
+  - first:
+      213: 5439578831284721387
+    second: blizzard_253
+  - first:
+      213: -4381460731551586768
+    second: blizzard_254
+  - first:
+      213: -4392820184510335533
+    second: blizzard_255
+  - first:
+      213: 8825344598297252038
+    second: blizzard_256
+  - first:
+      213: -7979906899839996653
+    second: blizzard_257
+  - first:
+      213: 706501193864564259
+    second: blizzard_258
+  - first:
+      213: 3417568358593900223
+    second: blizzard_259
+  - first:
+      213: -8245371743905229204
+    second: blizzard_260
+  - first:
+      213: 2904983146636594088
+    second: blizzard_261
+  - first:
+      213: 4926970970477098378
+    second: blizzard_262
+  - first:
+      213: -2439107189707093026
+    second: blizzard_263
+  - first:
+      213: -6945300305343807991
+    second: blizzard_264
+  - first:
+      213: 9130377086069932059
+    second: blizzard_265
+  - first:
+      213: 4839959012424102862
+    second: blizzard_266
+  - first:
+      213: 9142104514893198806
+    second: blizzard_267
+  - first:
+      213: -7498123922407793841
+    second: blizzard_268
+  - first:
+      213: 1623630806269428596
+    second: blizzard_269
+  - first:
+      213: 6708230695688190671
+    second: blizzard_270
+  - first:
+      213: 7885234340662820154
+    second: blizzard_271
+  - first:
+      213: -7072780965573027751
+    second: blizzard_272
+  - first:
+      213: -8647823819448857705
+    second: blizzard_273
+  - first:
+      213: -518564788741076679
+    second: blizzard_274
+  - first:
+      213: 1529054844876814474
+    second: blizzard_275
+  - first:
+      213: -4210229914510073511
+    second: blizzard_276
+  - first:
+      213: -2495046109603962724
+    second: blizzard_277
+  - first:
+      213: 8120772845085883925
+    second: blizzard_278
+  - first:
+      213: -4047372240909869071
+    second: blizzard_279
+  - first:
+      213: -1270081992582509884
+    second: blizzard_280
+  - first:
+      213: 968887066512488572
+    second: blizzard_281
+  - first:
+      213: 6062257581622419833
+    second: blizzard_282
+  - first:
+      213: -3158800202628766466
+    second: blizzard_283
+  - first:
+      213: -2967717357395093808
+    second: blizzard_284
+  - first:
+      213: 4245599602528508736
+    second: blizzard_285
+  - first:
+      213: 2709360901867841929
+    second: blizzard_286
+  - first:
+      213: 1347710212905995505
+    second: blizzard_287
+  - first:
+      213: 2879256875681403410
+    second: blizzard_288
+  - first:
+      213: -3077825280214811558
+    second: blizzard_289
+  - first:
+      213: 4072504730748178204
+    second: blizzard_290
+  - first:
+      213: 961664163131180656
+    second: blizzard_291
+  - first:
+      213: -8157411248498608571
+    second: blizzard_292
+  - first:
+      213: -1740592560415901147
+    second: blizzard_293
+  - first:
+      213: -2347213467336605354
+    second: blizzard_294
+  - first:
+      213: 8791588294434823778
+    second: blizzard_295
+  - first:
+      213: -1145261054083495836
+    second: blizzard_296
+  - first:
+      213: 4603053213028882082
+    second: blizzard_297
+  - first:
+      213: 3268969057447216942
+    second: blizzard_298
+  - first:
+      213: -7015294956589125285
+    second: blizzard_299
+  - first:
+      213: 5717993792775316862
+    second: blizzard_300
+  - first:
+      213: -167144409537924699
+    second: blizzard_301
+  - first:
+      213: 954888882325392595
+    second: blizzard_302
+  - first:
+      213: -7697604641658920774
+    second: blizzard_303
+  - first:
+      213: 157133158879467230
+    second: blizzard_304
+  - first:
+      213: 7406853811619285518
+    second: blizzard_305
+  - first:
+      213: -4141207339734966930
+    second: blizzard_306
+  - first:
+      213: 2237807836852301801
+    second: blizzard_307
+  - first:
+      213: 8065486095055838893
+    second: blizzard_308
+  - first:
+      213: 5177700645750170570
+    second: blizzard_309
+  - first:
+      213: -452782299472354184
+    second: blizzard_310
+  - first:
+      213: 6134593685474854221
+    second: blizzard_311
+  - first:
+      213: 5098698527855962240
+    second: blizzard_312
+  - first:
+      213: 3533713853463585514
+    second: blizzard_313
+  - first:
+      213: 4159743197847276371
+    second: blizzard_314
+  - first:
+      213: 1350119088950238065
+    second: blizzard_315
+  - first:
+      213: -4026478817743336870
+    second: blizzard_316
+  - first:
+      213: -5611248177896588405
+    second: blizzard_317
+  - first:
+      213: 2779437101807078601
+    second: blizzard_318
+  - first:
+      213: 7553440405446517570
+    second: blizzard_319
+  - first:
+      213: -1195433046598761169
+    second: blizzard_320
+  - first:
+      213: 6653736729875654764
+    second: blizzard_321
+  - first:
+      213: -1291434932746144166
+    second: blizzard_322
+  - first:
+      213: -5467465770762153096
+    second: blizzard_323
+  - first:
+      213: 4345416344077280707
+    second: blizzard_324
+  - first:
+      213: 685527534220489851
+    second: blizzard_325
+  - first:
+      213: -2465942252157533086
+    second: blizzard_326
+  - first:
+      213: 6859587739797814235
+    second: blizzard_327
+  - first:
+      213: -3931093777994659504
+    second: blizzard_328
+  - first:
+      213: 6054537696047328693
+    second: blizzard_329
+  - first:
+      213: 7173547524439091765
+    second: blizzard_330
+  - first:
+      213: 6898958165525495793
+    second: blizzard_331
+  - first:
+      213: 8292253334944552116
+    second: blizzard_332
+  - first:
+      213: -5714825175747711626
+    second: blizzard_333
+  - first:
+      213: 5735684248723956081
+    second: blizzard_334
+  - first:
+      213: 6436357986814873824
+    second: blizzard_335
+  - first:
+      213: 515818206085003179
+    second: blizzard_336
+  - first:
+      213: 7891990403457678636
+    second: blizzard_337
+  - first:
+      213: -2685044967528599812
+    second: blizzard_338
+  - first:
+      213: 588363946926995978
+    second: blizzard_339
+  - first:
+      213: -2634978284814130265
+    second: blizzard_340
+  - first:
+      213: -7122321578111845384
+    second: blizzard_341
+  - first:
+      213: 7723666131437155680
+    second: blizzard_342
+  - first:
+      213: -5085018848423718058
+    second: blizzard_343
+  - first:
+      213: -3070031611042442951
+    second: blizzard_344
+  - first:
+      213: 2247653720471508120
+    second: blizzard_345
+  - first:
+      213: -6934683454239756381
+    second: blizzard_346
+  - first:
+      213: -3475872323636933730
+    second: blizzard_347
+  - first:
+      213: 499553176324929862
+    second: blizzard_348
+  - first:
+      213: 8553691020818979011
+    second: blizzard_349
+  - first:
+      213: 620675375374048619
+    second: blizzard_350
+  - first:
+      213: 3605122422251154454
+    second: blizzard_351
+  - first:
+      213: 615170060101083870
+    second: blizzard_352
+  - first:
+      213: 2739745504480501092
+    second: blizzard_353
+  - first:
+      213: -4546864539263764141
+    second: blizzard_354
+  - first:
+      213: -5158813011485095166
+    second: blizzard_355
+  - first:
+      213: 2842394217382237865
+    second: blizzard_356
+  - first:
+      213: -67466762104952060
+    second: blizzard_357
+  - first:
+      213: -2490350410819221010
+    second: blizzard_358
+  - first:
+      213: -2521311324935194418
+    second: blizzard_359
+  - first:
+      213: -4529042779482420777
+    second: blizzard_360
+  - first:
+      213: 3182443740844268063
+    second: blizzard_361
+  - first:
+      213: -3751598515470200966
+    second: blizzard_362
+  - first:
+      213: 8689677056338073006
+    second: blizzard_363
+  - first:
+      213: 7230275023781448463
+    second: blizzard_364
+  - first:
+      213: 2625159177461828416
+    second: blizzard_365
+  - first:
+      213: -8548899892139601857
+    second: blizzard_366
+  - first:
+      213: -7645775897446291572
+    second: blizzard_367
+  - first:
+      213: -6846702398788792913
+    second: blizzard_368
+  - first:
+      213: -1626897216511817604
+    second: blizzard_369
+  - first:
+      213: 8348356634021736579
+    second: blizzard_370
+  - first:
+      213: 659222912748355959
+    second: blizzard_371
+  - first:
+      213: 7869121945201367901
+    second: blizzard_372
+  - first:
+      213: 9076470765271823562
+    second: blizzard_373
+  - first:
+      213: -7038188687890879459
+    second: blizzard_374
+  - first:
+      213: 8080152741519842915
+    second: blizzard_375
+  - first:
+      213: -7516727374749285791
+    second: blizzard_376
+  - first:
+      213: -3247160922647272417
+    second: blizzard_377
+  - first:
+      213: -1176561785908197366
+    second: blizzard_378
+  - first:
+      213: -6838526655966264912
+    second: blizzard_379
+  - first:
+      213: -1990809748816591383
+    second: blizzard_380
+  - first:
+      213: -180209531995584995
+    second: blizzard_381
+  - first:
+      213: -8938790104607821367
+    second: blizzard_382
+  - first:
+      213: -7021126621465062868
+    second: blizzard_383
+  - first:
+      213: -6991857143675225889
+    second: blizzard_384
+  - first:
+      213: 2885422852501604422
+    second: blizzard_385
+  - first:
+      213: 7917300384936850027
+    second: blizzard_386
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: blizzard_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 240
+        width: 128
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b050f7caea8552250800000000000000
+      internalID: 5919234792489944331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_01
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 240
+        width: 128
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b9e125d5f4cac370800000000000000
+      internalID: 8343697819779066290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_02
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 240
+        width: 128
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66bce9a5edcad1d30800000000000000
+      internalID: 4403866081641286502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_03
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 240
+        width: 128
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4791021b37ef1edb0800000000000000
+      internalID: -4764247157934909068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_04
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 240
+        width: 128
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1102a266ca1036230800000000000000
+      internalID: 3630747564550791185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_05
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 240
+        width: 128
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7206763042288e6e0800000000000000
+      internalID: -1808052159201714137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_06
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 240
+        width: 128
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea15486a8f0813f10800000000000000
+      internalID: 2247719494468522414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_07
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 240
+        width: 128
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 565aed87324cf1ce0800000000000000
+      internalID: -1432210499849771675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_08
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 240
+        width: 128
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01d62ad01ccd0b620800000000000000
+      internalID: 2787970891057884432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_09
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 240
+        width: 128
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a94b11e57006a1820800000000000000
+      internalID: 2889727695670850714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_10
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 240
+        width: 128
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8df46bb39f89447c0800000000000000
+      internalID: -4087974365529485352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_11
+      rect:
+        serializedVersion: 2
+        x: 1408
+        y: 240
+        width: 128
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f73c779566ab1bf0800000000000000
+      internalID: -352505190555043849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_12
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 240
+        width: 128
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa04cd2985a7ffb40800000000000000
+      internalID: 5476230192745431210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_13
+      rect:
+        serializedVersion: 2
+        x: 1664
+        y: 240
+        width: 128
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54621a42c96fae2b0800000000000000
+      internalID: -5554356039918213563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_14
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 240
+        width: 128
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c64c6c0c4c09a840800000000000000
+      internalID: 5235729562560382661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_15
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 240
+        width: 128
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1934080c5cc5fbd0800000000000000
+      internalID: -2596944914465670885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_16
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 160
+        width: 128
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53759dc0c66f95f30800000000000000
+      internalID: 4564950641249179445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_17
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 160
+        width: 128
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1aa3c9d3dcd38e70800000000000000
+      internalID: 9116372873177704988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_18
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 160
+        width: 128
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6e97704bbca6ee30800000000000000
+      internalID: 4532499995235425902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_19
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 160
+        width: 128
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 224dec08f338162f0800000000000000
+      internalID: -981358935022840798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_20
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 160
+        width: 128
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 283c2676027e9bd50800000000000000
+      internalID: 6753683242578264962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_21
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 160
+        width: 128
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a4dac554033eebd0800000000000000
+      internalID: -2599083841233955673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_22
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 160
+        width: 128
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8e97761e648629c0800000000000000
+      internalID: -3952326014612824438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_23
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 160
+        width: 128
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a75745e207509b5e0800000000000000
+      internalID: -1893476188960819846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_24
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 160
+        width: 128
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c849ce668b64d470800000000000000
+      internalID: 8418471828590774466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_25
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 160
+        width: 128
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66363750b14295bc0800000000000000
+      internalID: -3793961512608767130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_26
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 160
+        width: 128
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 352ee95c23830e1f0800000000000000
+      internalID: -1017751725070687661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_27
+      rect:
+        serializedVersion: 2
+        x: 1408
+        y: 160
+        width: 128
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bbd827a5569c6120800000000000000
+      internalID: 2408465195357232048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_28
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 160
+        width: 128
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b7da28b546c52450800000000000000
+      internalID: 6063470476069099447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_29
+      rect:
+        serializedVersion: 2
+        x: 1664
+        y: 160
+        width: 128
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cdadbde88b47fa50800000000000000
+      internalID: 6554790834137312707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_30
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 160
+        width: 128
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cad77827337cf8940800000000000000
+      internalID: 5300674310217104812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_31
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 160
+        width: 128
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fb2a85706e3ec420800000000000000
+      internalID: 2652125814577572851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_32
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 80
+        width: 128
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c181b261361d4c20800000000000000
+      internalID: 3192232112240558533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_33
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 80
+        width: 128
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07785f8e3a847f6a0800000000000000
+      internalID: -6415579275340707984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_34
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 80
+        width: 128
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbc90f89a76dae930800000000000000
+      internalID: 4173383826752445628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_35
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 80
+        width: 128
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5d469865672fb670800000000000000
+      internalID: 8556601133527092570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_36
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 80
+        width: 128
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d52ef9e8f3627bc0800000000000000
+      internalID: -3786854415936379438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_37
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 80
+        width: 128
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3989eb951525eecb0800000000000000
+      internalID: -4832834840770471789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_38
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 80
+        width: 128
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8ff90071373cde20800000000000000
+      internalID: 3376634506093657995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_39
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 80
+        width: 128
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a876ac00486b95380800000000000000
+      internalID: -8981947303748540534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_40
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 80
+        width: 128
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f180981f31bd54e40800000000000000
+      internalID: 5640154987054565407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_41
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 80
+        width: 128
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3290c2b9d24ca700800000000000000
+      internalID: 552890357034029629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_42
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 80
+        width: 128
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ef7a4b7875d774b0800000000000000
+      internalID: -5442646911212683295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_43
+      rect:
+        serializedVersion: 2
+        x: 1408
+        y: 80
+        width: 128
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d48e4c850b5ec43c0800000000000000
+      internalID: -4373868592517289907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_44
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 80
+        width: 128
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2375d505c767d3d50800000000000000
+      internalID: 6718656495402964786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_45
+      rect:
+        serializedVersion: 2
+        x: 1664
+        y: 80
+        width: 128
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 158a6c7a573f1e5a0800000000000000
+      internalID: -6493641501040007087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_46
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 80
+        width: 128
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff9be5222e36bf760800000000000000
+      internalID: 7492692227951344127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_47
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 80
+        width: 128
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd381e192c76e41e0800000000000000
+      internalID: -2211716281623542821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_48
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 128
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 671f541f3228d6280800000000000000
+      internalID: -9048432985434099338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_49
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 128
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 633f7ea0e51de0270800000000000000
+      internalID: 8218736571837838134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_50
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 128
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7de9ae849c1ed2aa0800000000000000
+      internalID: -6184038458681811241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_51
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 128
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6499144a576899500800000000000000
+      internalID: 403501481451428166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_52
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 128
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4852082db6e80ce00800000000000000
+      internalID: 1063006105803695492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_53
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 0
+        width: 128
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d81050822fc4c9d0800000000000000
+      internalID: -2754849324955330352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_54
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 128
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0049e8e77a9d47630800000000000000
+      internalID: 3924000488752583680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_55
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 0
+        width: 128
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e95bd055aa86cf00800000000000000
+      internalID: 1136748398588418532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_56
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 128
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2df89529016dd1250800000000000000
+      internalID: 5917120852097863634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_57
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 0
+        width: 128
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9001e8cc0f2a46ae0800000000000000
+      internalID: -1556940416055635959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_58
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 0
+        width: 128
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70ff0820d206fdb10800000000000000
+      internalID: 2008429705262333703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blizzard_59
+      rect:
+        serializedVersion: 2
+        x: 1408
+        y: 0
+        width: 128
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a3aa2193b050da70800000000000000
+      internalID: 8849661999947883429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: ebf93c58f9f37a24ba2f55c5544403b5
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      blizzard_00: 5919234792489944331
+      blizzard_01: 8343697819779066290
+      blizzard_02: 4403866081641286502
+      blizzard_03: -4764247157934909068
+      blizzard_04: 3630747564550791185
+      blizzard_05: -1808052159201714137
+      blizzard_06: 2247719494468522414
+      blizzard_07: -1432210499849771675
+      blizzard_08: 2787970891057884432
+      blizzard_09: 2889727695670850714
+      blizzard_10: -4087974365529485352
+      blizzard_11: -352505190555043849
+      blizzard_12: 5476230192745431210
+      blizzard_13: -5554356039918213563
+      blizzard_14: 5235729562560382661
+      blizzard_15: -2596944914465670885
+      blizzard_16: 4564950641249179445
+      blizzard_17: 9116372873177704988
+      blizzard_18: 4532499995235425902
+      blizzard_19: -981358935022840798
+      blizzard_20: 6753683242578264962
+      blizzard_21: -2599083841233955673
+      blizzard_22: -3952326014612824438
+      blizzard_23: -1893476188960819846
+      blizzard_24: 8418471828590774466
+      blizzard_25: -3793961512608767130
+      blizzard_26: -1017751725070687661
+      blizzard_27: 2408465195357232048
+      blizzard_28: 6063470476069099447
+      blizzard_29: 6554790834137312707
+      blizzard_30: 5300674310217104812
+      blizzard_31: 2652125814577572851
+      blizzard_32: 3192232112240558533
+      blizzard_33: -6415579275340707984
+      blizzard_34: 4173383826752445628
+      blizzard_35: 8556601133527092570
+      blizzard_36: -3786854415936379438
+      blizzard_37: -4832834840770471789
+      blizzard_38: 3376634506093657995
+      blizzard_39: -8981947303748540534
+      blizzard_40: 5640154987054565407
+      blizzard_41: 552890357034029629
+      blizzard_42: -5442646911212683295
+      blizzard_43: -4373868592517289907
+      blizzard_44: 6718656495402964786
+      blizzard_45: -6493641501040007087
+      blizzard_46: 7492692227951344127
+      blizzard_47: -2211716281623542821
+      blizzard_48: -9048432985434099338
+      blizzard_49: 8218736571837838134
+      blizzard_50: -6184038458681811241
+      blizzard_51: 403501481451428166
+      blizzard_52: 1063006105803695492
+      blizzard_53: -2754849324955330352
+      blizzard_54: 3924000488752583680
+      blizzard_55: 1136748398588418532
+      blizzard_56: 5917120852097863634
+      blizzard_57: -1556940416055635959
+      blizzard_58: 2008429705262333703
+      blizzard_59: 8849661999947883429
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

@@ -1,0 +1,229 @@
+{
+ "image": "staff_charge.png",
+ "frame_size": [
+  21,
+  21
+ ],
+ "anchor": [
+  10,
+  10
+ ],
+ "fps": 30,
+ "loop": true,
+ "frames": [
+  {
+   "x": 0,
+   "y": 0,
+   "w": 21,
+   "h": 21,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 21,
+   "y": 0,
+   "w": 21,
+   "h": 21,
+   "ticks": 1,
+   "duration": 34
+  },
+  {
+   "x": 42,
+   "y": 0,
+   "w": 21,
+   "h": 21,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 63,
+   "y": 0,
+   "w": 21,
+   "h": 21,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 84,
+   "y": 0,
+   "w": 21,
+   "h": 21,
+   "ticks": 1,
+   "duration": 34
+  },
+  {
+   "x": 105,
+   "y": 0,
+   "w": 21,
+   "h": 21,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 126,
+   "y": 0,
+   "w": 21,
+   "h": 21,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 147,
+   "y": 0,
+   "w": 21,
+   "h": 21,
+   "ticks": 1,
+   "duration": 34
+  },
+  {
+   "x": 168,
+   "y": 0,
+   "w": 21,
+   "h": 21,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 189,
+   "y": 0,
+   "w": 21,
+   "h": 21,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 210,
+   "y": 0,
+   "w": 21,
+   "h": 21,
+   "ticks": 1,
+   "duration": 34
+  },
+  {
+   "x": 231,
+   "y": 0,
+   "w": 21,
+   "h": 21,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 252,
+   "y": 0,
+   "w": 21,
+   "h": 21,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 273,
+   "y": 0,
+   "w": 21,
+   "h": 21,
+   "ticks": 1,
+   "duration": 34
+  },
+  {
+   "x": 294,
+   "y": 0,
+   "w": 21,
+   "h": 21,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 315,
+   "y": 0,
+   "w": 21,
+   "h": 21,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 336,
+   "y": 0,
+   "w": 21,
+   "h": 21,
+   "ticks": 1,
+   "duration": 34
+  },
+  {
+   "x": 357,
+   "y": 0,
+   "w": 21,
+   "h": 21,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 378,
+   "y": 0,
+   "w": 21,
+   "h": 21,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 399,
+   "y": 0,
+   "w": 21,
+   "h": 21,
+   "ticks": 1,
+   "duration": 34
+  },
+  {
+   "x": 420,
+   "y": 0,
+   "w": 21,
+   "h": 21,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 441,
+   "y": 0,
+   "w": 21,
+   "h": 21,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 462,
+   "y": 0,
+   "w": 21,
+   "h": 21,
+   "ticks": 1,
+   "duration": 34
+  },
+  {
+   "x": 483,
+   "y": 0,
+   "w": 21,
+   "h": 21,
+   "ticks": 1,
+   "duration": 33
+  }
+ ],
+ "frameTags": [
+  {
+   "name": "charge",
+   "from": 0,
+   "to": 23,
+   "direction": "forward"
+  }
+ ],
+ "events": [],
+ "images": {
+  "base": "staff_charge.png",
+  "emissive": "staff_charge_emissive.png",
+  "indexed": "staff_charge_indexed.png"
+ },
+ "blend": {},
+ "palette": [
+  "#3a0f2e",
+  "#7a1a4a",
+  "#c0306a",
+  "#ff7aa8",
+  "#ffe0ec"
+ ]
+}

@@ -12,6 +12,9 @@ public class BlockDefinition : ScriptableObject
              "A 4x4 cube = every (x,y) from 0..3. A 1x1 = just (0,0).")]
     public Vector2Int[] footprint = { Vector2Int.zero };
 
+    [Tooltip("If true, placing this block also moves the respawn checkpoint to its location.")]
+    public bool isCheckpointBlock = false;
+
     public Vector2Int Size
     {
         get

@@ -1,0 +1,392 @@
+{
+ "image": "demon_burst.png",
+ "frame_size": [
+  90,
+  63
+ ],
+ "anchor": [
+  45,
+  32
+ ],
+ "fps": 30,
+ "loop": false,
+ "frames": [
+  {
+   "x": 0,
+   "y": 0,
+   "w": 90,
+   "h": 63,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 90,
+   "y": 0,
+   "w": 90,
+   "h": 63,
+   "ticks": 1,
+   "duration": 34
+  },
+  {
+   "x": 180,
+   "y": 0,
+   "w": 90,
+   "h": 63,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 270,
+   "y": 0,
+   "w": 90,
+   "h": 63,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 360,
+   "y": 0,
+   "w": 90,
+   "h": 63,
+   "ticks": 1,
+   "duration": 34
+  },
+  {
+   "x": 450,
+   "y": 0,
+   "w": 90,
+   "h": 63,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 540,
+   "y": 0,
+   "w": 90,
+   "h": 63,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 630,
+   "y": 0,
+   "w": 90,
+   "h": 63,
+   "ticks": 1,
+   "duration": 34
+  },
+  {
+   "x": 720,
+   "y": 0,
+   "w": 90,
+   "h": 63,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 810,
+   "y": 0,
+   "w": 90,
+   "h": 63,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 900,
+   "y": 0,
+   "w": 90,
+   "h": 63,
+   "ticks": 1,
+   "duration": 34
+  },
+  {
+   "x": 990,
+   "y": 0,
+   "w": 90,
+   "h": 63,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 1080,
+   "y": 0,
+   "w": 90,
+   "h": 63,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 1170,
+   "y": 0,
+   "w": 90,
+   "h": 63,
+   "ticks": 1,
+   "duration": 34
+  },
+  {
+   "x": 1260,
+   "y": 0,
+   "w": 90,
+   "h": 63,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 1350,
+   "y": 0,
+   "w": 90,
+   "h": 63,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 1440,
+   "y": 0,
+   "w": 90,
+   "h": 63,
+   "ticks": 1,
+   "duration": 34
+  },
+  {
+   "x": 1530,
+   "y": 0,
+   "w": 90,
+   "h": 63,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 1620,
+   "y": 0,
+   "w": 90,
+   "h": 63,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 1710,
+   "y": 0,
+   "w": 90,
+   "h": 63,
+   "ticks": 1,
+   "duration": 34
+  },
+  {
+   "x": 1800,
+   "y": 0,
+   "w": 90,
+   "h": 63,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 1890,
+   "y": 0,
+   "w": 90,
+   "h": 63,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 0,
+   "y": 63,
+   "w": 90,
+   "h": 63,
+   "ticks": 1,
+   "duration": 34
+  },
+  {
+   "x": 90,
+   "y": 63,
+   "w": 90,
+   "h": 63,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 180,
+   "y": 63,
+   "w": 90,
+   "h": 63,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 270,
+   "y": 63,
+   "w": 90,
+   "h": 63,
+   "ticks": 1,
+   "duration": 34
+  },
+  {
+   "x": 360,
+   "y": 63,
+   "w": 90,
+   "h": 63,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 450,
+   "y": 63,
+   "w": 90,
+   "h": 63,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 540,
+   "y": 63,
+   "w": 90,
+   "h": 63,
+   "ticks": 1,
+   "duration": 34
+  },
+  {
+   "x": 630,
+   "y": 63,
+   "w": 90,
+   "h": 63,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 720,
+   "y": 63,
+   "w": 90,
+   "h": 63,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 810,
+   "y": 63,
+   "w": 90,
+   "h": 63,
+   "ticks": 1,
+   "duration": 34
+  },
+  {
+   "x": 900,
+   "y": 63,
+   "w": 90,
+   "h": 63,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 990,
+   "y": 63,
+   "w": 90,
+   "h": 63,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 1080,
+   "y": 63,
+   "w": 90,
+   "h": 63,
+   "ticks": 1,
+   "duration": 34
+  },
+  {
+   "x": 1170,
+   "y": 63,
+   "w": 90,
+   "h": 63,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 1260,
+   "y": 63,
+   "w": 90,
+   "h": 63,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 1350,
+   "y": 63,
+   "w": 90,
+   "h": 63,
+   "ticks": 1,
+   "duration": 34
+  },
+  {
+   "x": 1440,
+   "y": 63,
+   "w": 90,
+   "h": 63,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 1530,
+   "y": 63,
+   "w": 90,
+   "h": 63,
+   "ticks": 1,
+   "duration": 33
+  }
+ ],
+ "frameTags": [
+  {
+   "name": "flash",
+   "from": 0,
+   "to": 1,
+   "direction": "forward",
+   "repeat": "1"
+  },
+  {
+   "name": "blast",
+   "from": 2,
+   "to": 5,
+   "direction": "forward",
+   "repeat": "1"
+  },
+  {
+   "name": "burn",
+   "from": 6,
+   "to": 11,
+   "direction": "forward",
+   "repeat": "1"
+  },
+  {
+   "name": "linger",
+   "from": 12,
+   "to": 39,
+   "direction": "forward",
+   "repeat": "1"
+  }
+ ],
+ "events": [
+  {
+   "frame": 0,
+   "name": "summon"
+  },
+  {
+   "frame": 0,
+   "name": "shake:3"
+  }
+ ],
+ "images": {
+  "base": "demon_burst.png",
+  "emissive": "demon_burst_emissive.png",
+  "indexed": "demon_burst_indexed.png"
+ },
+ "blend": {},
+ "palette": [
+  "#4a0a10",
+  "#a01828",
+  "#e0402a",
+  "#ff9a6a",
+  "#ffffff",
+  "#120a14",
+  "#2a1426",
+  "#4a2238",
+  "#6e3048"
+ ]
+}

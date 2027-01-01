@@ -1,0 +1,509 @@
+{
+ "image": "confetti.png",
+ "frame_size": [
+  80,
+  80
+ ],
+ "anchor": [
+  40,
+  78
+ ],
+ "fps": 30,
+ "loop": false,
+ "frames": [
+  {
+   "x": 0,
+   "y": 0,
+   "w": 80,
+   "h": 80,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 80,
+   "y": 0,
+   "w": 80,
+   "h": 80,
+   "ticks": 1,
+   "duration": 34
+  },
+  {
+   "x": 160,
+   "y": 0,
+   "w": 80,
+   "h": 80,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 240,
+   "y": 0,
+   "w": 80,
+   "h": 80,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 320,
+   "y": 0,
+   "w": 80,
+   "h": 80,
+   "ticks": 1,
+   "duration": 34
+  },
+  {
+   "x": 400,
+   "y": 0,
+   "w": 80,
+   "h": 80,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 480,
+   "y": 0,
+   "w": 80,
+   "h": 80,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 560,
+   "y": 0,
+   "w": 80,
+   "h": 80,
+   "ticks": 1,
+   "duration": 34
+  },
+  {
+   "x": 640,
+   "y": 0,
+   "w": 80,
+   "h": 80,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 720,
+   "y": 0,
+   "w": 80,
+   "h": 80,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 800,
+   "y": 0,
+   "w": 80,
+   "h": 80,
+   "ticks": 1,
+   "duration": 34
+  },
+  {
+   "x": 880,
+   "y": 0,
+   "w": 80,
+   "h": 80,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 960,
+   "y": 0,
+   "w": 80,
+   "h": 80,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 1040,
+   "y": 0,
+   "w": 80,
+   "h": 80,
+   "ticks": 1,
+   "duration": 34
+  },
+  {
+   "x": 1120,
+   "y": 0,
+   "w": 80,
+   "h": 80,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 1200,
+   "y": 0,
+   "w": 80,
+   "h": 80,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 1280,
+   "y": 0,
+   "w": 80,
+   "h": 80,
+   "ticks": 1,
+   "duration": 34
+  },
+  {
+   "x": 1360,
+   "y": 0,
+   "w": 80,
+   "h": 80,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 1440,
+   "y": 0,
+   "w": 80,
+   "h": 80,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 1520,
+   "y": 0,
+   "w": 80,
+   "h": 80,
+   "ticks": 1,
+   "duration": 34
+  },
+  {
+   "x": 1600,
+   "y": 0,
+   "w": 80,
+   "h": 80,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 1680,
+   "y": 0,
+   "w": 80,
+   "h": 80,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 1760,
+   "y": 0,
+   "w": 80,
+   "h": 80,
+   "ticks": 1,
+   "duration": 34
+  },
+  {
+   "x": 1840,
+   "y": 0,
+   "w": 80,
+   "h": 80,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 1920,
+   "y": 0,
+   "w": 80,
+   "h": 80,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 0,
+   "y": 80,
+   "w": 80,
+   "h": 80,
+   "ticks": 1,
+   "duration": 34
+  },
+  {
+   "x": 80,
+   "y": 80,
+   "w": 80,
+   "h": 80,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 160,
+   "y": 80,
+   "w": 80,
+   "h": 80,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 240,
+   "y": 80,
+   "w": 80,
+   "h": 80,
+   "ticks": 1,
+   "duration": 34
+  },
+  {
+   "x": 320,
+   "y": 80,
+   "w": 80,
+   "h": 80,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 400,
+   "y": 80,
+   "w": 80,
+   "h": 80,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 480,
+   "y": 80,
+   "w": 80,
+   "h": 80,
+   "ticks": 1,
+   "duration": 34
+  },
+  {
+   "x": 560,
+   "y": 80,
+   "w": 80,
+   "h": 80,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 640,
+   "y": 80,
+   "w": 80,
+   "h": 80,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 720,
+   "y": 80,
+   "w": 80,
+   "h": 80,
+   "ticks": 1,
+   "duration": 34
+  },
+  {
+   "x": 800,
+   "y": 80,
+   "w": 80,
+   "h": 80,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 880,
+   "y": 80,
+   "w": 80,
+   "h": 80,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 960,
+   "y": 80,
+   "w": 80,
+   "h": 80,
+   "ticks": 1,
+   "duration": 34
+  },
+  {
+   "x": 1040,
+   "y": 80,
+   "w": 80,
+   "h": 80,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 1120,
+   "y": 80,
+   "w": 80,
+   "h": 80,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 1200,
+   "y": 80,
+   "w": 80,
+   "h": 80,
+   "ticks": 1,
+   "duration": 34
+  },
+  {
+   "x": 1280,
+   "y": 80,
+   "w": 80,
+   "h": 80,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 1360,
+   "y": 80,
+   "w": 80,
+   "h": 80,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 1440,
+   "y": 80,
+   "w": 80,
+   "h": 80,
+   "ticks": 1,
+   "duration": 34
+  },
+  {
+   "x": 1520,
+   "y": 80,
+   "w": 80,
+   "h": 80,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 1600,
+   "y": 80,
+   "w": 80,
+   "h": 80,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 1680,
+   "y": 80,
+   "w": 80,
+   "h": 80,
+   "ticks": 1,
+   "duration": 34
+  },
+  {
+   "x": 1760,
+   "y": 80,
+   "w": 80,
+   "h": 80,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 1840,
+   "y": 80,
+   "w": 80,
+   "h": 80,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 1920,
+   "y": 80,
+   "w": 80,
+   "h": 80,
+   "ticks": 1,
+   "duration": 34
+  },
+  {
+   "x": 0,
+   "y": 160,
+   "w": 80,
+   "h": 80,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 80,
+   "y": 160,
+   "w": 80,
+   "h": 80,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 160,
+   "y": 160,
+   "w": 80,
+   "h": 80,
+   "ticks": 1,
+   "duration": 34
+  },
+  {
+   "x": 240,
+   "y": 160,
+   "w": 80,
+   "h": 80,
+   "ticks": 1,
+   "duration": 33
+  }
+ ],
+ "frameTags": [
+  {
+   "name": "flash",
+   "from": 0,
+   "to": 1,
+   "direction": "forward",
+   "repeat": "1"
+  },
+  {
+   "name": "launch",
+   "from": 2,
+   "to": 4,
+   "direction": "forward",
+   "repeat": "1"
+  },
+  {
+   "name": "burst",
+   "from": 5,
+   "to": 9,
+   "direction": "forward",
+   "repeat": "1"
+  },
+  {
+   "name": "flutter",
+   "from": 10,
+   "to": 35,
+   "direction": "forward",
+   "repeat": "1"
+  },
+  {
+   "name": "fade",
+   "from": 36,
+   "to": 53,
+   "direction": "forward",
+   "repeat": "1"
+  }
+ ],
+ "events": [
+  {
+   "frame": 0,
+   "name": "spawn"
+  }
+ ],
+ "images": {
+  "base": "confetti.png",
+  "emissive": "confetti_emissive.png",
+  "indexed": "confetti_indexed.png"
+ },
+ "blend": {},
+ "palette": [
+  "#56142c",
+  "#f04c5c",
+  "#ffffff",
+  "#6e3e0c",
+  "#ffdc48",
+  "#0e3a6e",
+  "#4fdcf2",
+  "#10422a",
+  "#8cdc4c",
+  "#56124a",
+  "#ff86c6"
+ ]
+}

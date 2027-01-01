@@ -38,7 +38,6 @@ public class PlayerController : MonoBehaviour
     [SerializeField] private float grounderDistance = 0.1f;
 
     [Header("Builder Carry")]
-    [Tooltip("Empty child Transform positioned on the Player's back — the Builder snaps here while being carried.")]
     [SerializeField] private Transform builderCarrySlot;
 
     [Header("Builder Throw")]
@@ -53,6 +52,12 @@ public class PlayerController : MonoBehaviour
     [Tooltip("Degrees above horizontal the Builder gets tossed — 0 = straight forward, 90 = straight up.")]
     [SerializeField] private float throwAngle = 45f;
 
+    [Header("Death / Respawn")]
+    [Tooltip("Any collider with this tag kills the Player on touch and respawns at the last checkpoint.")]
+    [SerializeField] private string deathTag = "Death";
+    [SerializeField] private ParticleSystem deathParticlesPrefab;
+    [SerializeField] private float deathCooldown = 0.5f;
+
     // Components
     private Rigidbody2D _rb;
     private CapsuleCollider2D _col;
@@ -63,6 +68,7 @@ public class PlayerController : MonoBehaviour
     private bool _jumpHeld;
     private bool _sprinting;
     private bool _onWall;
+    private bool _isDead;
 
     // Jump internals
     private bool _jumpToConsume;
@@ -88,6 +94,9 @@ public class PlayerController : MonoBehaviour
     public bool IsGrounded => _grounded;
     public Vector2 Velocity => _rb.linearVelocity;
     public int FacingDirection => _facingDirection;
+    public float MaxSpeed => maxSpeed;
+    public bool IsWallSliding => _onWall;
+    public int WallDirection => _wallDirection;
 
     // 0-1, how charged the current throw is — handy later for a charge-bar UI.
     public float ThrowChargeRatio => Mathf.Clamp01(_throwCharge / maxChargeTime);
@@ -101,6 +110,14 @@ public class PlayerController : MonoBehaviour
         _rb = GetComponent<Rigidbody2D>();
         _col = GetComponent<CapsuleCollider2D>();
         _rb.gravityScale = 0f; //we aint using unity default gravity, so disabled
+    }
+
+    private void Start()
+    {
+        // initial respawn point = wherever the Player starts the level,
+        // gets overwritten later whenever a checkpoint block is placed
+        if (CheckpointManager.Instance != null)
+            CheckpointManager.Instance.SetCheckpoint(transform.position);
     }
 
     // called by BuilderController when recalled or thrown
@@ -156,6 +173,40 @@ public class PlayerController : MonoBehaviour
         HandleHorizontal();
         HandleGravity();
         ApplyMovement();
+    }
+
+    // ── Death / Respawn ──────────────────────────────────────────────────
+    private void OnTriggerEnter2D(Collider2D other)
+    {
+        if (_isDead) return;
+        if (!other.CompareTag(deathTag)) return;
+        Die();
+    }
+
+    private void Die()
+    {
+        _isDead = true;
+
+        Debug.Log("Player died - respawning at checkpoint");
+
+        if (deathParticlesPrefab != null)
+            Instantiate(deathParticlesPrefab, transform.position, Quaternion.identity);
+
+        _frameVelocity = Vector2.zero;
+        _rb.linearVelocity = Vector2.zero;
+
+        Vector3 respawn = CheckpointManager.Instance != null
+            ? CheckpointManager.Instance.RespawnPoint
+            : transform.position;
+
+        transform.position = respawn;
+
+        Invoke(nameof(ClearDeathFlag), deathCooldown);
+    }
+
+    private void ClearDeathFlag()
+    {
+        _isDead = false;
     }
 
     // ── Builder Throw ────────────────────────────────────────────────────

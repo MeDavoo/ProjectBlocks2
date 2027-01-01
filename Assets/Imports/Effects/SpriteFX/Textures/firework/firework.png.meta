@@ -1,0 +1,1671 @@
+fileFormatVersion: 2
+guid: e233de5b0961f2347b856887bdaa11c9
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5464685002631462207
+    second: firework_0
+  - first:
+      213: 8701390154840202145
+    second: firework_1
+  - first:
+      213: -3742081530934515898
+    second: firework_2
+  - first:
+      213: -6021670665179142274
+    second: firework_3
+  - first:
+      213: 1667587839220417465
+    second: firework_4
+  - first:
+      213: 3050627299035065575
+    second: firework_5
+  - first:
+      213: 7238479219756380360
+    second: firework_6
+  - first:
+      213: 6249942559658616272
+    second: firework_7
+  - first:
+      213: -6007719130429914430
+    second: firework_8
+  - first:
+      213: 659628994039182401
+    second: firework_9
+  - first:
+      213: -7198553868318607352
+    second: firework_10
+  - first:
+      213: -3405924464151475669
+    second: firework_11
+  - first:
+      213: 6163435984947683471
+    second: firework_12
+  - first:
+      213: 2458847121749718902
+    second: firework_13
+  - first:
+      213: 1540780330156112196
+    second: firework_14
+  - first:
+      213: 4406798526647370701
+    second: firework_15
+  - first:
+      213: -7972219596480666134
+    second: firework_16
+  - first:
+      213: 5594862771653979333
+    second: firework_17
+  - first:
+      213: 808457591769887128
+    second: firework_18
+  - first:
+      213: 9128044965453760082
+    second: firework_19
+  - first:
+      213: 9162022352639531211
+    second: firework_20
+  - first:
+      213: 7070224604836740018
+    second: firework_21
+  - first:
+      213: 2957239684325476606
+    second: firework_22
+  - first:
+      213: 1777920162425351792
+    second: firework_23
+  - first:
+      213: 4091348287971055802
+    second: firework_24
+  - first:
+      213: -7471256887772993570
+    second: firework_25
+  - first:
+      213: -4624037289658448944
+    second: firework_26
+  - first:
+      213: 9166738756831264710
+    second: firework_27
+  - first:
+      213: 2234955014571375030
+    second: firework_28
+  - first:
+      213: 8900966932361782862
+    second: firework_29
+  - first:
+      213: 6332818053592995863
+    second: firework_30
+  - first:
+      213: -2488948155368788186
+    second: firework_31
+  - first:
+      213: -3427110210575245566
+    second: firework_32
+  - first:
+      213: 2076376182120472179
+    second: firework_33
+  - first:
+      213: -1872391780745756815
+    second: firework_34
+  - first:
+      213: 2464910325546476555
+    second: firework_35
+  - first:
+      213: -2700748266609321657
+    second: firework_36
+  - first:
+      213: -6110556921815392329
+    second: firework_37
+  - first:
+      213: 273901505178008917
+    second: firework_38
+  - first:
+      213: 3970917972640258585
+    second: firework_39
+  - first:
+      213: 1511258715370170652
+    second: firework_40
+  - first:
+      213: -4705230642690181286
+    second: firework_41
+  - first:
+      213: 8302905362535537774
+    second: firework_42
+  - first:
+      213: 1700868210736431298
+    second: firework_43
+  - first:
+      213: 5738030563313956853
+    second: firework_44
+  - first:
+      213: -5821060071150286915
+    second: firework_45
+  - first:
+      213: 2007515162155328072
+    second: firework_46
+  - first:
+      213: -4207920086277668178
+    second: firework_47
+  - first:
+      213: 5107572482189109477
+    second: firework_48
+  - first:
+      213: 7682658819217179656
+    second: firework_49
+  - first:
+      213: -6227524993918738554
+    second: firework_50
+  - first:
+      213: -420594491199583473
+    second: firework_51
+  - first:
+      213: 1847745238201713128
+    second: firework_52
+  - first:
+      213: 6973409497507407438
+    second: firework_53
+  - first:
+      213: 5493642390171738730
+    second: firework_54
+  - first:
+      213: 2332240665485075805
+    second: firework_55
+  - first:
+      213: -4181387751214992039
+    second: firework_56
+  - first:
+      213: 3371571067117965967
+    second: firework_57
+  - first:
+      213: 7523905914380064444
+    second: firework_58
+  - first:
+      213: 1612548629253709550
+    second: firework_59
+  - first:
+      213: -3177726935213235541
+    second: firework_60
+  - first:
+      213: 1964965227163282005
+    second: firework_61
+  - first:
+      213: -3981424088064932162
+    second: firework_62
+  - first:
+      213: 5857004202830032866
+    second: firework_63
+  - first:
+      213: -9036243447643962598
+    second: firework_64
+  - first:
+      213: 5987799789451871115
+    second: firework_65
+  - first:
+      213: 2666976709954108241
+    second: firework_66
+  - first:
+      213: -6149264899834291303
+    second: firework_67
+  - first:
+      213: 3781187479633913396
+    second: firework_68
+  - first:
+      213: 1925161484437629098
+    second: firework_69
+  - first:
+      213: -204549627288098912
+    second: firework_70
+  - first:
+      213: -3865738982062772551
+    second: firework_71
+  - first:
+      213: -778498701610210959
+    second: firework_72
+  - first:
+      213: 4545639853034101268
+    second: firework_73
+  - first:
+      213: 297095483684385088
+    second: firework_74
+  - first:
+      213: 8998823071846283552
+    second: firework_75
+  - first:
+      213: -4837293446234743216
+    second: firework_76
+  - first:
+      213: 7462355692346246753
+    second: firework_77
+  - first:
+      213: 7455068403624619437
+    second: firework_78
+  - first:
+      213: -5565090814047713862
+    second: firework_79
+  - first:
+      213: 4395735387851229911
+    second: firework_80
+  - first:
+      213: -4328676535551359625
+    second: firework_81
+  - first:
+      213: -3339865471340600516
+    second: firework_82
+  - first:
+      213: 5518190063897564375
+    second: firework_83
+  - first:
+      213: -7179953721002012950
+    second: firework_84
+  - first:
+      213: -1044671478491925152
+    second: firework_85
+  - first:
+      213: -6117596156998718984
+    second: firework_86
+  - first:
+      213: -3701019790562196659
+    second: firework_87
+  - first:
+      213: 3460122236867548441
+    second: firework_88
+  - first:
+      213: -6146037753419118553
+    second: firework_89
+  - first:
+      213: 6778271190706801196
+    second: firework_90
+  - first:
+      213: 4602290376937785479
+    second: firework_91
+  - first:
+      213: -5720538122081358885
+    second: firework_92
+  - first:
+      213: -8053888783654128796
+    second: firework_93
+  - first:
+      213: 5646370654155369805
+    second: firework_94
+  - first:
+      213: 7893219715369773382
+    second: firework_95
+  - first:
+      213: -1292605940471440876
+    second: firework_96
+  - first:
+      213: 6633136464775155641
+    second: firework_97
+  - first:
+      213: 223582291882985143
+    second: firework_98
+  - first:
+      213: 7886459455112881095
+    second: firework_99
+  - first:
+      213: 2082744476272480898
+    second: firework_100
+  - first:
+      213: 1954252512381696957
+    second: firework_101
+  - first:
+      213: -2721946650240541213
+    second: firework_102
+  - first:
+      213: 6284687546330134501
+    second: firework_103
+  - first:
+      213: 4805375674101813244
+    second: firework_104
+  - first:
+      213: -8940489231804889209
+    second: firework_105
+  - first:
+      213: 2526251151179515281
+    second: firework_106
+  - first:
+      213: 9058129007393712833
+    second: firework_107
+  - first:
+      213: 5742783860064190790
+    second: firework_108
+  - first:
+      213: 6655154818313237646
+    second: firework_109
+  - first:
+      213: -8104690256990109782
+    second: firework_110
+  - first:
+      213: -8738523004835516368
+    second: firework_111
+  - first:
+      213: -7212788260761438230
+    second: firework_112
+  - first:
+      213: 5522099432704717302
+    second: firework_113
+  - first:
+      213: -4429718771591734313
+    second: firework_114
+  - first:
+      213: -6143520418738087545
+    second: firework_115
+  - first:
+      213: 6938595641177943764
+    second: firework_116
+  - first:
+      213: -2009872887688495112
+    second: firework_117
+  - first:
+      213: 6269847910121379297
+    second: firework_118
+  - first:
+      213: 7097854737839376859
+    second: firework_119
+  - first:
+      213: 5463289167575676640
+    second: firework_120
+  - first:
+      213: -7367675369471191108
+    second: firework_121
+  - first:
+      213: -184254853776863102
+    second: firework_122
+  - first:
+      213: -1052068874107316322
+    second: firework_123
+  - first:
+      213: -918591555853281132
+    second: firework_124
+  - first:
+      213: -3632362115208765226
+    second: firework_125
+  - first:
+      213: -3291106578554155954
+    second: firework_126
+  - first:
+      213: -8036566629414157146
+    second: firework_127
+  - first:
+      213: 6910680882612095229
+    second: firework_128
+  - first:
+      213: -2309191906691602187
+    second: firework_129
+  - first:
+      213: -4169520433447188972
+    second: firework_130
+  - first:
+      213: 1274017426189600268
+    second: firework_131
+  - first:
+      213: -575486145775562619
+    second: firework_132
+  - first:
+      213: -4274635658290866345
+    second: firework_133
+  - first:
+      213: -1082767511995104522
+    second: firework_134
+  - first:
+      213: -3879047821534519336
+    second: firework_135
+  - first:
+      213: 6693769951983978752
+    second: firework_136
+  - first:
+      213: -2244232054185325787
+    second: firework_137
+  - first:
+      213: 8827506085679518809
+    second: firework_138
+  - first:
+      213: -7083284186828030681
+    second: firework_139
+  - first:
+      213: 5536118171700386818
+    second: firework_140
+  - first:
+      213: 3857128365839598182
+    second: firework_141
+  - first:
+      213: -413284813598127921
+    second: firework_142
+  - first:
+      213: 7529454367911029667
+    second: firework_143
+  - first:
+      213: 5295260519920244529
+    second: firework_144
+  - first:
+      213: -8846517326879953354
+    second: firework_145
+  - first:
+      213: -4051581253757775454
+    second: firework_146
+  - first:
+      213: -8417031291549095991
+    second: firework_147
+  - first:
+      213: -4603216648904308374
+    second: firework_148
+  - first:
+      213: -6534188504863159014
+    second: firework_149
+  - first:
+      213: -1454249736361861800
+    second: firework_150
+  - first:
+      213: -8315538507548989506
+    second: firework_151
+  - first:
+      213: -380271917399694697
+    second: firework_152
+  - first:
+      213: 3388501216001534999
+    second: firework_153
+  - first:
+      213: -6665310119321233771
+    second: firework_154
+  - first:
+      213: -1415836473776390298
+    second: firework_155
+  - first:
+      213: 1236975979126510711
+    second: firework_156
+  - first:
+      213: -2983647243705262597
+    second: firework_157
+  - first:
+      213: 2815934182936039441
+    second: firework_158
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: firework_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 96
+        width: 80
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.020833334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3db0478e0676db40800000000000000
+      internalID: 5464685002631462207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firework_01
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 96
+        width: 80
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.020833334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1abd45f6e3c81c870800000000000000
+      internalID: 8701390154840202145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firework_02
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 96
+        width: 80
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.020833334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 647291c8ca4711cc0800000000000000
+      internalID: -3742081530934515898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firework_03
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 96
+        width: 80
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.020833334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e776b972f6abe6ca0800000000000000
+      internalID: -6021670665179142274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firework_04
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 96
+        width: 80
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.020833334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b38e74fd46742710800000000000000
+      internalID: 1667587839220417465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firework_05
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 96
+        width: 80
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.020833334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ec28159d51065a20800000000000000
+      internalID: 3050627299035065575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firework_06
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 96
+        width: 80
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.020833334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c030afcf7e347460800000000000000
+      internalID: 7238479219756380360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firework_07
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 96
+        width: 80
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.020833334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d52c07f4a14cb650800000000000000
+      internalID: 6249942559658616272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firework_08
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 96
+        width: 80
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.020833334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c20868f74b40aca0800000000000000
+      internalID: -6007719130429914430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firework_09
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 96
+        width: 80
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.020833334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 144f0414319772900800000000000000
+      internalID: 659628994039182401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firework_10
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 96
+        width: 80
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.020833334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 808fa567569991c90800000000000000
+      internalID: -7198553868318607352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firework_11
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 96
+        width: 80
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.020833334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2a4076ceb9bbb0d0800000000000000
+      internalID: -3405924464151475669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firework_12
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 96
+        width: 80
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.020833334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f80aaae7f5ce88550800000000000000
+      internalID: 6163435984947683471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firework_13
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 96
+        width: 80
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.020833334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67732e00e649f1220800000000000000
+      internalID: 2458847121749718902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firework_14
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 96
+        width: 80
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.020833334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4493ddffb83f16510800000000000000
+      internalID: 1540780330156112196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firework_15
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 96
+        width: 80
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.020833334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc3088969e7182d30800000000000000
+      internalID: 4406798526647370701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firework_16
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 96
+        width: 80
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.020833334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae5ac50048cfc5190800000000000000
+      internalID: -7972219596480666134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firework_17
+      rect:
+        serializedVersion: 2
+        x: 1360
+        y: 96
+        width: 80
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.020833334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cc2e774c02f4ad40800000000000000
+      internalID: 5594862771653979333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firework_18
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 96
+        width: 80
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.020833334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 891796575e7383b00800000000000000
+      internalID: 808457591769887128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firework_19
+      rect:
+        serializedVersion: 2
+        x: 1520
+        y: 96
+        width: 80
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.020833334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2560aab98845dae70800000000000000
+      internalID: 9128044965453760082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firework_20
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 96
+        width: 80
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.020833334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc8944989ca062f70800000000000000
+      internalID: 9162022352639531211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firework_21
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 96
+        width: 80
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.020833334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bb358581db7e1260800000000000000
+      internalID: 7070224604836740018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firework_22
+      rect:
+        serializedVersion: 2
+        x: 1760
+        y: 96
+        width: 80
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.020833334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef888e323d93a0920800000000000000
+      internalID: 2957239684325476606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firework_23
+      rect:
+        serializedVersion: 2
+        x: 1840
+        y: 96
+        width: 80
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.020833334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07e2e58c7f07ca810800000000000000
+      internalID: 1777920162425351792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firework_24
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 96
+        width: 80
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.020833334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab8daec479367c830800000000000000
+      internalID: 4091348287971055802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firework_25
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 80
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.020833334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed7a99ae173c05890800000000000000
+      internalID: -7471256887772993570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firework_26
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 0
+        width: 80
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.020833334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d38fb1959e14dfb0800000000000000
+      internalID: -4624037289658448944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firework_27
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 0
+        width: 80
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.020833334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cfbbb5f45cc63f70800000000000000
+      internalID: 9166738756831264710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firework_28
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 0
+        width: 80
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.020833334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b931849eb7240f10800000000000000
+      internalID: 2234955014571375030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firework_29
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 0
+        width: 80
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.020833334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e462ce00446968b70800000000000000
+      internalID: 8900966932361782862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firework_30
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 0
+        width: 80
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.020833334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 718579f8770b2e750800000000000000
+      internalID: 6332818053592995863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firework_31
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 0
+        width: 80
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.020833334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62f21e6f6da757dd0800000000000000
+      internalID: -2488948155368788186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firework_32
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 0
+        width: 80
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.020833334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20f5c8ccb657070d0800000000000000
+      internalID: -3427110210575245566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firework_33
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 0
+        width: 80
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.020833334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37e5f53f225c0dc10800000000000000
+      internalID: 2076376182120472179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firework_34
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 0
+        width: 80
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.020833334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17fb944889de306e0800000000000000
+      internalID: -1872391780745756815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firework_35
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 0
+        width: 80
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.020833334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b04e365a1ee153220800000000000000
+      internalID: 2464910325546476555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firework_36
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 0
+        width: 80
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.020833334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 749dffcb2c3058ad0800000000000000
+      internalID: -2700748266609321657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firework_37
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 0
+        width: 80
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.020833334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bf936fcad0f23ba0800000000000000
+      internalID: -6110556921815392329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firework_38
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 0
+        width: 80
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.020833334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55d749fb7f71dc300800000000000000
+      internalID: 273901505178008917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firework_39
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 0
+        width: 80
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.020833334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91adf677bd88b1730800000000000000
+      internalID: 3970917972640258585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firework_40
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 0
+        width: 80
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.020833334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c192a5d6bc119f410800000000000000
+      internalID: 1511258715370170652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firework_41
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 0
+        width: 80
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.020833334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a573b2ce8a9a3beb0800000000000000
+      internalID: -4705230642690181286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firework_42
+      rect:
+        serializedVersion: 2
+        x: 1360
+        y: 0
+        width: 80
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.020833334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6cdd91cf68d93370800000000000000
+      internalID: 8302905362535537774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firework_43
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 0
+        width: 80
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.020833334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c003b640a2ba9710800000000000000
+      internalID: 1700868210736431298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firework_44
+      rect:
+        serializedVersion: 2
+        x: 1520
+        y: 0
+        width: 80
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.020833334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f7b9ac556491af40800000000000000
+      internalID: 5738030563313956853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 07a164ebaad065a4184493c6e434454f
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      firework_00: 5464685002631462207
+      firework_01: 8701390154840202145
+      firework_02: -3742081530934515898
+      firework_03: -6021670665179142274
+      firework_04: 1667587839220417465
+      firework_05: 3050627299035065575
+      firework_06: 7238479219756380360
+      firework_07: 6249942559658616272
+      firework_08: -6007719130429914430
+      firework_09: 659628994039182401
+      firework_10: -7198553868318607352
+      firework_11: -3405924464151475669
+      firework_12: 6163435984947683471
+      firework_13: 2458847121749718902
+      firework_14: 1540780330156112196
+      firework_15: 4406798526647370701
+      firework_16: -7972219596480666134
+      firework_17: 5594862771653979333
+      firework_18: 808457591769887128
+      firework_19: 9128044965453760082
+      firework_20: 9162022352639531211
+      firework_21: 7070224604836740018
+      firework_22: 2957239684325476606
+      firework_23: 1777920162425351792
+      firework_24: 4091348287971055802
+      firework_25: -7471256887772993570
+      firework_26: -4624037289658448944
+      firework_27: 9166738756831264710
+      firework_28: 2234955014571375030
+      firework_29: 8900966932361782862
+      firework_30: 6332818053592995863
+      firework_31: -2488948155368788186
+      firework_32: -3427110210575245566
+      firework_33: 2076376182120472179
+      firework_34: -1872391780745756815
+      firework_35: 2464910325546476555
+      firework_36: -2700748266609321657
+      firework_37: -6110556921815392329
+      firework_38: 273901505178008917
+      firework_39: 3970917972640258585
+      firework_40: 1511258715370170652
+      firework_41: -4705230642690181286
+      firework_42: 8302905362535537774
+      firework_43: 1700868210736431298
+      firework_44: 5738030563313956853
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

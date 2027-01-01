@@ -1,0 +1,1282 @@
+fileFormatVersion: 2
+guid: 5fccb696b6e811f419951f78344e3c97
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2750259200443575146
+    second: heal_potion_0
+  - first:
+      213: -7529121506665626503
+    second: heal_potion_1
+  - first:
+      213: -8306327350125965441
+    second: heal_potion_2
+  - first:
+      213: -8135702258879622375
+    second: heal_potion_3
+  - first:
+      213: -2617493535784440764
+    second: heal_potion_4
+  - first:
+      213: 1577518784688875820
+    second: heal_potion_5
+  - first:
+      213: 4023405042015650977
+    second: heal_potion_6
+  - first:
+      213: -1029495715935102967
+    second: heal_potion_7
+  - first:
+      213: 280390095231003866
+    second: heal_potion_8
+  - first:
+      213: -1788097908652814310
+    second: heal_potion_9
+  - first:
+      213: -6602930190494636663
+    second: heal_potion_10
+  - first:
+      213: 1382113151142272374
+    second: heal_potion_11
+  - first:
+      213: -969871190927658821
+    second: heal_potion_12
+  - first:
+      213: 5508135563263543349
+    second: heal_potion_13
+  - first:
+      213: 3767829040180858713
+    second: heal_potion_14
+  - first:
+      213: 8740481501996388549
+    second: heal_potion_15
+  - first:
+      213: 7019208436279470348
+    second: heal_potion_16
+  - first:
+      213: 3148648327941898050
+    second: heal_potion_17
+  - first:
+      213: 8759127216314223078
+    second: heal_potion_18
+  - first:
+      213: -5607592293936877906
+    second: heal_potion_19
+  - first:
+      213: -5862142538829006934
+    second: heal_potion_20
+  - first:
+      213: 6241938522484906831
+    second: heal_potion_21
+  - first:
+      213: -7247370561919502934
+    second: heal_potion_22
+  - first:
+      213: -383020376414922621
+    second: heal_potion_23
+  - first:
+      213: -362649594446408151
+    second: heal_potion_24
+  - first:
+      213: 4945697275775923839
+    second: heal_potion_25
+  - first:
+      213: -5802329758484052879
+    second: heal_potion_26
+  - first:
+      213: -7433110802756222247
+    second: heal_potion_27
+  - first:
+      213: -1265842976144706810
+    second: heal_potion_28
+  - first:
+      213: -2533598253655650097
+    second: heal_potion_29
+  - first:
+      213: 1405945725476126401
+    second: heal_potion_30
+  - first:
+      213: 7484072443462014182
+    second: heal_potion_31
+  - first:
+      213: 5382232773624566007
+    second: heal_potion_32
+  - first:
+      213: -6398429374308653148
+    second: heal_potion_33
+  - first:
+      213: -7615788353839468360
+    second: heal_potion_34
+  - first:
+      213: -7639301038402619109
+    second: heal_potion_35
+  - first:
+      213: -4519328565708748976
+    second: heal_potion_36
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: heal_potion_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 69
+        width: 48
+        height: 69
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3043478}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6949f4524dd15d9d0800000000000000
+      internalID: -2750259200443575146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_potion_01
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 69
+        width: 48
+        height: 69
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3043478}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 974017471ef238790800000000000000
+      internalID: -7529121506665626503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_potion_02
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 69
+        width: 48
+        height: 69
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3043478}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7f41aba84ff9bc80800000000000000
+      internalID: -8306327350125965441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_potion_03
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 69
+        width: 48
+        height: 69
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3043478}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 913132d76ed281f80800000000000000
+      internalID: -8135702258879622375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_potion_04
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 69
+        width: 48
+        height: 69
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3043478}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44cefad4f7bccabd0800000000000000
+      internalID: -2617493535784440764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_potion_05
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 69
+        width: 48
+        height: 69
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3043478}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c29e2e30af874e510800000000000000
+      internalID: 1577518784688875820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_potion_06
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 69
+        width: 48
+        height: 69
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3043478}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a4cbdc919106d730800000000000000
+      internalID: 4023405042015650977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_potion_07
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 69
+        width: 48
+        height: 69
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3043478}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 908d6e1d91f76b1f0800000000000000
+      internalID: -1029495715935102967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_potion_08
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 69
+        width: 48
+        height: 69
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3043478}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adc28c85e4524e300800000000000000
+      internalID: 280390095231003866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_potion_09
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 69
+        width: 48
+        height: 69
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3043478}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1051230d666f27e0800000000000000
+      internalID: -1788097908652814310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_potion_10
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 69
+        width: 48
+        height: 69
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3043478}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9856ddeb9fdad54a0800000000000000
+      internalID: -6602930190494636663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_potion_11
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 69
+        width: 48
+        height: 69
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3043478}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67d1b3596904e2310800000000000000
+      internalID: 1382113151142272374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_potion_12
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 69
+        width: 48
+        height: 69
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3043478}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb03fda5a435a82f0800000000000000
+      internalID: -969871190927658821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_potion_13
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 69
+        width: 48
+        height: 69
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3043478}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53805078c14d07c40800000000000000
+      internalID: 5508135563263543349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_potion_14
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 69
+        width: 48
+        height: 69
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3043478}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95f816a9c840a4430800000000000000
+      internalID: 3767829040180858713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_potion_15
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 69
+        width: 48
+        height: 69
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3043478}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c01e54fd9d6c4970800000000000000
+      internalID: 8740481501996388549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_potion_16
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 69
+        width: 48
+        height: 69
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3043478}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c09ecd822ec396160800000000000000
+      internalID: 7019208436279470348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_potion_17
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 69
+        width: 48
+        height: 69
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3043478}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24fba95d8fe32bb20800000000000000
+      internalID: 3148648327941898050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_potion_18
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 69
+        width: 48
+        height: 69
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3043478}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e98dde9bcbae8970800000000000000
+      internalID: 8759127216314223078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_potion_19
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 69
+        width: 48
+        height: 69
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3043478}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eaeacaad484dd22b0800000000000000
+      internalID: -5607592293936877906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_potion_20
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 69
+        width: 48
+        height: 69
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3043478}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa7f36e7b6c75aea0800000000000000
+      internalID: -5862142538829006934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_potion_21
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 69
+        width: 48
+        height: 69
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3043478}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4b1a86d302df9650800000000000000
+      internalID: 6241938522484906831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_potion_22
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 69
+        width: 48
+        height: 69
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3043478}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa53a254fda2c6b90800000000000000
+      internalID: -7247370561919502934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_potion_23
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 69
+        width: 48
+        height: 69
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3043478}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3885d0a3ffc3faaf0800000000000000
+      internalID: -383020376414922621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_potion_24
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 69
+        width: 48
+        height: 69
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3043478}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92615118d1c97faf0800000000000000
+      internalID: -362649594446408151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_potion_25
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 69
+        width: 48
+        height: 69
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3043478}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f76bd390875a2a440800000000000000
+      internalID: 4945697275775923839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_potion_26
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 69
+        width: 48
+        height: 69
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3043478}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17441e3a3dbf97fa0800000000000000
+      internalID: -5802329758484052879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_potion_27
+      rect:
+        serializedVersion: 2
+        x: 1296
+        y: 69
+        width: 48
+        height: 69
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3043478}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d2c8917b1948d890800000000000000
+      internalID: -7433110802756222247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_potion_28
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 69
+        width: 48
+        height: 69
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3043478}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 603b8791582de6ee0800000000000000
+      internalID: -1265842976144706810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_potion_29
+      rect:
+        serializedVersion: 2
+        x: 1392
+        y: 69
+        width: 48
+        height: 69
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3043478}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc01e47dfc9d6dcd0800000000000000
+      internalID: -2533598253655650097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_potion_30
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 69
+        width: 48
+        height: 69
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3043478}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cebb74303ce28310800000000000000
+      internalID: 1405945725476126401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_potion_31
+      rect:
+        serializedVersion: 2
+        x: 1488
+        y: 69
+        width: 48
+        height: 69
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3043478}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e4d7d92c34ccd760800000000000000
+      internalID: 7484072443462014182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_potion_32
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 69
+        width: 48
+        height: 69
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3043478}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f09b5af03881ba40800000000000000
+      internalID: 5382232773624566007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_potion_33
+      rect:
+        serializedVersion: 2
+        x: 1584
+        y: 69
+        width: 48
+        height: 69
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3043478}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a768e762663437a0800000000000000
+      internalID: -6398429374308653148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_potion_34
+      rect:
+        serializedVersion: 2
+        x: 1632
+        y: 69
+        width: 48
+        height: 69
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3043478}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b077d4a7d84f4690800000000000000
+      internalID: -7615788353839468360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_potion_35
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 69
+        width: 48
+        height: 69
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3043478}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b193db92e20cbf590800000000000000
+      internalID: -7639301038402619109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_potion_36
+      rect:
+        serializedVersion: 2
+        x: 1728
+        y: 69
+        width: 48
+        height: 69
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3043478}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05787a92d9e1841c0800000000000000
+      internalID: -4519328565708748976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_potion_37
+      rect:
+        serializedVersion: 2
+        x: 1776
+        y: 69
+        width: 48
+        height: 69
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3043478}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5fd3b392c92f19d4b824f927ae027a18
+      internalID: -1666024848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_potion_38
+      rect:
+        serializedVersion: 2
+        x: 1824
+        y: 69
+        width: 48
+        height: 69
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3043478}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 85d36945f053ecb48913af6390171f88
+      internalID: -1043875970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_potion_39
+      rect:
+        serializedVersion: 2
+        x: 1872
+        y: 69
+        width: 48
+        height: 69
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3043478}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 90012f3409e428f4387071f383714882
+      internalID: 1729671042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_potion_40
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 69
+        width: 48
+        height: 69
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3043478}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0cf3997be97881440993417477c22422
+      internalID: -1025845719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_potion_41
+      rect:
+        serializedVersion: 2
+        x: 1968
+        y: 69
+        width: 48
+        height: 69
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3043478}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8d3ca348f633c9149a2d12b89da738fb
+      internalID: 961433923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_potion_42
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 48
+        height: 69
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3043478}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f9eba522ef730c747910aa7d608b4ea4
+      internalID: 1197588992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heal_potion_43
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 0
+        width: 48
+        height: 69
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3043478}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bb09cd5d1f0f2fe4b94c18244057af9c
+      internalID: 180192973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 624259dd6f416d84996381160c9da487
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      heal_potion_00: -2750259200443575146
+      heal_potion_01: -7529121506665626503
+      heal_potion_02: -8306327350125965441
+      heal_potion_03: -8135702258879622375
+      heal_potion_04: -2617493535784440764
+      heal_potion_05: 1577518784688875820
+      heal_potion_06: 4023405042015650977
+      heal_potion_07: -1029495715935102967
+      heal_potion_08: 280390095231003866
+      heal_potion_09: -1788097908652814310
+      heal_potion_10: -6602930190494636663
+      heal_potion_11: 1382113151142272374
+      heal_potion_12: -969871190927658821
+      heal_potion_13: 5508135563263543349
+      heal_potion_14: 3767829040180858713
+      heal_potion_15: 8740481501996388549
+      heal_potion_16: 7019208436279470348
+      heal_potion_17: 3148648327941898050
+      heal_potion_18: 8759127216314223078
+      heal_potion_19: -5607592293936877906
+      heal_potion_20: -5862142538829006934
+      heal_potion_21: 6241938522484906831
+      heal_potion_22: -7247370561919502934
+      heal_potion_23: -383020376414922621
+      heal_potion_24: -362649594446408151
+      heal_potion_25: 4945697275775923839
+      heal_potion_26: -5802329758484052879
+      heal_potion_27: -7433110802756222247
+      heal_potion_28: -1265842976144706810
+      heal_potion_29: -2533598253655650097
+      heal_potion_30: 1405945725476126401
+      heal_potion_31: 7484072443462014182
+      heal_potion_32: 5382232773624566007
+      heal_potion_33: -6398429374308653148
+      heal_potion_34: -7615788353839468360
+      heal_potion_35: -7639301038402619109
+      heal_potion_36: -4519328565708748976
+      heal_potion_37: -1666024848
+      heal_potion_38: -1043875970
+      heal_potion_39: 1729671042
+      heal_potion_40: -1025845719
+      heal_potion_41: 961433923
+      heal_potion_42: 1197588992
+      heal_potion_43: 180192973
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

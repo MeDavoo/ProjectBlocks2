@@ -1,0 +1,171 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c817e140dbb084419594142282a6cd8, type: 3}
+  m_Name: pink_pop
+  m_EditorClassIdentifier: Assembly-CSharp::SpriteFX.SpriteFxAsset
+  effectName: pink_pop
+  effectType: other
+  groupName: witch_summon
+  layerSummary: flash:shape, ring:shape, sparkles:particles
+  frameSize: {x: 62, y: 64}
+  anchorPixels: {x: 31, y: 32}
+  fps: 30
+  pixelsPerUnit: 16
+  loop: 0
+  hasAddLayer: 0
+  hasEmissiveLayer: 1
+  palette:
+  - {r: 0.6039216, g: 0.2901961, b: 0.4, a: 1}
+  - {r: 0.89411765, g: 0.5568628, b: 0.6509804, a: 1}
+  - {r: 1, g: 0.7882353, b: 0.8352941, a: 1}
+  - {r: 1, g: 0.95686275, b: 0.96862745, a: 1}
+  frames:
+  - ticks: 1
+    durationMs: 33
+    phase: pop
+  - ticks: 1
+    durationMs: 34
+    phase: pop
+  - ticks: 1
+    durationMs: 33
+    phase: pop
+  - ticks: 1
+    durationMs: 33
+    phase: sparkle
+  - ticks: 1
+    durationMs: 34
+    phase: sparkle
+  - ticks: 1
+    durationMs: 33
+    phase: sparkle
+  - ticks: 1
+    durationMs: 33
+    phase: sparkle
+  - ticks: 1
+    durationMs: 34
+    phase: sparkle
+  - ticks: 1
+    durationMs: 33
+    phase: sparkle
+  - ticks: 1
+    durationMs: 33
+    phase: sparkle
+  - ticks: 1
+    durationMs: 34
+    phase: sparkle
+  - ticks: 1
+    durationMs: 33
+    phase: sparkle
+  - ticks: 1
+    durationMs: 33
+    phase: sparkle
+  - ticks: 1
+    durationMs: 34
+    phase: sparkle
+  - ticks: 1
+    durationMs: 33
+    phase: sparkle
+  - ticks: 1
+    durationMs: 33
+    phase: sparkle
+  - ticks: 1
+    durationMs: 34
+    phase: sparkle
+  - ticks: 1
+    durationMs: 33
+    phase: sparkle
+  - ticks: 1
+    durationMs: 33
+    phase: sparkle
+  - ticks: 1
+    durationMs: 34
+    phase: sparkle
+  - ticks: 1
+    durationMs: 33
+    phase: sparkle
+  - ticks: 1
+    durationMs: 33
+    phase: sparkle
+  - ticks: 1
+    durationMs: 34
+    phase: sparkle
+  - ticks: 1
+    durationMs: 33
+    phase: sparkle
+  tags:
+  - name: pop
+    from: 0
+    to: 2
+    loop: 0
+  - name: sparkle
+    from: 3
+    to: 23
+    loop: 0
+  events:
+  - frame: 0
+    name: reveal
+  sprites:
+  - {fileID: 1354174535087265236, guid: a7841997122082d46b860f9a43429c87, type: 3}
+  - {fileID: -6926868181845403063, guid: a7841997122082d46b860f9a43429c87, type: 3}
+  - {fileID: -3294937311339914292, guid: a7841997122082d46b860f9a43429c87, type: 3}
+  - {fileID: -794256041856503174, guid: a7841997122082d46b860f9a43429c87, type: 3}
+  - {fileID: 8809167626504447585, guid: a7841997122082d46b860f9a43429c87, type: 3}
+  - {fileID: -7304512644544172767, guid: a7841997122082d46b860f9a43429c87, type: 3}
+  - {fileID: 8941470612574877730, guid: a7841997122082d46b860f9a43429c87, type: 3}
+  - {fileID: 7495995127393642669, guid: a7841997122082d46b860f9a43429c87, type: 3}
+  - {fileID: -4752269392683514071, guid: a7841997122082d46b860f9a43429c87, type: 3}
+  - {fileID: 8193659337966623622, guid: a7841997122082d46b860f9a43429c87, type: 3}
+  - {fileID: -3660325184626629450, guid: a7841997122082d46b860f9a43429c87, type: 3}
+  - {fileID: -1254727032304060561, guid: a7841997122082d46b860f9a43429c87, type: 3}
+  - {fileID: 9200938575361144458, guid: a7841997122082d46b860f9a43429c87, type: 3}
+  - {fileID: -8923498518440404505, guid: a7841997122082d46b860f9a43429c87, type: 3}
+  - {fileID: 2356145584478994806, guid: a7841997122082d46b860f9a43429c87, type: 3}
+  - {fileID: 4652806230289508939, guid: a7841997122082d46b860f9a43429c87, type: 3}
+  - {fileID: 9203226782181189067, guid: a7841997122082d46b860f9a43429c87, type: 3}
+  - {fileID: 1009364814145140721, guid: a7841997122082d46b860f9a43429c87, type: 3}
+  - {fileID: 8828608797018648728, guid: a7841997122082d46b860f9a43429c87, type: 3}
+  - {fileID: -540571956576312270, guid: a7841997122082d46b860f9a43429c87, type: 3}
+  - {fileID: 3977139847913545563, guid: a7841997122082d46b860f9a43429c87, type: 3}
+  - {fileID: 4844397512220042691, guid: a7841997122082d46b860f9a43429c87, type: 3}
+  - {fileID: 5562285782066072392, guid: a7841997122082d46b860f9a43429c87, type: 3}
+  - {fileID: -4917640276637262756, guid: a7841997122082d46b860f9a43429c87, type: 3}
+  baseNoAddSprites: []
+  addSprites: []
+  emissiveSprites:
+  - {fileID: -5562854587651106910, guid: 1c3a50a4fec2acd48b6ed4142a8c5a0d, type: 3}
+  - {fileID: -4610018033642960816, guid: 1c3a50a4fec2acd48b6ed4142a8c5a0d, type: 3}
+  - {fileID: -3698069925415909262, guid: 1c3a50a4fec2acd48b6ed4142a8c5a0d, type: 3}
+  - {fileID: -1071279615, guid: 1c3a50a4fec2acd48b6ed4142a8c5a0d, type: 3}
+  - {fileID: 961130130, guid: 1c3a50a4fec2acd48b6ed4142a8c5a0d, type: 3}
+  - {fileID: -1673669372, guid: 1c3a50a4fec2acd48b6ed4142a8c5a0d, type: 3}
+  - {fileID: -1455352924, guid: 1c3a50a4fec2acd48b6ed4142a8c5a0d, type: 3}
+  - {fileID: 117635516, guid: 1c3a50a4fec2acd48b6ed4142a8c5a0d, type: 3}
+  - {fileID: -1804439704, guid: 1c3a50a4fec2acd48b6ed4142a8c5a0d, type: 3}
+  - {fileID: 432259788, guid: 1c3a50a4fec2acd48b6ed4142a8c5a0d, type: 3}
+  - {fileID: -76529647, guid: 1c3a50a4fec2acd48b6ed4142a8c5a0d, type: 3}
+  - {fileID: 191861037, guid: 1c3a50a4fec2acd48b6ed4142a8c5a0d, type: 3}
+  - {fileID: 129192423, guid: 1c3a50a4fec2acd48b6ed4142a8c5a0d, type: 3}
+  - {fileID: -1807200906, guid: 1c3a50a4fec2acd48b6ed4142a8c5a0d, type: 3}
+  - {fileID: -460219467, guid: 1c3a50a4fec2acd48b6ed4142a8c5a0d, type: 3}
+  - {fileID: -97251458, guid: 1c3a50a4fec2acd48b6ed4142a8c5a0d, type: 3}
+  - {fileID: -1134841654, guid: 1c3a50a4fec2acd48b6ed4142a8c5a0d, type: 3}
+  - {fileID: 1640216712, guid: 1c3a50a4fec2acd48b6ed4142a8c5a0d, type: 3}
+  - {fileID: 1570227909, guid: 1c3a50a4fec2acd48b6ed4142a8c5a0d, type: 3}
+  - {fileID: 1886376980, guid: 1c3a50a4fec2acd48b6ed4142a8c5a0d, type: 3}
+  - {fileID: -2113484885, guid: 1c3a50a4fec2acd48b6ed4142a8c5a0d, type: 3}
+  - {fileID: 867723248, guid: 1c3a50a4fec2acd48b6ed4142a8c5a0d, type: 3}
+  - {fileID: 261797741, guid: 1c3a50a4fec2acd48b6ed4142a8c5a0d, type: 3}
+  - {fileID: 1856875591, guid: 1c3a50a4fec2acd48b6ed4142a8c5a0d, type: 3}
+  mainClip: {fileID: 7400000, guid: 9378338748b8e494c9737bb1f394a8a8, type: 2}
+  startClip: {fileID: 0}
+  loopClip: {fileID: 0}
+  endClip: {fileID: 0}

@@ -1,0 +1,1495 @@
+fileFormatVersion: 2
+guid: d13265b95bb919e48be478ef7504bf52
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8935124495457448891
+    second: hex_barrier_hit_0
+  - first:
+      213: 2880977083867665675
+    second: hex_barrier_hit_1
+  - first:
+      213: -4968408529288566595
+    second: hex_barrier_hit_2
+  - first:
+      213: 6913217522837406279
+    second: hex_barrier_hit_3
+  - first:
+      213: -1719052404031289868
+    second: hex_barrier_hit_4
+  - first:
+      213: 637358374424132974
+    second: hex_barrier_hit_5
+  - first:
+      213: 5367844952619301108
+    second: hex_barrier_hit_6
+  - first:
+      213: -8391551811011567318
+    second: hex_barrier_hit_7
+  - first:
+      213: 4213989295902602357
+    second: hex_barrier_hit_8
+  - first:
+      213: -8746478598564079020
+    second: hex_barrier_hit_9
+  - first:
+      213: 1916774976087761516
+    second: hex_barrier_hit_10
+  - first:
+      213: -3578449183669296773
+    second: hex_barrier_hit_11
+  - first:
+      213: 1308994438399556765
+    second: hex_barrier_hit_12
+  - first:
+      213: -4020425798135429842
+    second: hex_barrier_hit_13
+  - first:
+      213: -7893445292777201677
+    second: hex_barrier_hit_14
+  - first:
+      213: 2852630700943007938
+    second: hex_barrier_hit_15
+  - first:
+      213: 4399040605106724123
+    second: hex_barrier_hit_16
+  - first:
+      213: -533347114502877056
+    second: hex_barrier_hit_17
+  - first:
+      213: 8390344168527006222
+    second: hex_barrier_hit_18
+  - first:
+      213: -7914215193042330772
+    second: hex_barrier_hit_19
+  - first:
+      213: -8350460364928851708
+    second: hex_barrier_hit_20
+  - first:
+      213: 3578751325120132018
+    second: hex_barrier_hit_21
+  - first:
+      213: -1036183457399613923
+    second: hex_barrier_hit_22
+  - first:
+      213: 1495971251990310945
+    second: hex_barrier_hit_23
+  - first:
+      213: -1701990905284772921
+    second: hex_barrier_hit_24
+  - first:
+      213: 6122814165522931540
+    second: hex_barrier_hit_25
+  - first:
+      213: -6753325515691218478
+    second: hex_barrier_hit_26
+  - first:
+      213: 4480630862959036483
+    second: hex_barrier_hit_27
+  - first:
+      213: 9135972546209387826
+    second: hex_barrier_hit_28
+  - first:
+      213: -7764785226070272023
+    second: hex_barrier_hit_29
+  - first:
+      213: -8376773823634056864
+    second: hex_barrier_hit_30
+  - first:
+      213: -2297322044397068346
+    second: hex_barrier_hit_31
+  - first:
+      213: 8118725435527365000
+    second: hex_barrier_hit_32
+  - first:
+      213: 6645605880444952841
+    second: hex_barrier_hit_33
+  - first:
+      213: -1519472461955002106
+    second: hex_barrier_hit_34
+  - first:
+      213: 2558340558823909478
+    second: hex_barrier_hit_35
+  - first:
+      213: 2058559388004225712
+    second: hex_barrier_hit_36
+  - first:
+      213: 3505704904684638194
+    second: hex_barrier_hit_37
+  - first:
+      213: -1443326040399713349
+    second: hex_barrier_hit_38
+  - first:
+      213: 7805715990962923934
+    second: hex_barrier_hit_39
+  - first:
+      213: -8788546798961014718
+    second: hex_barrier_hit_40
+  - first:
+      213: -7307888122074113327
+    second: hex_barrier_hit_41
+  - first:
+      213: -135516374437213335
+    second: hex_barrier_hit_42
+  - first:
+      213: -3568033467030034949
+    second: hex_barrier_hit_43
+  - first:
+      213: -7451667831198609764
+    second: hex_barrier_hit_44
+  - first:
+      213: 6995126294426253853
+    second: hex_barrier_hit_45
+  - first:
+      213: 8769853310369748703
+    second: hex_barrier_hit_46
+  - first:
+      213: 2304801096017282190
+    second: hex_barrier_hit_47
+  - first:
+      213: -2465874505017056334
+    second: hex_barrier_hit_48
+  - first:
+      213: 9041198699881531356
+    second: hex_barrier_hit_49
+  - first:
+      213: -6298688442427267187
+    second: hex_barrier_hit_50
+  - first:
+      213: -610064233544736578
+    second: hex_barrier_hit_51
+  - first:
+      213: -4889989065009437539
+    second: hex_barrier_hit_52
+  - first:
+      213: -5458836258712337003
+    second: hex_barrier_hit_53
+  - first:
+      213: -8142606818907781621
+    second: hex_barrier_hit_54
+  - first:
+      213: -3503410719912126090
+    second: hex_barrier_hit_55
+  - first:
+      213: -250035466318371285
+    second: hex_barrier_hit_56
+  - first:
+      213: 153641758298656180
+    second: hex_barrier_hit_57
+  - first:
+      213: 7843429626710962944
+    second: hex_barrier_hit_58
+  - first:
+      213: 1916631175853784600
+    second: hex_barrier_hit_59
+  - first:
+      213: 3982410533227800057
+    second: hex_barrier_hit_60
+  - first:
+      213: -7644254063302896119
+    second: hex_barrier_hit_61
+  - first:
+      213: -2843583162502675585
+    second: hex_barrier_hit_62
+  - first:
+      213: 6509228071204511595
+    second: hex_barrier_hit_63
+  - first:
+      213: 6250257392222620
+    second: hex_barrier_hit_64
+  - first:
+      213: 1421447151201489074
+    second: hex_barrier_hit_65
+  - first:
+      213: 2805576505645299717
+    second: hex_barrier_hit_66
+  - first:
+      213: -5679605661245626323
+    second: hex_barrier_hit_67
+  - first:
+      213: 4386307478885020965
+    second: hex_barrier_hit_68
+  - first:
+      213: -2680014858977101916
+    second: hex_barrier_hit_69
+  - first:
+      213: -3729373176131778379
+    second: hex_barrier_hit_70
+  - first:
+      213: 6892517735355299177
+    second: hex_barrier_hit_71
+  - first:
+      213: -5459454867284858526
+    second: hex_barrier_hit_72
+  - first:
+      213: -2845230202535473673
+    second: hex_barrier_hit_73
+  - first:
+      213: 6498527941142408375
+    second: hex_barrier_hit_74
+  - first:
+      213: 2576898459265933505
+    second: hex_barrier_hit_75
+  - first:
+      213: -698351718190274209
+    second: hex_barrier_hit_76
+  - first:
+      213: -2036719598092196031
+    second: hex_barrier_hit_77
+  - first:
+      213: -181276962268002678
+    second: hex_barrier_hit_78
+  - first:
+      213: -4964882730352711740
+    second: hex_barrier_hit_79
+  - first:
+      213: 6554547454535938878
+    second: hex_barrier_hit_80
+  - first:
+      213: 5275212067883405
+    second: hex_barrier_hit_81
+  - first:
+      213: -7476469284036575419
+    second: hex_barrier_hit_82
+  - first:
+      213: 6097292324394039243
+    second: hex_barrier_hit_83
+  - first:
+      213: -2193235031444902515
+    second: hex_barrier_hit_84
+  - first:
+      213: 5619465502194862345
+    second: hex_barrier_hit_85
+  - first:
+      213: 2601055457779979573
+    second: hex_barrier_hit_86
+  - first:
+      213: 4888455185043008318
+    second: hex_barrier_hit_87
+  - first:
+      213: 8949392934111180433
+    second: hex_barrier_hit_88
+  - first:
+      213: -4504240996275655549
+    second: hex_barrier_hit_89
+  - first:
+      213: -3884111192667825633
+    second: hex_barrier_hit_90
+  - first:
+      213: -603488689722214529
+    second: hex_barrier_hit_91
+  - first:
+      213: -6328928857587216319
+    second: hex_barrier_hit_92
+  - first:
+      213: 1127032616048529239
+    second: hex_barrier_hit_93
+  - first:
+      213: -7248806293695614966
+    second: hex_barrier_hit_94
+  - first:
+      213: 991559718767308669
+    second: hex_barrier_hit_95
+  - first:
+      213: -3695537047105150572
+    second: hex_barrier_hit_96
+  - first:
+      213: -7538548339964304129
+    second: hex_barrier_hit_97
+  - first:
+      213: -4925757023888069785
+    second: hex_barrier_hit_98
+  - first:
+      213: 4612647611513034149
+    second: hex_barrier_hit_99
+  - first:
+      213: -5880545797870067108
+    second: hex_barrier_hit_100
+  - first:
+      213: 5588120700595023106
+    second: hex_barrier_hit_101
+  - first:
+      213: 730477467017136679
+    second: hex_barrier_hit_102
+  - first:
+      213: 8763011966730563692
+    second: hex_barrier_hit_103
+  - first:
+      213: 965702680237082238
+    second: hex_barrier_hit_104
+  - first:
+      213: 6869376252636294825
+    second: hex_barrier_hit_105
+  - first:
+      213: -1578248545220710744
+    second: hex_barrier_hit_106
+  - first:
+      213: -5384701982430382820
+    second: hex_barrier_hit_107
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: hex_barrier_hit_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 80
+        width: 64
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54c0e589c9f000480800000000000000
+      internalID: -8935124495457448891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex_barrier_hit_01
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 80
+        width: 64
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0519f9c4694bf720800000000000000
+      internalID: 2880977083867665675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex_barrier_hit_02
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 80
+        width: 64
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db8ebb034caac0bb0800000000000000
+      internalID: -4968408529288566595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex_barrier_hit_03
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 80
+        width: 64
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 742cabf85bea0ff50800000000000000
+      internalID: 6913217522837406279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex_barrier_hit_04
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 80
+        width: 64
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f50f6b42f2b428e0800000000000000
+      internalID: -1719052404031289868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex_barrier_hit_05
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 80
+        width: 64
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6dbb2e801a58d800800000000000000
+      internalID: 637358374424132974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex_barrier_hit_06
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 80
+        width: 64
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f83f3a5b8a6e7a40800000000000000
+      internalID: 5367844952619301108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex_barrier_hit_07
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 80
+        width: 64
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a21ae5696183b8b80800000000000000
+      internalID: -8391551811011567318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex_barrier_hit_08
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 80
+        width: 64
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 574b29d10f81b7a30800000000000000
+      internalID: 4213989295902602357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex_barrier_hit_09
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 80
+        width: 64
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45a18013e044e9680800000000000000
+      internalID: -8746478598564079020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex_barrier_hit_10
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 80
+        width: 64
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c62a11c6fa0c99a10800000000000000
+      internalID: 1916774976087761516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex_barrier_hit_11
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 80
+        width: 64
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b71ea984d6bc65ec0800000000000000
+      internalID: -3578449183669296773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex_barrier_hit_12
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 80
+        width: 64
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9c74c1a18b7a2210800000000000000
+      internalID: 1308994438399556765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex_barrier_hit_13
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 80
+        width: 64
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e254258a9049438c0800000000000000
+      internalID: -4020425798135429842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex_barrier_hit_14
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 80
+        width: 64
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ff1906d359d47290800000000000000
+      internalID: -7893445292777201677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex_barrier_hit_15
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 80
+        width: 64
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c0e4153284969720800000000000000
+      internalID: 2852630700943007938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex_barrier_hit_16
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 80
+        width: 64
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1dd7eb8f188c0d30800000000000000
+      internalID: 4399040605106724123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex_barrier_hit_17
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 80
+        width: 64
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 080931a00ab2998f0800000000000000
+      internalID: -533347114502877056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex_barrier_hit_18
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 80
+        width: 64
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0a825c319d707470800000000000000
+      internalID: 8390344168527006222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex_barrier_hit_19
+      rect:
+        serializedVersion: 2
+        x: 1216
+        y: 80
+        width: 64
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6b56b6963f0b2290800000000000000
+      internalID: -7914215193042330772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex_barrier_hit_20
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 80
+        width: 64
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 401ef6d6a843d1c80800000000000000
+      internalID: -8350460364928851708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex_barrier_hit_21
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 80
+        width: 64
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b37e318e574aa130800000000000000
+      internalID: 3578751325120132018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex_barrier_hit_22
+      rect:
+        serializedVersion: 2
+        x: 1408
+        y: 80
+        width: 64
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d165f8ba2acbe91f0800000000000000
+      internalID: -1036183457399613923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex_barrier_hit_23
+      rect:
+        serializedVersion: 2
+        x: 1472
+        y: 80
+        width: 64
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 120341d7de1c2c410800000000000000
+      internalID: 1495971251990310945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex_barrier_hit_24
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 80
+        width: 64
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cb3e870a405168e0800000000000000
+      internalID: -1701990905284772921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex_barrier_hit_25
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 80
+        width: 64
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45f59b12b0b98f450800000000000000
+      internalID: 6122814165522931540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex_barrier_hit_26
+      rect:
+        serializedVersion: 2
+        x: 1664
+        y: 80
+        width: 64
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d9a4a0693e5742a0800000000000000
+      internalID: -6753325515691218478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex_barrier_hit_27
+      rect:
+        serializedVersion: 2
+        x: 1728
+        y: 80
+        width: 64
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 348435cc7066e2e30800000000000000
+      internalID: 4480630862959036483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex_barrier_hit_28
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 80
+        width: 64
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 235188650ae79ce70800000000000000
+      internalID: 9135972546209387826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex_barrier_hit_29
+      rect:
+        serializedVersion: 2
+        x: 1856
+        y: 80
+        width: 64
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e751eaf9f0fd3490800000000000000
+      internalID: -7764785226070272023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex_barrier_hit_30
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 80
+        width: 64
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0695086e698bfbb80800000000000000
+      internalID: -8376773823634056864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex_barrier_hit_31
+      rect:
+        serializedVersion: 2
+        x: 1984
+        y: 80
+        width: 64
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cfd909b5c54e10e0800000000000000
+      internalID: -2297322044397068346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex_barrier_hit_32
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 64
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 881898dc4c18ba070800000000000000
+      internalID: 8118725435527365000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex_barrier_hit_33
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 0
+        width: 64
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9012b2d965fe93c50800000000000000
+      internalID: 6645605880444952841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex_barrier_hit_34
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 64
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6011f2ba8dfb9eae0800000000000000
+      internalID: -1519472461955002106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex_barrier_hit_35
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 64
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6686c2ffe2d018320800000000000000
+      internalID: 2558340558823909478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex_barrier_hit_36
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 64
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b2990f4bd8719c10800000000000000
+      internalID: 2058559388004225712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex_barrier_hit_37
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 0
+        width: 64
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ff821b6904c6a030800000000000000
+      internalID: 3505704904684638194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex_barrier_hit_38
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 64
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbb67e20d9648fbe0800000000000000
+      internalID: -1443326040399713349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex_barrier_hit_39
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 0
+        width: 64
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e996eea5659735c60800000000000000
+      internalID: 7805715990962923934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex_barrier_hit_40
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 64
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2484804004fc80680800000000000000
+      internalID: -8788546798961014718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex_barrier_hit_41
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 0
+        width: 64
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dad979c87a259a90800000000000000
+      internalID: -7307888122074113327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex_barrier_hit_42
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 0
+        width: 64
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96bcb60539c8e1ef0800000000000000
+      internalID: -135516374437213335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hex_barrier_hit_43
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 0
+        width: 64
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf528fa477ccb7ec0800000000000000
+      internalID: -3568033467030034949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 33c5283c5fa2e874eb15debeec5115e7
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      hex_barrier_hit_00: -8935124495457448891
+      hex_barrier_hit_01: 2880977083867665675
+      hex_barrier_hit_02: -4968408529288566595
+      hex_barrier_hit_03: 6913217522837406279
+      hex_barrier_hit_04: -1719052404031289868
+      hex_barrier_hit_05: 637358374424132974
+      hex_barrier_hit_06: 5367844952619301108
+      hex_barrier_hit_07: -8391551811011567318
+      hex_barrier_hit_08: 4213989295902602357
+      hex_barrier_hit_09: -8746478598564079020
+      hex_barrier_hit_10: 1916774976087761516
+      hex_barrier_hit_11: -3578449183669296773
+      hex_barrier_hit_12: 1308994438399556765
+      hex_barrier_hit_13: -4020425798135429842
+      hex_barrier_hit_14: -7893445292777201677
+      hex_barrier_hit_15: 2852630700943007938
+      hex_barrier_hit_16: 4399040605106724123
+      hex_barrier_hit_17: -533347114502877056
+      hex_barrier_hit_18: 8390344168527006222
+      hex_barrier_hit_19: -7914215193042330772
+      hex_barrier_hit_20: -8350460364928851708
+      hex_barrier_hit_21: 3578751325120132018
+      hex_barrier_hit_22: -1036183457399613923
+      hex_barrier_hit_23: 1495971251990310945
+      hex_barrier_hit_24: -1701990905284772921
+      hex_barrier_hit_25: 6122814165522931540
+      hex_barrier_hit_26: -6753325515691218478
+      hex_barrier_hit_27: 4480630862959036483
+      hex_barrier_hit_28: 9135972546209387826
+      hex_barrier_hit_29: -7764785226070272023
+      hex_barrier_hit_30: -8376773823634056864
+      hex_barrier_hit_31: -2297322044397068346
+      hex_barrier_hit_32: 8118725435527365000
+      hex_barrier_hit_33: 6645605880444952841
+      hex_barrier_hit_34: -1519472461955002106
+      hex_barrier_hit_35: 2558340558823909478
+      hex_barrier_hit_36: 2058559388004225712
+      hex_barrier_hit_37: 3505704904684638194
+      hex_barrier_hit_38: -1443326040399713349
+      hex_barrier_hit_39: 7805715990962923934
+      hex_barrier_hit_40: -8788546798961014718
+      hex_barrier_hit_41: -7307888122074113327
+      hex_barrier_hit_42: -135516374437213335
+      hex_barrier_hit_43: -3568033467030034949
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

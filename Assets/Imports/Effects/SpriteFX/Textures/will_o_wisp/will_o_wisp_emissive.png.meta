@@ -1,0 +1,2172 @@
+fileFormatVersion: 2
+guid: f6178f3e6a35a9c4eb46679faab272e2
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6449286750347006637
+    second: will_o_wisp_emissive_0
+  - first:
+      213: -8977996925498632549
+    second: will_o_wisp_emissive_1
+  - first:
+      213: 6670855407386832505
+    second: will_o_wisp_emissive_2
+  - first:
+      213: 3013966864772721787
+    second: will_o_wisp_emissive_3
+  - first:
+      213: 3256600960405034986
+    second: will_o_wisp_emissive_4
+  - first:
+      213: 5006034766409933848
+    second: will_o_wisp_emissive_5
+  - first:
+      213: -4671369731811044730
+    second: will_o_wisp_emissive_6
+  - first:
+      213: -2744175693913650267
+    second: will_o_wisp_emissive_7
+  - first:
+      213: -7729747407667874059
+    second: will_o_wisp_emissive_8
+  - first:
+      213: 8251468436506096431
+    second: will_o_wisp_emissive_9
+  - first:
+      213: -5086604649457335510
+    second: will_o_wisp_emissive_10
+  - first:
+      213: -6660927494198745272
+    second: will_o_wisp_emissive_11
+  - first:
+      213: 6770555863527914798
+    second: will_o_wisp_emissive_12
+  - first:
+      213: -7003448149967881594
+    second: will_o_wisp_emissive_13
+  - first:
+      213: -4989970113937079363
+    second: will_o_wisp_emissive_14
+  - first:
+      213: -6151997513297950401
+    second: will_o_wisp_emissive_15
+  - first:
+      213: -697111084818418846
+    second: will_o_wisp_emissive_16
+  - first:
+      213: -1246641091434102218
+    second: will_o_wisp_emissive_17
+  - first:
+      213: -3366301253614491332
+    second: will_o_wisp_emissive_18
+  - first:
+      213: 8570470363970561313
+    second: will_o_wisp_emissive_19
+  - first:
+      213: 4796286476293793406
+    second: will_o_wisp_emissive_20
+  - first:
+      213: 1199727196091854523
+    second: will_o_wisp_emissive_21
+  - first:
+      213: -8720073923421304396
+    second: will_o_wisp_emissive_22
+  - first:
+      213: -1944877204033215699
+    second: will_o_wisp_emissive_23
+  - first:
+      213: -3607074155200335150
+    second: will_o_wisp_emissive_24
+  - first:
+      213: -677016516961534920
+    second: will_o_wisp_emissive_25
+  - first:
+      213: 1128551796507241886
+    second: will_o_wisp_emissive_26
+  - first:
+      213: 4328911253673263218
+    second: will_o_wisp_emissive_27
+  - first:
+      213: -4845225593778844361
+    second: will_o_wisp_emissive_28
+  - first:
+      213: 7915562207832359568
+    second: will_o_wisp_emissive_29
+  - first:
+      213: -8239956880630973328
+    second: will_o_wisp_emissive_30
+  - first:
+      213: -2204398104957336672
+    second: will_o_wisp_emissive_31
+  - first:
+      213: -8868749437676145468
+    second: will_o_wisp_emissive_32
+  - first:
+      213: 42526987972813123
+    second: will_o_wisp_emissive_33
+  - first:
+      213: -5986725114171068122
+    second: will_o_wisp_emissive_34
+  - first:
+      213: 3612358937448601132
+    second: will_o_wisp_emissive_35
+  - first:
+      213: 8929067311091833610
+    second: will_o_wisp_emissive_36
+  - first:
+      213: 7864094401188704551
+    second: will_o_wisp_emissive_37
+  - first:
+      213: -1607126257801773160
+    second: will_o_wisp_emissive_38
+  - first:
+      213: 5029241892835773438
+    second: will_o_wisp_emissive_39
+  - first:
+      213: -5362763463334579464
+    second: will_o_wisp_emissive_40
+  - first:
+      213: 2082753223904277601
+    second: will_o_wisp_emissive_41
+  - first:
+      213: 5706959868970180403
+    second: will_o_wisp_emissive_42
+  - first:
+      213: 56928143635021235
+    second: will_o_wisp_emissive_43
+  - first:
+      213: 5688780446107961739
+    second: will_o_wisp_emissive_44
+  - first:
+      213: -6290570514315477871
+    second: will_o_wisp_emissive_45
+  - first:
+      213: 6418190581184314072
+    second: will_o_wisp_emissive_46
+  - first:
+      213: 1761724807910546415
+    second: will_o_wisp_emissive_47
+  - first:
+      213: 2952260262918685419
+    second: will_o_wisp_emissive_48
+  - first:
+      213: 4377390264636081917
+    second: will_o_wisp_emissive_49
+  - first:
+      213: 7415281902161935001
+    second: will_o_wisp_emissive_50
+  - first:
+      213: 4931483301590343761
+    second: will_o_wisp_emissive_51
+  - first:
+      213: -3490255805360521423
+    second: will_o_wisp_emissive_52
+  - first:
+      213: -3124533361933373857
+    second: will_o_wisp_emissive_53
+  - first:
+      213: 2978616885877278919
+    second: will_o_wisp_emissive_54
+  - first:
+      213: 8891164786606580454
+    second: will_o_wisp_emissive_55
+  - first:
+      213: 7837015124527014696
+    second: will_o_wisp_emissive_56
+  - first:
+      213: -7482934650879265068
+    second: will_o_wisp_emissive_57
+  - first:
+      213: -926756025900238237
+    second: will_o_wisp_emissive_58
+  - first:
+      213: -8917796855299499901
+    second: will_o_wisp_emissive_59
+  - first:
+      213: -5868598016501266568
+    second: will_o_wisp_emissive_60
+  - first:
+      213: 1627504770709209120
+    second: will_o_wisp_emissive_61
+  - first:
+      213: 3086601213872742513
+    second: will_o_wisp_emissive_62
+  - first:
+      213: -8382602462602946890
+    second: will_o_wisp_emissive_63
+  - first:
+      213: -294932419734103794
+    second: will_o_wisp_emissive_64
+  - first:
+      213: 5847538860640102102
+    second: will_o_wisp_emissive_65
+  - first:
+      213: -4601409649200963294
+    second: will_o_wisp_emissive_66
+  - first:
+      213: -7004905552075373317
+    second: will_o_wisp_emissive_67
+  - first:
+      213: 144805539602941758
+    second: will_o_wisp_emissive_68
+  - first:
+      213: 224814968928973311
+    second: will_o_wisp_emissive_69
+  - first:
+      213: -8323743601074074783
+    second: will_o_wisp_emissive_70
+  - first:
+      213: 6804041455612926595
+    second: will_o_wisp_emissive_71
+  - first:
+      213: -5499709453862222737
+    second: will_o_wisp_emissive_72
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: will_o_wisp_emissive_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 64
+        width: 48
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da211113128708950800000000000000
+      internalID: 6449286750347006637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: will_o_wisp_emissive_01
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 64
+        width: 48
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b96da1d1d5fb76380800000000000000
+      internalID: -8977996925498632549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: will_o_wisp_emissive_02
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 64
+        width: 48
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97e294936a3a39c50800000000000000
+      internalID: 6670855407386832505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: will_o_wisp_emissive_03
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 64
+        width: 48
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7c639315e2c3d920800000000000000
+      internalID: 3013966864772721787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: will_o_wisp_emissive_04
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 64
+        width: 48
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae7532cb155c13d20800000000000000
+      internalID: 3256600960405034986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: will_o_wisp_emissive_05
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 64
+        width: 48
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 814ae11d812097540800000000000000
+      internalID: 5006034766409933848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: will_o_wisp_emissive_06
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 64
+        width: 48
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68214e89af5fb2fb0800000000000000
+      internalID: -4671369731811044730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: will_o_wisp_emissive_07
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 64
+        width: 48
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ab0403eebabae9d0800000000000000
+      internalID: -2744175693913650267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: will_o_wisp_emissive_08
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 64
+        width: 48
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f6b57acfab6ab490800000000000000
+      internalID: -7729747407667874059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: will_o_wisp_emissive_09
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 64
+        width: 48
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f233b4923da138270800000000000000
+      internalID: 8251468436506096431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: will_o_wisp_emissive_10
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 64
+        width: 48
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a23ce347500c869b0800000000000000
+      internalID: -5086604649457335510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: will_o_wisp_emissive_11
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 64
+        width: 48
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 847a6a13cb1af83a0800000000000000
+      internalID: -6660927494198745272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: will_o_wisp_emissive_12
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 64
+        width: 48
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2df4899fa8d5fd50800000000000000
+      internalID: 6770555863527914798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: will_o_wisp_emissive_13
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 64
+        width: 48
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68a3c427301cece90800000000000000
+      internalID: -7003448149967881594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: will_o_wisp_emissive_14
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 64
+        width: 48
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db307fe8e9010cab0800000000000000
+      internalID: -4989970113937079363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: will_o_wisp_emissive_15
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 64
+        width: 48
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f390ac83bd6bf9aa0800000000000000
+      internalID: -6151997513297950401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: will_o_wisp_emissive_16
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 64
+        width: 48
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 263396c692d5356f0800000000000000
+      internalID: -697111084818418846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: will_o_wisp_emissive_17
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 64
+        width: 48
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6324aa6488a03bee0800000000000000
+      internalID: -1246641091434102218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: will_o_wisp_emissive_18
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 64
+        width: 48
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c392b5368de7841d0800000000000000
+      internalID: -3366301253614491332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: will_o_wisp_emissive_19
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 64
+        width: 48
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1256a72436d60f670800000000000000
+      internalID: 8570470363970561313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: will_o_wisp_emissive_20
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 64
+        width: 48
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e76608c6325df8240800000000000000
+      internalID: 4796286476293793406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: will_o_wisp_emissive_21
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 64
+        width: 48
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbe2e66478946a010800000000000000
+      internalID: 1199727196091854523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: will_o_wisp_emissive_22
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 64
+        width: 48
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b98353b7f21cf680800000000000000
+      internalID: -8720073923421304396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: will_o_wisp_emissive_23
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 64
+        width: 48
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2368d1cc786205e0800000000000000
+      internalID: -1944877204033215699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: will_o_wisp_emissive_24
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 64
+        width: 48
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d2baccba2911fdc0800000000000000
+      internalID: -3607074155200335150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: will_o_wisp_emissive_25
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 64
+        width: 48
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83c7f679011ca96f0800000000000000
+      internalID: -677016516961534920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: will_o_wisp_emissive_26
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 64
+        width: 48
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9d617d21eb69af00800000000000000
+      internalID: 1128551796507241886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: will_o_wisp_emissive_27
+      rect:
+        serializedVersion: 2
+        x: 1296
+        y: 64
+        width: 48
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 270c26389d1631c30800000000000000
+      internalID: 4328911253673263218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: will_o_wisp_emissive_28
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 64
+        width: 48
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73d4e2a5efc42ccb0800000000000000
+      internalID: -4845225593778844361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: will_o_wisp_emissive_29
+      rect:
+        serializedVersion: 2
+        x: 1392
+        y: 64
+        width: 48
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 092ca5bb3e9b9dd60800000000000000
+      internalID: 7915562207832359568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: will_o_wisp_emissive_30
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 64
+        width: 48
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07c747dcfdac5ad80800000000000000
+      internalID: -8239956880630973328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: will_o_wisp_emissive_31
+      rect:
+        serializedVersion: 2
+        x: 1488
+        y: 64
+        width: 48
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a3497a5a976861e0800000000000000
+      internalID: -2204398104957336672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: will_o_wisp_emissive_32
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 64
+        width: 48
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c43e55006fdbe480800000000000000
+      internalID: -8868749437676145468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: will_o_wisp_emissive_33
+      rect:
+        serializedVersion: 2
+        x: 1584
+        y: 64
+        width: 48
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 341ac7bf116179000800000000000000
+      internalID: 42526987972813123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: will_o_wisp_emissive_34
+      rect:
+        serializedVersion: 2
+        x: 1632
+        y: 64
+        width: 48
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6217ce94a31eaeca0800000000000000
+      internalID: -5986725114171068122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: will_o_wisp_emissive_35
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 64
+        width: 48
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c26d4d3805da12230800000000000000
+      internalID: 3612358937448601132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: will_o_wisp_emissive_36
+      rect:
+        serializedVersion: 2
+        x: 1728
+        y: 64
+        width: 48
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0b5e25496b6aeb70800000000000000
+      internalID: 8929067311091833610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: will_o_wisp_emissive_37
+      rect:
+        serializedVersion: 2
+        x: 1776
+        y: 64
+        width: 48
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 721bdfe2130e22d60800000000000000
+      internalID: 7864094401188704551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: will_o_wisp_emissive_38
+      rect:
+        serializedVersion: 2
+        x: 1824
+        y: 64
+        width: 48
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89fb586fe2752b9e0800000000000000
+      internalID: -1607126257801773160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: will_o_wisp_emissive_39
+      rect:
+        serializedVersion: 2
+        x: 1872
+        y: 64
+        width: 48
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efb4dfffad47bc540800000000000000
+      internalID: 5029241892835773438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: will_o_wisp_emissive_40
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 64
+        width: 48
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f2bf711b03a395b0800000000000000
+      internalID: -5362763463334579464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: will_o_wisp_emissive_41
+      rect:
+        serializedVersion: 2
+        x: 1968
+        y: 64
+        width: 48
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1643d91b50d67ec10800000000000000
+      internalID: 2082753223904277601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: will_o_wisp_emissive_42
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 48
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33f906993c1333f40800000000000000
+      internalID: 5706959868970180403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: will_o_wisp_emissive_43
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 0
+        width: 48
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bd761358df3ac000800000000000000
+      internalID: 56928143635021235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: will_o_wisp_emissive_44
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 0
+        width: 48
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b89047fdcab92fe40800000000000000
+      internalID: 5688780446107961739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: will_o_wisp_emissive_45
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 0
+        width: 48
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19cfda3327763b8a0800000000000000
+      internalID: -6290570514315477871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: will_o_wisp_emissive_46
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 48
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8dabf3c145ef11950800000000000000
+      internalID: 6418190581184314072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: will_o_wisp_emissive_47
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 0
+        width: 48
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: feb5087f067e27810800000000000000
+      internalID: 1761724807910546415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: will_o_wisp_emissive_48
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 0
+        width: 48
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be205cf311988f820800000000000000
+      internalID: 2952260262918685419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: will_o_wisp_emissive_49
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 0
+        width: 48
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df603e6d04d9fbc30800000000000000
+      internalID: 4377390264636081917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: will_o_wisp_emissive_50
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 48
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99abeb72a9f58e660800000000000000
+      internalID: 7415281902161935001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: will_o_wisp_emissive_51
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 0
+        width: 48
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15020174fe5207440800000000000000
+      internalID: 4931483301590343761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: will_o_wisp_emissive_52
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 0
+        width: 48
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13fbd3256de109fc0800000000000000
+      internalID: -3490255805360521423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: will_o_wisp_emissive_53
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 0
+        width: 48
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5eaa19367d63a4d0800000000000000
+      internalID: -3124533361933373857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: will_o_wisp_emissive_54
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 0
+        width: 48
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c802bcb64c265920800000000000000
+      internalID: 2978616885877278919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: will_o_wisp_emissive_55
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 0
+        width: 48
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e2a5291443c36b70800000000000000
+      internalID: 8891164786606580454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: will_o_wisp_emissive_56
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 0
+        width: 48
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 823ebc4cbbba2cc60800000000000000
+      internalID: 7837015124527014696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: will_o_wisp_emissive_57
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 0
+        width: 48
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d631e0d496472890800000000000000
+      internalID: -7482934650879265068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: will_o_wisp_emissive_58
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 48
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36a73cafd408323f0800000000000000
+      internalID: -926756025900238237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: will_o_wisp_emissive_59
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 0
+        width: 48
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38817c4320f9d3480800000000000000
+      internalID: -8917796855299499901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: will_o_wisp_emissive_60
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 0
+        width: 48
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87741e8723d8e8ea0800000000000000
+      internalID: -5868598016501266568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: will_o_wisp_emissive_61
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 0
+        width: 48
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 020406057fe069610800000000000000
+      internalID: 1627504770709209120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: will_o_wisp_emissive_62
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 0
+        width: 48
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 170ac24537fc5da20800000000000000
+      internalID: 3086601213872742513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: will_o_wisp_emissive_63
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 0
+        width: 48
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b69c3329730bab80800000000000000
+      internalID: -8382602462602946890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: will_o_wisp_emissive_64
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 0
+        width: 48
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e099001e68038ebf0800000000000000
+      internalID: -294932419734103794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: will_o_wisp_emissive_65
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 0
+        width: 48
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d6eeb6bc91a62150800000000000000
+      internalID: 5847538860640102102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: will_o_wisp_emissive_66
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 0
+        width: 48
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2216259ad428420c0800000000000000
+      internalID: -4601409649200963294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: will_o_wisp_emissive_67
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 0
+        width: 48
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf4c263938399ce90800000000000000
+      internalID: -7004905552075373317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: will_o_wisp_emissive_68
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 0
+        width: 48
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e37ca8dfed3720200800000000000000
+      internalID: 144805539602941758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: will_o_wisp_emissive_69
+      rect:
+        serializedVersion: 2
+        x: 1296
+        y: 0
+        width: 48
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff1b33be504be1300800000000000000
+      internalID: 224814968928973311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: will_o_wisp_emissive_70
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 0
+        width: 48
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16b8c80cb4f1c7c80800000000000000
+      internalID: -8323743601074074783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: will_o_wisp_emissive_71
+      rect:
+        serializedVersion: 2
+        x: 1392
+        y: 0
+        width: 48
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38a17de87afcc6e50800000000000000
+      internalID: 6804041455612926595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: will_o_wisp_emissive_72
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 0
+        width: 48
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f644fa2f36b1da3b0800000000000000
+      internalID: -5499709453862222737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: will_o_wisp_emissive_73
+      rect:
+        serializedVersion: 2
+        x: 1488
+        y: 0
+        width: 48
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: be37ca26797fa3e4f89bbacb9e2409d2
+      internalID: -615784894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: will_o_wisp_emissive_74
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 0
+        width: 48
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d00e41bebb2daa942aa0d68048ad885e
+      internalID: 1780093612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: will_o_wisp_emissive_75
+      rect:
+        serializedVersion: 2
+        x: 1584
+        y: 0
+        width: 48
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 95bd4ae6dc7f2d14daa4482dcf858f6b
+      internalID: -1854942019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: will_o_wisp_emissive_76
+      rect:
+        serializedVersion: 2
+        x: 1632
+        y: 0
+        width: 48
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0f69dd6d059711c449d4d8bb428acae4
+      internalID: 930447808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: will_o_wisp_emissive_77
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 0
+        width: 48
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 43efb3d4ca601eb4988ea3ecddb7567e
+      internalID: -158622928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 9f2af6d5738e2df449178481e4d0d602
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      will_o_wisp_emissive_00: 6449286750347006637
+      will_o_wisp_emissive_01: -8977996925498632549
+      will_o_wisp_emissive_02: 6670855407386832505
+      will_o_wisp_emissive_03: 3013966864772721787
+      will_o_wisp_emissive_04: 3256600960405034986
+      will_o_wisp_emissive_05: 5006034766409933848
+      will_o_wisp_emissive_06: -4671369731811044730
+      will_o_wisp_emissive_07: -2744175693913650267
+      will_o_wisp_emissive_08: -7729747407667874059
+      will_o_wisp_emissive_09: 8251468436506096431
+      will_o_wisp_emissive_10: -5086604649457335510
+      will_o_wisp_emissive_11: -6660927494198745272
+      will_o_wisp_emissive_12: 6770555863527914798
+      will_o_wisp_emissive_13: -7003448149967881594
+      will_o_wisp_emissive_14: -4989970113937079363
+      will_o_wisp_emissive_15: -6151997513297950401
+      will_o_wisp_emissive_16: -697111084818418846
+      will_o_wisp_emissive_17: -1246641091434102218
+      will_o_wisp_emissive_18: -3366301253614491332
+      will_o_wisp_emissive_19: 8570470363970561313
+      will_o_wisp_emissive_20: 4796286476293793406
+      will_o_wisp_emissive_21: 1199727196091854523
+      will_o_wisp_emissive_22: -8720073923421304396
+      will_o_wisp_emissive_23: -1944877204033215699
+      will_o_wisp_emissive_24: -3607074155200335150
+      will_o_wisp_emissive_25: -677016516961534920
+      will_o_wisp_emissive_26: 1128551796507241886
+      will_o_wisp_emissive_27: 4328911253673263218
+      will_o_wisp_emissive_28: -4845225593778844361
+      will_o_wisp_emissive_29: 7915562207832359568
+      will_o_wisp_emissive_30: -8239956880630973328
+      will_o_wisp_emissive_31: -2204398104957336672
+      will_o_wisp_emissive_32: -8868749437676145468
+      will_o_wisp_emissive_33: 42526987972813123
+      will_o_wisp_emissive_34: -5986725114171068122
+      will_o_wisp_emissive_35: 3612358937448601132
+      will_o_wisp_emissive_36: 8929067311091833610
+      will_o_wisp_emissive_37: 7864094401188704551
+      will_o_wisp_emissive_38: -1607126257801773160
+      will_o_wisp_emissive_39: 5029241892835773438
+      will_o_wisp_emissive_40: -5362763463334579464
+      will_o_wisp_emissive_41: 2082753223904277601
+      will_o_wisp_emissive_42: 5706959868970180403
+      will_o_wisp_emissive_43: 56928143635021235
+      will_o_wisp_emissive_44: 5688780446107961739
+      will_o_wisp_emissive_45: -6290570514315477871
+      will_o_wisp_emissive_46: 6418190581184314072
+      will_o_wisp_emissive_47: 1761724807910546415
+      will_o_wisp_emissive_48: 2952260262918685419
+      will_o_wisp_emissive_49: 4377390264636081917
+      will_o_wisp_emissive_50: 7415281902161935001
+      will_o_wisp_emissive_51: 4931483301590343761
+      will_o_wisp_emissive_52: -3490255805360521423
+      will_o_wisp_emissive_53: -3124533361933373857
+      will_o_wisp_emissive_54: 2978616885877278919
+      will_o_wisp_emissive_55: 8891164786606580454
+      will_o_wisp_emissive_56: 7837015124527014696
+      will_o_wisp_emissive_57: -7482934650879265068
+      will_o_wisp_emissive_58: -926756025900238237
+      will_o_wisp_emissive_59: -8917796855299499901
+      will_o_wisp_emissive_60: -5868598016501266568
+      will_o_wisp_emissive_61: 1627504770709209120
+      will_o_wisp_emissive_62: 3086601213872742513
+      will_o_wisp_emissive_63: -8382602462602946890
+      will_o_wisp_emissive_64: -294932419734103794
+      will_o_wisp_emissive_65: 5847538860640102102
+      will_o_wisp_emissive_66: -4601409649200963294
+      will_o_wisp_emissive_67: -7004905552075373317
+      will_o_wisp_emissive_68: 144805539602941758
+      will_o_wisp_emissive_69: 224814968928973311
+      will_o_wisp_emissive_70: -8323743601074074783
+      will_o_wisp_emissive_71: 6804041455612926595
+      will_o_wisp_emissive_72: -5499709453862222737
+      will_o_wisp_emissive_73: -615784894
+      will_o_wisp_emissive_74: 1780093612
+      will_o_wisp_emissive_75: -1854942019
+      will_o_wisp_emissive_76: 930447808
+      will_o_wisp_emissive_77: -158622928
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

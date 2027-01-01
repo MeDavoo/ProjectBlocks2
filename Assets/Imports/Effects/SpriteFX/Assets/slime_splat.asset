@@ -1,0 +1,244 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c817e140dbb084419594142282a6cd8, type: 3}
+  m_Name: slime_splat
+  m_EditorClassIdentifier: Assembly-CSharp::SpriteFX.SpriteFxAsset
+  effectName: slime_splat
+  effectType: splash
+  groupName: main
+  layerSummary: lobe0:shape, lobe1:shape, lobe2:shape, lobe3:shape, puddle:shape, puddle_top:shape, puddle_sheen:shape, puddle_sheen2:shape, strand_b1_tip:shape, strand_b1_root:shape, strand_b2_tip:shape, strand_b2_root:shape, strand_b3_tip:shape, strand_b3_root:shape, strand_b4_tip:shape, strand_b4_root:shape, strand_b5_tip:shape, strand_b5_root:shape, neck:shape, mound_rim:shape, mound:shape, mound_mid:shape, mound_lime:shape, mound_spec:shape, b1:shape, b1_spec:shape, b2:shape, b2_spec:shape, b3:shape, b3_spec:shape, b4:shape, b4_spec:shape, b5:shape, b5_spec:shape
+  frameSize: {x: 80, y: 56}
+  anchorPixels: {x: 40, y: 54}
+  fps: 30
+  pixelsPerUnit: 16
+  loop: 0
+  hasAddLayer: 0
+  hasEmissiveLayer: 0
+  palette:
+  - {r: 0.09019608, g: 0.23921569, b: 0.16862746, a: 1}
+  - {r: 0.16470589, g: 0.49019608, b: 0.20392157, a: 1}
+  - {r: 0.29803923, g: 0.73333335, b: 0.21960784, a: 1}
+  - {r: 0.6392157, g: 0.9019608, b: 0.20784314, a: 1}
+  - {r: 0.9490196, g: 1, b: 0.8784314, a: 1}
+  frames:
+  - ticks: 1
+    durationMs: 33
+    phase: fall
+  - ticks: 1
+    durationMs: 34
+    phase: fall
+  - ticks: 1
+    durationMs: 33
+    phase: fall
+  - ticks: 1
+    durationMs: 33
+    phase: fall
+  - ticks: 1
+    durationMs: 34
+    phase: fall
+  - ticks: 1
+    durationMs: 33
+    phase: impact
+  - ticks: 1
+    durationMs: 33
+    phase: impact
+  - ticks: 1
+    durationMs: 34
+    phase: spread
+  - ticks: 1
+    durationMs: 33
+    phase: spread
+  - ticks: 1
+    durationMs: 33
+    phase: spread
+  - ticks: 1
+    durationMs: 34
+    phase: spread
+  - ticks: 1
+    durationMs: 33
+    phase: spread
+  - ticks: 1
+    durationMs: 33
+    phase: spread
+  - ticks: 1
+    durationMs: 34
+    phase: wobble
+  - ticks: 1
+    durationMs: 33
+    phase: wobble
+  - ticks: 1
+    durationMs: 33
+    phase: wobble
+  - ticks: 1
+    durationMs: 34
+    phase: wobble
+  - ticks: 1
+    durationMs: 33
+    phase: wobble
+  - ticks: 1
+    durationMs: 33
+    phase: wobble
+  - ticks: 1
+    durationMs: 34
+    phase: wobble
+  - ticks: 1
+    durationMs: 33
+    phase: wobble
+  - ticks: 1
+    durationMs: 33
+    phase: wobble
+  - ticks: 1
+    durationMs: 34
+    phase: wobble
+  - ticks: 1
+    durationMs: 33
+    phase: soak
+  - ticks: 1
+    durationMs: 33
+    phase: soak
+  - ticks: 1
+    durationMs: 34
+    phase: soak
+  - ticks: 1
+    durationMs: 33
+    phase: soak
+  - ticks: 1
+    durationMs: 33
+    phase: soak
+  - ticks: 1
+    durationMs: 34
+    phase: soak
+  - ticks: 1
+    durationMs: 33
+    phase: soak
+  - ticks: 1
+    durationMs: 33
+    phase: soak
+  - ticks: 1
+    durationMs: 34
+    phase: soak
+  - ticks: 1
+    durationMs: 33
+    phase: soak
+  - ticks: 1
+    durationMs: 33
+    phase: soak
+  - ticks: 1
+    durationMs: 34
+    phase: soak
+  - ticks: 1
+    durationMs: 33
+    phase: soak
+  - ticks: 1
+    durationMs: 33
+    phase: soak
+  - ticks: 1
+    durationMs: 34
+    phase: soak
+  - ticks: 1
+    durationMs: 33
+    phase: soak
+  - ticks: 1
+    durationMs: 33
+    phase: soak
+  - ticks: 1
+    durationMs: 34
+    phase: soak
+  - ticks: 1
+    durationMs: 33
+    phase: soak
+  - ticks: 1
+    durationMs: 33
+    phase: soak
+  - ticks: 1
+    durationMs: 34
+    phase: soak
+  - ticks: 1
+    durationMs: 33
+    phase: soak
+  tags:
+  - name: fall
+    from: 0
+    to: 4
+    loop: 0
+  - name: impact
+    from: 5
+    to: 6
+    loop: 0
+  - name: spread
+    from: 7
+    to: 12
+    loop: 0
+  - name: wobble
+    from: 13
+    to: 22
+    loop: 0
+  - name: soak
+    from: 23
+    to: 44
+    loop: 0
+  events:
+  - frame: 5
+    name: hit
+  sprites:
+  - {fileID: -7974134360120667606, guid: 3899f67f619f16247b906914077822e7, type: 3}
+  - {fileID: -3279937201208684249, guid: 3899f67f619f16247b906914077822e7, type: 3}
+  - {fileID: -6250289924668335815, guid: 3899f67f619f16247b906914077822e7, type: 3}
+  - {fileID: -401845055040709628, guid: 3899f67f619f16247b906914077822e7, type: 3}
+  - {fileID: -5574616248551253100, guid: 3899f67f619f16247b906914077822e7, type: 3}
+  - {fileID: 4713109129479883164, guid: 3899f67f619f16247b906914077822e7, type: 3}
+  - {fileID: 1825307862502948305, guid: 3899f67f619f16247b906914077822e7, type: 3}
+  - {fileID: -2722520557568525759, guid: 3899f67f619f16247b906914077822e7, type: 3}
+  - {fileID: -2869907702157697589, guid: 3899f67f619f16247b906914077822e7, type: 3}
+  - {fileID: -754255725783247708, guid: 3899f67f619f16247b906914077822e7, type: 3}
+  - {fileID: -4068219867044842591, guid: 3899f67f619f16247b906914077822e7, type: 3}
+  - {fileID: -425229178703755670, guid: 3899f67f619f16247b906914077822e7, type: 3}
+  - {fileID: 2286052468997915676, guid: 3899f67f619f16247b906914077822e7, type: 3}
+  - {fileID: -1849138603105714356, guid: 3899f67f619f16247b906914077822e7, type: 3}
+  - {fileID: 5977655353463953028, guid: 3899f67f619f16247b906914077822e7, type: 3}
+  - {fileID: 6231454959393542627, guid: 3899f67f619f16247b906914077822e7, type: 3}
+  - {fileID: 8659964323141755159, guid: 3899f67f619f16247b906914077822e7, type: 3}
+  - {fileID: 2446422186809876235, guid: 3899f67f619f16247b906914077822e7, type: 3}
+  - {fileID: 4297925343379935197, guid: 3899f67f619f16247b906914077822e7, type: 3}
+  - {fileID: -4012081682525066681, guid: 3899f67f619f16247b906914077822e7, type: 3}
+  - {fileID: -4432505786641842082, guid: 3899f67f619f16247b906914077822e7, type: 3}
+  - {fileID: -7799008544910883804, guid: 3899f67f619f16247b906914077822e7, type: 3}
+  - {fileID: -4315598474128299004, guid: 3899f67f619f16247b906914077822e7, type: 3}
+  - {fileID: 4934257352992758935, guid: 3899f67f619f16247b906914077822e7, type: 3}
+  - {fileID: 5999299827040234102, guid: 3899f67f619f16247b906914077822e7, type: 3}
+  - {fileID: 2597431396101869460, guid: 3899f67f619f16247b906914077822e7, type: 3}
+  - {fileID: -3637839939740784956, guid: 3899f67f619f16247b906914077822e7, type: 3}
+  - {fileID: 4668272676200429796, guid: 3899f67f619f16247b906914077822e7, type: 3}
+  - {fileID: -4584329619294914540, guid: 3899f67f619f16247b906914077822e7, type: 3}
+  - {fileID: -168074573534802408, guid: 3899f67f619f16247b906914077822e7, type: 3}
+  - {fileID: -3283362042633537181, guid: 3899f67f619f16247b906914077822e7, type: 3}
+  - {fileID: 7641321325270226295, guid: 3899f67f619f16247b906914077822e7, type: 3}
+  - {fileID: -1219084883943852044, guid: 3899f67f619f16247b906914077822e7, type: 3}
+  - {fileID: 2951769011453411649, guid: 3899f67f619f16247b906914077822e7, type: 3}
+  - {fileID: -4618828265059927364, guid: 3899f67f619f16247b906914077822e7, type: 3}
+  - {fileID: 3828064249741442917, guid: 3899f67f619f16247b906914077822e7, type: 3}
+  - {fileID: 3297413112226281076, guid: 3899f67f619f16247b906914077822e7, type: 3}
+  - {fileID: -2660957102030481265, guid: 3899f67f619f16247b906914077822e7, type: 3}
+  - {fileID: -592858146362361385, guid: 3899f67f619f16247b906914077822e7, type: 3}
+  - {fileID: -6330484496029394083, guid: 3899f67f619f16247b906914077822e7, type: 3}
+  - {fileID: 6840658940906741418, guid: 3899f67f619f16247b906914077822e7, type: 3}
+  - {fileID: -5763493454421163242, guid: 3899f67f619f16247b906914077822e7, type: 3}
+  - {fileID: -2462435986306331495, guid: 3899f67f619f16247b906914077822e7, type: 3}
+  - {fileID: 862885023153986293, guid: 3899f67f619f16247b906914077822e7, type: 3}
+  - {fileID: 5790977133819156045, guid: 3899f67f619f16247b906914077822e7, type: 3}
+  baseNoAddSprites: []
+  addSprites: []
+  emissiveSprites: []
+  mainClip: {fileID: 7400000, guid: 14b636032f593cd40abfbdb003c15690, type: 2}
+  startClip: {fileID: 0}
+  loopClip: {fileID: 0}
+  endClip: {fileID: 0}

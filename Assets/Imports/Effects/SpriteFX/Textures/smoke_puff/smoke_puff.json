@@ -1,0 +1,258 @@
+{
+ "image": "smoke_puff.png",
+ "frame_size": [
+  32,
+  26
+ ],
+ "anchor": [
+  16,
+  19
+ ],
+ "fps": 30,
+ "loop": false,
+ "frames": [
+  {
+   "x": 0,
+   "y": 0,
+   "w": 32,
+   "h": 26,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 32,
+   "y": 0,
+   "w": 32,
+   "h": 26,
+   "ticks": 1,
+   "duration": 34
+  },
+  {
+   "x": 64,
+   "y": 0,
+   "w": 32,
+   "h": 26,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 96,
+   "y": 0,
+   "w": 32,
+   "h": 26,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 128,
+   "y": 0,
+   "w": 32,
+   "h": 26,
+   "ticks": 1,
+   "duration": 34
+  },
+  {
+   "x": 160,
+   "y": 0,
+   "w": 32,
+   "h": 26,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 192,
+   "y": 0,
+   "w": 32,
+   "h": 26,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 224,
+   "y": 0,
+   "w": 32,
+   "h": 26,
+   "ticks": 1,
+   "duration": 34
+  },
+  {
+   "x": 256,
+   "y": 0,
+   "w": 32,
+   "h": 26,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 288,
+   "y": 0,
+   "w": 32,
+   "h": 26,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 320,
+   "y": 0,
+   "w": 32,
+   "h": 26,
+   "ticks": 1,
+   "duration": 34
+  },
+  {
+   "x": 352,
+   "y": 0,
+   "w": 32,
+   "h": 26,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 384,
+   "y": 0,
+   "w": 32,
+   "h": 26,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 416,
+   "y": 0,
+   "w": 32,
+   "h": 26,
+   "ticks": 1,
+   "duration": 34
+  },
+  {
+   "x": 448,
+   "y": 0,
+   "w": 32,
+   "h": 26,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 480,
+   "y": 0,
+   "w": 32,
+   "h": 26,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 512,
+   "y": 0,
+   "w": 32,
+   "h": 26,
+   "ticks": 1,
+   "duration": 34
+  },
+  {
+   "x": 544,
+   "y": 0,
+   "w": 32,
+   "h": 26,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 576,
+   "y": 0,
+   "w": 32,
+   "h": 26,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 608,
+   "y": 0,
+   "w": 32,
+   "h": 26,
+   "ticks": 1,
+   "duration": 34
+  },
+  {
+   "x": 640,
+   "y": 0,
+   "w": 32,
+   "h": 26,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 672,
+   "y": 0,
+   "w": 32,
+   "h": 26,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 704,
+   "y": 0,
+   "w": 32,
+   "h": 26,
+   "ticks": 1,
+   "duration": 34
+  },
+  {
+   "x": 736,
+   "y": 0,
+   "w": 32,
+   "h": 26,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 768,
+   "y": 0,
+   "w": 32,
+   "h": 26,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 800,
+   "y": 0,
+   "w": 32,
+   "h": 26,
+   "ticks": 1,
+   "duration": 34
+  }
+ ],
+ "frameTags": [
+  {
+   "name": "pop",
+   "from": 0,
+   "to": 2,
+   "direction": "forward",
+   "repeat": "1"
+  },
+  {
+   "name": "billow",
+   "from": 3,
+   "to": 11,
+   "direction": "forward",
+   "repeat": "1"
+  },
+  {
+   "name": "fade",
+   "from": 12,
+   "to": 25,
+   "direction": "forward",
+   "repeat": "1"
+  }
+ ],
+ "events": [],
+ "images": {
+  "base": "smoke_puff.png",
+  "indexed": "smoke_puff_indexed.png"
+ },
+ "blend": {},
+ "palette": [
+  "#3a3446",
+  "#5f5a6e",
+  "#8d8a9b",
+  "#c2c0cc"
+ ]
+}

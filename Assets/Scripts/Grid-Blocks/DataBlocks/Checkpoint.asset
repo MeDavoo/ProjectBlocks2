@@ -18,3 +18,4 @@ MonoBehaviour:
   powerCost: 10
   footprint:
   - {x: 6, y: 6}
+  isCheckpointBlock: 1
