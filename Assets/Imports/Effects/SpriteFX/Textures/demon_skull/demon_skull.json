@@ -1,0 +1,672 @@
+{
+ "image": "demon_skull.png",
+ "frame_size": [
+  80,
+  87
+ ],
+ "anchor": [
+  40,
+  82
+ ],
+ "fps": 30,
+ "loop": true,
+ "frames": [
+  {
+   "x": 0,
+   "y": 0,
+   "w": 80,
+   "h": 87,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 80,
+   "y": 0,
+   "w": 80,
+   "h": 87,
+   "ticks": 1,
+   "duration": 34
+  },
+  {
+   "x": 160,
+   "y": 0,
+   "w": 80,
+   "h": 87,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 240,
+   "y": 0,
+   "w": 80,
+   "h": 87,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 320,
+   "y": 0,
+   "w": 80,
+   "h": 87,
+   "ticks": 1,
+   "duration": 34
+  },
+  {
+   "x": 400,
+   "y": 0,
+   "w": 80,
+   "h": 87,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 480,
+   "y": 0,
+   "w": 80,
+   "h": 87,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 560,
+   "y": 0,
+   "w": 80,
+   "h": 87,
+   "ticks": 1,
+   "duration": 34
+  },
+  {
+   "x": 640,
+   "y": 0,
+   "w": 80,
+   "h": 87,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 720,
+   "y": 0,
+   "w": 80,
+   "h": 87,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 800,
+   "y": 0,
+   "w": 80,
+   "h": 87,
+   "ticks": 1,
+   "duration": 34
+  },
+  {
+   "x": 880,
+   "y": 0,
+   "w": 80,
+   "h": 87,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 960,
+   "y": 0,
+   "w": 80,
+   "h": 87,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 1040,
+   "y": 0,
+   "w": 80,
+   "h": 87,
+   "ticks": 1,
+   "duration": 34
+  },
+  {
+   "x": 1120,
+   "y": 0,
+   "w": 80,
+   "h": 87,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 1200,
+   "y": 0,
+   "w": 80,
+   "h": 87,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 1280,
+   "y": 0,
+   "w": 80,
+   "h": 87,
+   "ticks": 1,
+   "duration": 34
+  },
+  {
+   "x": 1360,
+   "y": 0,
+   "w": 80,
+   "h": 87,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 1440,
+   "y": 0,
+   "w": 80,
+   "h": 87,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 1520,
+   "y": 0,
+   "w": 80,
+   "h": 87,
+   "ticks": 1,
+   "duration": 34
+  },
+  {
+   "x": 1600,
+   "y": 0,
+   "w": 80,
+   "h": 87,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 1680,
+   "y": 0,
+   "w": 80,
+   "h": 87,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 1760,
+   "y": 0,
+   "w": 80,
+   "h": 87,
+   "ticks": 1,
+   "duration": 34
+  },
+  {
+   "x": 1840,
+   "y": 0,
+   "w": 80,
+   "h": 87,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 1920,
+   "y": 0,
+   "w": 80,
+   "h": 87,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 0,
+   "y": 87,
+   "w": 80,
+   "h": 87,
+   "ticks": 1,
+   "duration": 34
+  },
+  {
+   "x": 80,
+   "y": 87,
+   "w": 80,
+   "h": 87,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 160,
+   "y": 87,
+   "w": 80,
+   "h": 87,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 240,
+   "y": 87,
+   "w": 80,
+   "h": 87,
+   "ticks": 1,
+   "duration": 34
+  },
+  {
+   "x": 320,
+   "y": 87,
+   "w": 80,
+   "h": 87,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 400,
+   "y": 87,
+   "w": 80,
+   "h": 87,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 480,
+   "y": 87,
+   "w": 80,
+   "h": 87,
+   "ticks": 1,
+   "duration": 34
+  },
+  {
+   "x": 560,
+   "y": 87,
+   "w": 80,
+   "h": 87,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 640,
+   "y": 87,
+   "w": 80,
+   "h": 87,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 720,
+   "y": 87,
+   "w": 80,
+   "h": 87,
+   "ticks": 1,
+   "duration": 34
+  },
+  {
+   "x": 800,
+   "y": 87,
+   "w": 80,
+   "h": 87,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 880,
+   "y": 87,
+   "w": 80,
+   "h": 87,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 960,
+   "y": 87,
+   "w": 80,
+   "h": 87,
+   "ticks": 1,
+   "duration": 34
+  },
+  {
+   "x": 1040,
+   "y": 87,
+   "w": 80,
+   "h": 87,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 1120,
+   "y": 87,
+   "w": 80,
+   "h": 87,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 1200,
+   "y": 87,
+   "w": 80,
+   "h": 87,
+   "ticks": 1,
+   "duration": 34
+  },
+  {
+   "x": 1280,
+   "y": 87,
+   "w": 80,
+   "h": 87,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 1360,
+   "y": 87,
+   "w": 80,
+   "h": 87,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 1440,
+   "y": 87,
+   "w": 80,
+   "h": 87,
+   "ticks": 1,
+   "duration": 34
+  },
+  {
+   "x": 1520,
+   "y": 87,
+   "w": 80,
+   "h": 87,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 1600,
+   "y": 87,
+   "w": 80,
+   "h": 87,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 1680,
+   "y": 87,
+   "w": 80,
+   "h": 87,
+   "ticks": 1,
+   "duration": 34
+  },
+  {
+   "x": 1760,
+   "y": 87,
+   "w": 80,
+   "h": 87,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 1840,
+   "y": 87,
+   "w": 80,
+   "h": 87,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 1920,
+   "y": 87,
+   "w": 80,
+   "h": 87,
+   "ticks": 1,
+   "duration": 34
+  },
+  {
+   "x": 0,
+   "y": 174,
+   "w": 80,
+   "h": 87,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 80,
+   "y": 174,
+   "w": 80,
+   "h": 87,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 160,
+   "y": 174,
+   "w": 80,
+   "h": 87,
+   "ticks": 1,
+   "duration": 34
+  },
+  {
+   "x": 240,
+   "y": 174,
+   "w": 80,
+   "h": 87,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 320,
+   "y": 174,
+   "w": 80,
+   "h": 87,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 400,
+   "y": 174,
+   "w": 80,
+   "h": 87,
+   "ticks": 1,
+   "duration": 34
+  },
+  {
+   "x": 480,
+   "y": 174,
+   "w": 80,
+   "h": 87,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 560,
+   "y": 174,
+   "w": 80,
+   "h": 87,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 640,
+   "y": 174,
+   "w": 80,
+   "h": 87,
+   "ticks": 1,
+   "duration": 34
+  },
+  {
+   "x": 720,
+   "y": 174,
+   "w": 80,
+   "h": 87,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 800,
+   "y": 174,
+   "w": 80,
+   "h": 87,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 880,
+   "y": 174,
+   "w": 80,
+   "h": 87,
+   "ticks": 1,
+   "duration": 34
+  },
+  {
+   "x": 960,
+   "y": 174,
+   "w": 80,
+   "h": 87,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 1040,
+   "y": 174,
+   "w": 80,
+   "h": 87,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 1120,
+   "y": 174,
+   "w": 80,
+   "h": 87,
+   "ticks": 1,
+   "duration": 34
+  },
+  {
+   "x": 1200,
+   "y": 174,
+   "w": 80,
+   "h": 87,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 1280,
+   "y": 174,
+   "w": 80,
+   "h": 87,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 1360,
+   "y": 174,
+   "w": 80,
+   "h": 87,
+   "ticks": 1,
+   "duration": 34
+  },
+  {
+   "x": 1440,
+   "y": 174,
+   "w": 80,
+   "h": 87,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 1520,
+   "y": 174,
+   "w": 80,
+   "h": 87,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 1600,
+   "y": 174,
+   "w": 80,
+   "h": 87,
+   "ticks": 1,
+   "duration": 34
+  },
+  {
+   "x": 1680,
+   "y": 174,
+   "w": 80,
+   "h": 87,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 1760,
+   "y": 174,
+   "w": 80,
+   "h": 87,
+   "ticks": 1,
+   "duration": 33
+  }
+ ],
+ "frameTags": [
+  {
+   "name": "form",
+   "from": 0,
+   "to": 21,
+   "direction": "forward",
+   "repeat": "1"
+  },
+  {
+   "name": "flare",
+   "from": 22,
+   "to": 24,
+   "direction": "forward",
+   "repeat": "1"
+  },
+  {
+   "name": "hold",
+   "from": 25,
+   "to": 42,
+   "direction": "forward"
+  },
+  {
+   "name": "dissolve",
+   "from": 43,
+   "to": 72,
+   "direction": "forward",
+   "repeat": "1"
+  },
+  {
+   "name": "start",
+   "from": 0,
+   "to": 24,
+   "direction": "forward",
+   "repeat": "1"
+  },
+  {
+   "name": "loop",
+   "from": 25,
+   "to": 42,
+   "direction": "forward"
+  },
+  {
+   "name": "end",
+   "from": 43,
+   "to": 72,
+   "direction": "forward",
+   "repeat": "1"
+  }
+ ],
+ "events": [
+  {
+   "frame": 22,
+   "name": "skull"
+  }
+ ],
+ "images": {
+  "base": "demon_skull.png",
+  "emissive": "demon_skull_emissive.png",
+  "indexed": "demon_skull_indexed.png"
+ },
+ "blend": {},
+ "palette": [
+  "#1a1220",
+  "#3a2238",
+  "#5e3550",
+  "#8a4a6a",
+  "#b46a88",
+  "#3a0a12",
+  "#7a1420",
+  "#c0283a",
+  "#ff5a4a",
+  "#ffd0b0"
+ ]
+}

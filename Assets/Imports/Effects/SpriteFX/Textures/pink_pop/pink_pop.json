@@ -1,0 +1,241 @@
+{
+ "image": "pink_pop.png",
+ "frame_size": [
+  62,
+  64
+ ],
+ "anchor": [
+  31,
+  32
+ ],
+ "fps": 30,
+ "loop": false,
+ "frames": [
+  {
+   "x": 0,
+   "y": 0,
+   "w": 62,
+   "h": 64,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 62,
+   "y": 0,
+   "w": 62,
+   "h": 64,
+   "ticks": 1,
+   "duration": 34
+  },
+  {
+   "x": 124,
+   "y": 0,
+   "w": 62,
+   "h": 64,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 186,
+   "y": 0,
+   "w": 62,
+   "h": 64,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 248,
+   "y": 0,
+   "w": 62,
+   "h": 64,
+   "ticks": 1,
+   "duration": 34
+  },
+  {
+   "x": 310,
+   "y": 0,
+   "w": 62,
+   "h": 64,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 372,
+   "y": 0,
+   "w": 62,
+   "h": 64,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 434,
+   "y": 0,
+   "w": 62,
+   "h": 64,
+   "ticks": 1,
+   "duration": 34
+  },
+  {
+   "x": 496,
+   "y": 0,
+   "w": 62,
+   "h": 64,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 558,
+   "y": 0,
+   "w": 62,
+   "h": 64,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 620,
+   "y": 0,
+   "w": 62,
+   "h": 64,
+   "ticks": 1,
+   "duration": 34
+  },
+  {
+   "x": 682,
+   "y": 0,
+   "w": 62,
+   "h": 64,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 744,
+   "y": 0,
+   "w": 62,
+   "h": 64,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 806,
+   "y": 0,
+   "w": 62,
+   "h": 64,
+   "ticks": 1,
+   "duration": 34
+  },
+  {
+   "x": 868,
+   "y": 0,
+   "w": 62,
+   "h": 64,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 930,
+   "y": 0,
+   "w": 62,
+   "h": 64,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 992,
+   "y": 0,
+   "w": 62,
+   "h": 64,
+   "ticks": 1,
+   "duration": 34
+  },
+  {
+   "x": 1054,
+   "y": 0,
+   "w": 62,
+   "h": 64,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 1116,
+   "y": 0,
+   "w": 62,
+   "h": 64,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 1178,
+   "y": 0,
+   "w": 62,
+   "h": 64,
+   "ticks": 1,
+   "duration": 34
+  },
+  {
+   "x": 1240,
+   "y": 0,
+   "w": 62,
+   "h": 64,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 1302,
+   "y": 0,
+   "w": 62,
+   "h": 64,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 1364,
+   "y": 0,
+   "w": 62,
+   "h": 64,
+   "ticks": 1,
+   "duration": 34
+  },
+  {
+   "x": 1426,
+   "y": 0,
+   "w": 62,
+   "h": 64,
+   "ticks": 1,
+   "duration": 33
+  }
+ ],
+ "frameTags": [
+  {
+   "name": "pop",
+   "from": 0,
+   "to": 2,
+   "direction": "forward",
+   "repeat": "1"
+  },
+  {
+   "name": "sparkle",
+   "from": 3,
+   "to": 23,
+   "direction": "forward",
+   "repeat": "1"
+  }
+ ],
+ "events": [
+  {
+   "frame": 0,
+   "name": "reveal"
+  }
+ ],
+ "images": {
+  "base": "pink_pop.png",
+  "emissive": "pink_pop_emissive.png",
+  "indexed": "pink_pop_indexed.png"
+ },
+ "blend": {},
+ "palette": [
+  "#9a4a66",
+  "#e48ea6",
+  "#ffc9d5",
+  "#fff4f7"
+ ]
+}

@@ -1,0 +1,1896 @@
+fileFormatVersion: 2
+guid: 99d1cc5ebfc45c34eab44906a881fcc0
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2166490655816524549
+    second: petal_gust_0
+  - first:
+      213: -8831307001379372322
+    second: petal_gust_1
+  - first:
+      213: 2933320237390138679
+    second: petal_gust_2
+  - first:
+      213: -2480704471309552998
+    second: petal_gust_3
+  - first:
+      213: -2206276208711203260
+    second: petal_gust_4
+  - first:
+      213: 1025094050275855194
+    second: petal_gust_5
+  - first:
+      213: -436247443895692139
+    second: petal_gust_6
+  - first:
+      213: -6184680126643490026
+    second: petal_gust_7
+  - first:
+      213: -4291492383034081484
+    second: petal_gust_8
+  - first:
+      213: 4625218206982955871
+    second: petal_gust_9
+  - first:
+      213: -8548341415844161221
+    second: petal_gust_10
+  - first:
+      213: 246228645431642095
+    second: petal_gust_11
+  - first:
+      213: -4063305518842885504
+    second: petal_gust_12
+  - first:
+      213: 7654707987379574039
+    second: petal_gust_13
+  - first:
+      213: 7928953789966057151
+    second: petal_gust_14
+  - first:
+      213: -1624530165869940050
+    second: petal_gust_15
+  - first:
+      213: -7601293079431663278
+    second: petal_gust_16
+  - first:
+      213: -8793275888322751807
+    second: petal_gust_17
+  - first:
+      213: 2896905823745051035
+    second: petal_gust_18
+  - first:
+      213: -4018583429583811811
+    second: petal_gust_19
+  - first:
+      213: 2534945903943442088
+    second: petal_gust_20
+  - first:
+      213: 4677595432471381222
+    second: petal_gust_21
+  - first:
+      213: -4698607297030907836
+    second: petal_gust_22
+  - first:
+      213: 1822785500056889618
+    second: petal_gust_23
+  - first:
+      213: -8744439036755798740
+    second: petal_gust_24
+  - first:
+      213: 1551442297152549055
+    second: petal_gust_25
+  - first:
+      213: -5134062861031439304
+    second: petal_gust_26
+  - first:
+      213: -6533313981412690912
+    second: petal_gust_27
+  - first:
+      213: -7601656657886025065
+    second: petal_gust_28
+  - first:
+      213: -6134935758450871541
+    second: petal_gust_29
+  - first:
+      213: 8229645236537308907
+    second: petal_gust_30
+  - first:
+      213: 8986125812150885933
+    second: petal_gust_31
+  - first:
+      213: 8722842486270846924
+    second: petal_gust_32
+  - first:
+      213: -3626571544262812520
+    second: petal_gust_33
+  - first:
+      213: 256297998301315003
+    second: petal_gust_34
+  - first:
+      213: 3763115610848615606
+    second: petal_gust_35
+  - first:
+      213: 1206846644812439716
+    second: petal_gust_36
+  - first:
+      213: -1915524612767994703
+    second: petal_gust_37
+  - first:
+      213: -5339968312099993161
+    second: petal_gust_38
+  - first:
+      213: 3549354165130449686
+    second: petal_gust_39
+  - first:
+      213: -8490810780370134990
+    second: petal_gust_40
+  - first:
+      213: 486874191847509461
+    second: petal_gust_41
+  - first:
+      213: -899623448201088263
+    second: petal_gust_42
+  - first:
+      213: 2556190240601354973
+    second: petal_gust_43
+  - first:
+      213: -2005846814129322571
+    second: petal_gust_44
+  - first:
+      213: -5859484093651566471
+    second: petal_gust_45
+  - first:
+      213: 6459952207634025199
+    second: petal_gust_46
+  - first:
+      213: 8871671143939699777
+    second: petal_gust_47
+  - first:
+      213: 7860940666524684484
+    second: petal_gust_48
+  - first:
+      213: -1885517917080156973
+    second: petal_gust_49
+  - first:
+      213: -6998711313065339967
+    second: petal_gust_50
+  - first:
+      213: 4264363196203033524
+    second: petal_gust_51
+  - first:
+      213: 1807681104008968077
+    second: petal_gust_52
+  - first:
+      213: 1903615210095447119
+    second: petal_gust_53
+  - first:
+      213: 8739652558967837704
+    second: petal_gust_54
+  - first:
+      213: -1608806999866058376
+    second: petal_gust_55
+  - first:
+      213: -7385711420864643592
+    second: petal_gust_56
+  - first:
+      213: -235373017159392749
+    second: petal_gust_57
+  - first:
+      213: 6985861522331237807
+    second: petal_gust_58
+  - first:
+      213: -7762298556618328924
+    second: petal_gust_59
+  - first:
+      213: -213709337638507739
+    second: petal_gust_60
+  - first:
+      213: -7542653208231134038
+    second: petal_gust_61
+  - first:
+      213: 1723041179697825453
+    second: petal_gust_62
+  - first:
+      213: -1357941087846640084
+    second: petal_gust_63
+  - first:
+      213: 257389140630931453
+    second: petal_gust_64
+  - first:
+      213: -8675878060247153619
+    second: petal_gust_65
+  - first:
+      213: 5232725290561260455
+    second: petal_gust_66
+  - first:
+      213: 7149501726295094683
+    second: petal_gust_67
+  - first:
+      213: 8460535811308042031
+    second: petal_gust_68
+  - first:
+      213: -1606281721613368178
+    second: petal_gust_69
+  - first:
+      213: 3269591275093923292
+    second: petal_gust_70
+  - first:
+      213: 8801361728463981128
+    second: petal_gust_71
+  - first:
+      213: -2871265477631691007
+    second: petal_gust_72
+  - first:
+      213: 1976376120704534363
+    second: petal_gust_73
+  - first:
+      213: -7511497110882423727
+    second: petal_gust_74
+  - first:
+      213: 165472180118754480
+    second: petal_gust_75
+  - first:
+      213: -8845017154629028425
+    second: petal_gust_76
+  - first:
+      213: 101207658883902889
+    second: petal_gust_77
+  - first:
+      213: -5827379636782949799
+    second: petal_gust_78
+  - first:
+      213: 2016714586296681181
+    second: petal_gust_79
+  - first:
+      213: 5660680674597010170
+    second: petal_gust_80
+  - first:
+      213: 4188508865769869284
+    second: petal_gust_81
+  - first:
+      213: 7448862490688887501
+    second: petal_gust_82
+  - first:
+      213: 626823834948031194
+    second: petal_gust_83
+  - first:
+      213: 4543880815577371073
+    second: petal_gust_84
+  - first:
+      213: 4645802381593483049
+    second: petal_gust_85
+  - first:
+      213: 1037028013615651307
+    second: petal_gust_86
+  - first:
+      213: 9087314528940012974
+    second: petal_gust_87
+  - first:
+      213: 6507066484570427633
+    second: petal_gust_88
+  - first:
+      213: -4723409619247070223
+    second: petal_gust_89
+  - first:
+      213: -7651859912783497922
+    second: petal_gust_90
+  - first:
+      213: 482261825604826130
+    second: petal_gust_91
+  - first:
+      213: -277848811154663099
+    second: petal_gust_92
+  - first:
+      213: 804984380190771356
+    second: petal_gust_93
+  - first:
+      213: 5058705766062472659
+    second: petal_gust_94
+  - first:
+      213: -6395113839518857750
+    second: petal_gust_95
+  - first:
+      213: 348048282464250663
+    second: petal_gust_96
+  - first:
+      213: 85922611456692299
+    second: petal_gust_97
+  - first:
+      213: -1710789018162739395
+    second: petal_gust_98
+  - first:
+      213: 2635193750460781392
+    second: petal_gust_99
+  - first:
+      213: -8595669988615466702
+    second: petal_gust_100
+  - first:
+      213: -3087516017775810313
+    second: petal_gust_101
+  - first:
+      213: -7578224917547104486
+    second: petal_gust_102
+  - first:
+      213: 2695042479976498214
+    second: petal_gust_103
+  - first:
+      213: 574281420933531609
+    second: petal_gust_104
+  - first:
+      213: -7217667678538827248
+    second: petal_gust_105
+  - first:
+      213: 818038324511967681
+    second: petal_gust_106
+  - first:
+      213: 3613505351860822235
+    second: petal_gust_107
+  - first:
+      213: 2037499791815986246
+    second: petal_gust_108
+  - first:
+      213: -5307616519252734890
+    second: petal_gust_109
+  - first:
+      213: 5461181885278653549
+    second: petal_gust_110
+  - first:
+      213: 6285251702114039761
+    second: petal_gust_111
+  - first:
+      213: -4665230087519256031
+    second: petal_gust_112
+  - first:
+      213: 546426886778404272
+    second: petal_gust_113
+  - first:
+      213: -8175466489677340324
+    second: petal_gust_114
+  - first:
+      213: -4557425399472288405
+    second: petal_gust_115
+  - first:
+      213: -5041028949801640885
+    second: petal_gust_116
+  - first:
+      213: -409779094507283862
+    second: petal_gust_117
+  - first:
+      213: -6132907309210407979
+    second: petal_gust_118
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: petal_gust_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 192
+        width: 128
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfc5ad22a341fe1e0800000000000000
+      internalID: -2166490655816524549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: petal_gust_01
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 192
+        width: 128
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed2cc509215e07580800000000000000
+      internalID: -8831307001379372322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: petal_gust_02
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 192
+        width: 128
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73d8a1ae63f35b820800000000000000
+      internalID: 2933320237390138679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: petal_gust_03
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 192
+        width: 128
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a92feda3d64c29dd0800000000000000
+      internalID: -2480704471309552998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: petal_gust_04
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 192
+        width: 128
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4468f5f3a7bb161e0800000000000000
+      internalID: -2206276208711203260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: petal_gust_05
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 192
+        width: 128
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5b0f088b9dd93e00800000000000000
+      internalID: 1025094050275855194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: petal_gust_06
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 192
+        width: 128
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 594dc68d24322f9f0800000000000000
+      internalID: -436247443895692139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: petal_gust_07
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 192
+        width: 128
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6133ff1513a9b2aa0800000000000000
+      internalID: -6184680126643490026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: petal_gust_08
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 192
+        width: 128
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43f75f83a6e8174c0800000000000000
+      internalID: -4291492383034081484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: petal_gust_09
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 192
+        width: 128
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5363eb2473103040800000000000000
+      internalID: 4625218206982955871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: petal_gust_10
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 192
+        width: 128
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3959d9f5c03e5980800000000000000
+      internalID: -8548341415844161221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: petal_gust_11
+      rect:
+        serializedVersion: 2
+        x: 1408
+        y: 192
+        width: 128
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe78a7006a7ca6300800000000000000
+      internalID: 246228645431642095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: petal_gust_12
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 192
+        width: 128
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08a4c7fa82d3c97c0800000000000000
+      internalID: -4063305518842885504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: petal_gust_13
+      rect:
+        serializedVersion: 2
+        x: 1664
+        y: 192
+        width: 128
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 715da1fab5cfa3a60800000000000000
+      internalID: 7654707987379574039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: petal_gust_14
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 192
+        width: 128
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbef96b667d490e60800000000000000
+      internalID: 7928953789966057151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: petal_gust_15
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 192
+        width: 128
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea27a68db628479e0800000000000000
+      internalID: -1624530165869940050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: petal_gust_16
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 128
+        width: 128
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25137d6b738c28690800000000000000
+      internalID: -7601293079431663278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: petal_gust_17
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 128
+        width: 128
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c2d3881b2208f580800000000000000
+      internalID: -8793275888322751807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: petal_gust_18
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 128
+        width: 128
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b99851c8f70e33820800000000000000
+      internalID: 2896905823745051035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: petal_gust_19
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 128
+        width: 128
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1bc26389af1b38c0800000000000000
+      internalID: -4018583429583811811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: petal_gust_20
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 128
+        width: 128
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ae51617edfed2320800000000000000
+      internalID: 2534945903943442088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: petal_gust_21
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 128
+        width: 128
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e4427b43482ae040800000000000000
+      internalID: 4677595432471381222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: petal_gust_22
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 128
+        width: 128
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4481a61ce813bceb0800000000000000
+      internalID: -4698607297030907836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: petal_gust_23
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 128
+        width: 128
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 219af9831c5db4910800000000000000
+      internalID: 1822785500056889618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: petal_gust_24
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 128
+        width: 128
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c259c1ea60385a680800000000000000
+      internalID: -8744439036755798740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: petal_gust_25
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 128
+        width: 128
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb03b43ac84d78510800000000000000
+      internalID: 1551442297152549055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: petal_gust_26
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 128
+        width: 128
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83402b1870520c8b0800000000000000
+      internalID: -5134062861031439304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: petal_gust_27
+      rect:
+        serializedVersion: 2
+        x: 1408
+        y: 128
+        width: 128
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 024bdc38c810555a0800000000000000
+      internalID: -6533313981412690912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: petal_gust_28
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 128
+        width: 128
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79a68328b8d718690800000000000000
+      internalID: -7601656657886025065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: petal_gust_29
+      rect:
+        serializedVersion: 2
+        x: 1664
+        y: 128
+        width: 128
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b03b1b59e645cdaa0800000000000000
+      internalID: -6134935758450871541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: petal_gust_30
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 128
+        width: 128
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be6ba477db2953270800000000000000
+      internalID: 8229645236537308907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: petal_gust_31
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 128
+        width: 128
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2ed83cc0d125bc70800000000000000
+      internalID: 8986125812150885933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: petal_gust_32
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 64
+        width: 128
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc7ebd19603cd0970800000000000000
+      internalID: 8722842486270846924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: petal_gust_33
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 64
+        width: 128
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89cdca71564dbadc0800000000000000
+      internalID: -3626571544262812520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: petal_gust_34
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 64
+        width: 128
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbfb469ebad8e8300800000000000000
+      internalID: 256297998301315003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: petal_gust_35
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 64
+        width: 128
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bcdb51d5b5493430800000000000000
+      internalID: 3763115610848615606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: petal_gust_36
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 64
+        width: 128
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a0ea6a11a49fb010800000000000000
+      internalID: 1206846644812439716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: petal_gust_37
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 64
+        width: 128
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bc22797380ba65e0800000000000000
+      internalID: -1915524612767994703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: petal_gust_38
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 64
+        width: 128
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b9007dcc1f94e5b0800000000000000
+      internalID: -5339968312099993161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: petal_gust_39
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 64
+        width: 128
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61357a2dec6d14130800000000000000
+      internalID: 3549354165130449686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: petal_gust_40
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 64
+        width: 128
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2381bfcd4949a2a80800000000000000
+      internalID: -8490810780370134990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: petal_gust_41
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 64
+        width: 128
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5dd40677f79b1c600800000000000000
+      internalID: 486874191847509461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: petal_gust_42
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 64
+        width: 128
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f2bc528d35e383f0800000000000000
+      internalID: -899623448201088263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: petal_gust_43
+      rect:
+        serializedVersion: 2
+        x: 1408
+        y: 64
+        width: 128
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd23d550b79697320800000000000000
+      internalID: 2556190240601354973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: petal_gust_44
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 64
+        width: 128
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b509f133fcc924e0800000000000000
+      internalID: -2005846814129322571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: petal_gust_45
+      rect:
+        serializedVersion: 2
+        x: 1664
+        y: 64
+        width: 128
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 970c8def24eeeaea0800000000000000
+      internalID: -5859484093651566471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: petal_gust_46
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 64
+        width: 128
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: feac60a7e4c56a950800000000000000
+      internalID: 6459952207634025199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: petal_gust_47
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 64
+        width: 128
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 144fb9ab6e18e1b70800000000000000
+      internalID: 8871671143939699777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: petal_gust_48
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 128
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c050ac13eba71d60800000000000000
+      internalID: 7860940666524684484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: petal_gust_49
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 128
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d48dceb17b45d5e0800000000000000
+      internalID: -1885517917080156973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: petal_gust_50
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 128
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c39b3b34259fde90800000000000000
+      internalID: -6998711313065339967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: petal_gust_51
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 128
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b36eeebbbf0e2b30800000000000000
+      internalID: 4264363196203033524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: petal_gust_52
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 128
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d87f3a7f26c261910800000000000000
+      internalID: 1807681104008968077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: petal_gust_53
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 0
+        width: 128
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4c05c2a2fffa6a10800000000000000
+      internalID: 1903615210095447119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: petal_gust_54
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 128
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8049c9d92bb794970800000000000000
+      internalID: 8739652558967837704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: petal_gust_55
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 0
+        width: 128
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87952d4be8e5ca9e0800000000000000
+      internalID: -1608806999866058376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: petal_gust_56
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 128
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fd31d9089ea08990800000000000000
+      internalID: -7385711420864643592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: petal_gust_57
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 0
+        width: 128
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 312a08aec79cbbcf0800000000000000
+      internalID: -235373017159392749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: petal_gust_58
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 0
+        width: 128
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fad7f98ba04c2f060800000000000000
+      internalID: 6985861522331237807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: petal_gust_59
+      rect:
+        serializedVersion: 2
+        x: 1408
+        y: 0
+        width: 128
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a4bc34d696c64490800000000000000
+      internalID: -7762298556618328924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 233924a8b6b6323498b7c093c1da090d
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      petal_gust_00: -2166490655816524549
+      petal_gust_01: -8831307001379372322
+      petal_gust_02: 2933320237390138679
+      petal_gust_03: -2480704471309552998
+      petal_gust_04: -2206276208711203260
+      petal_gust_05: 1025094050275855194
+      petal_gust_06: -436247443895692139
+      petal_gust_07: -6184680126643490026
+      petal_gust_08: -4291492383034081484
+      petal_gust_09: 4625218206982955871
+      petal_gust_10: -8548341415844161221
+      petal_gust_11: 246228645431642095
+      petal_gust_12: -4063305518842885504
+      petal_gust_13: 7654707987379574039
+      petal_gust_14: 7928953789966057151
+      petal_gust_15: -1624530165869940050
+      petal_gust_16: -7601293079431663278
+      petal_gust_17: -8793275888322751807
+      petal_gust_18: 2896905823745051035
+      petal_gust_19: -4018583429583811811
+      petal_gust_20: 2534945903943442088
+      petal_gust_21: 4677595432471381222
+      petal_gust_22: -4698607297030907836
+      petal_gust_23: 1822785500056889618
+      petal_gust_24: -8744439036755798740
+      petal_gust_25: 1551442297152549055
+      petal_gust_26: -5134062861031439304
+      petal_gust_27: -6533313981412690912
+      petal_gust_28: -7601656657886025065
+      petal_gust_29: -6134935758450871541
+      petal_gust_30: 8229645236537308907
+      petal_gust_31: 8986125812150885933
+      petal_gust_32: 8722842486270846924
+      petal_gust_33: -3626571544262812520
+      petal_gust_34: 256297998301315003
+      petal_gust_35: 3763115610848615606
+      petal_gust_36: 1206846644812439716
+      petal_gust_37: -1915524612767994703
+      petal_gust_38: -5339968312099993161
+      petal_gust_39: 3549354165130449686
+      petal_gust_40: -8490810780370134990
+      petal_gust_41: 486874191847509461
+      petal_gust_42: -899623448201088263
+      petal_gust_43: 2556190240601354973
+      petal_gust_44: -2005846814129322571
+      petal_gust_45: -5859484093651566471
+      petal_gust_46: 6459952207634025199
+      petal_gust_47: 8871671143939699777
+      petal_gust_48: 7860940666524684484
+      petal_gust_49: -1885517917080156973
+      petal_gust_50: -6998711313065339967
+      petal_gust_51: 4264363196203033524
+      petal_gust_52: 1807681104008968077
+      petal_gust_53: 1903615210095447119
+      petal_gust_54: 8739652558967837704
+      petal_gust_55: -1608806999866058376
+      petal_gust_56: -7385711420864643592
+      petal_gust_57: -235373017159392749
+      petal_gust_58: 6985861522331237807
+      petal_gust_59: -7762298556618328924
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

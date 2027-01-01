@@ -1,0 +1,2973 @@
+fileFormatVersion: 2
+guid: 9c420946b3f3ff044a4747b844e33d10
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6961918637538019466
+    second: smoke_plume_0
+  - first:
+      213: 1141023030942281903
+    second: smoke_plume_1
+  - first:
+      213: -4819406437000826630
+    second: smoke_plume_2
+  - first:
+      213: 3495013145106225392
+    second: smoke_plume_3
+  - first:
+      213: -5386366143882967088
+    second: smoke_plume_4
+  - first:
+      213: -4139005579711216151
+    second: smoke_plume_5
+  - first:
+      213: -77244023250580129
+    second: smoke_plume_6
+  - first:
+      213: -8467491768628612716
+    second: smoke_plume_7
+  - first:
+      213: 2711549773184665433
+    second: smoke_plume_8
+  - first:
+      213: -7170729222057958422
+    second: smoke_plume_9
+  - first:
+      213: -566965785601232640
+    second: smoke_plume_10
+  - first:
+      213: 5472469618180801703
+    second: smoke_plume_11
+  - first:
+      213: -6636168657261435696
+    second: smoke_plume_12
+  - first:
+      213: 4817997242604306866
+    second: smoke_plume_13
+  - first:
+      213: -3845566422930050728
+    second: smoke_plume_14
+  - first:
+      213: 3521762827527875555
+    second: smoke_plume_15
+  - first:
+      213: -8627157905943267086
+    second: smoke_plume_16
+  - first:
+      213: 1052397674222048344
+    second: smoke_plume_17
+  - first:
+      213: 752178208561493626
+    second: smoke_plume_18
+  - first:
+      213: -8146555208052546564
+    second: smoke_plume_19
+  - first:
+      213: -269766905832608690
+    second: smoke_plume_20
+  - first:
+      213: 6540497490948898231
+    second: smoke_plume_21
+  - first:
+      213: 6007085081107143998
+    second: smoke_plume_22
+  - first:
+      213: -4488359538500509596
+    second: smoke_plume_23
+  - first:
+      213: -7762074672940857290
+    second: smoke_plume_24
+  - first:
+      213: 4676866533270882464
+    second: smoke_plume_25
+  - first:
+      213: -8329781506345344493
+    second: smoke_plume_26
+  - first:
+      213: -5973988284791278790
+    second: smoke_plume_27
+  - first:
+      213: -7150747645696248840
+    second: smoke_plume_28
+  - first:
+      213: -3409480475211837813
+    second: smoke_plume_29
+  - first:
+      213: 5546057689900148817
+    second: smoke_plume_30
+  - first:
+      213: 4019688639065120049
+    second: smoke_plume_31
+  - first:
+      213: 3030641056708928599
+    second: smoke_plume_32
+  - first:
+      213: -7079861501926829718
+    second: smoke_plume_33
+  - first:
+      213: -4032859066199860515
+    second: smoke_plume_34
+  - first:
+      213: -858508638470740244
+    second: smoke_plume_35
+  - first:
+      213: -4561825271419359216
+    second: smoke_plume_36
+  - first:
+      213: 5846451480449359631
+    second: smoke_plume_37
+  - first:
+      213: 5555774261074052112
+    second: smoke_plume_38
+  - first:
+      213: -8092384764519340402
+    second: smoke_plume_39
+  - first:
+      213: 1167858703590792609
+    second: smoke_plume_40
+  - first:
+      213: 6339112427042034050
+    second: smoke_plume_41
+  - first:
+      213: -494762852524267661
+    second: smoke_plume_42
+  - first:
+      213: -3759193451483694839
+    second: smoke_plume_43
+  - first:
+      213: -623423320837046234
+    second: smoke_plume_44
+  - first:
+      213: -4375274251810864519
+    second: smoke_plume_45
+  - first:
+      213: 3984279644505034367
+    second: smoke_plume_46
+  - first:
+      213: 6066745579915973739
+    second: smoke_plume_47
+  - first:
+      213: 5122512860448870225
+    second: smoke_plume_48
+  - first:
+      213: -4376112467231598569
+    second: smoke_plume_49
+  - first:
+      213: -6702983781831453967
+    second: smoke_plume_50
+  - first:
+      213: -4842947111228233283
+    second: smoke_plume_51
+  - first:
+      213: 4161675180616179712
+    second: smoke_plume_52
+  - first:
+      213: 4536360266921708403
+    second: smoke_plume_53
+  - first:
+      213: 6229686536081750024
+    second: smoke_plume_54
+  - first:
+      213: -4580423613694462470
+    second: smoke_plume_55
+  - first:
+      213: -370441280959226327
+    second: smoke_plume_56
+  - first:
+      213: -5032688682884191355
+    second: smoke_plume_57
+  - first:
+      213: -8376133301622704719
+    second: smoke_plume_58
+  - first:
+      213: 1656700309682277815
+    second: smoke_plume_59
+  - first:
+      213: -1808772206750757429
+    second: smoke_plume_60
+  - first:
+      213: -466565372319830296
+    second: smoke_plume_61
+  - first:
+      213: 5193436809150489557
+    second: smoke_plume_62
+  - first:
+      213: 1734463148344662278
+    second: smoke_plume_63
+  - first:
+      213: 5833314349443705180
+    second: smoke_plume_64
+  - first:
+      213: 1667922008717839674
+    second: smoke_plume_65
+  - first:
+      213: -4150053717631864152
+    second: smoke_plume_66
+  - first:
+      213: -7979801729390142877
+    second: smoke_plume_67
+  - first:
+      213: 3887849555163323159
+    second: smoke_plume_68
+  - first:
+      213: 4823290995693071768
+    second: smoke_plume_69
+  - first:
+      213: 5421703239394966920
+    second: smoke_plume_70
+  - first:
+      213: 6545029937643235354
+    second: smoke_plume_71
+  - first:
+      213: 3988155505601724459
+    second: smoke_plume_72
+  - first:
+      213: 6669570505630149727
+    second: smoke_plume_73
+  - first:
+      213: -1911251844469581853
+    second: smoke_plume_74
+  - first:
+      213: -4727783081995647058
+    second: smoke_plume_75
+  - first:
+      213: -3651647498264355576
+    second: smoke_plume_76
+  - first:
+      213: -1003189646818763961
+    second: smoke_plume_77
+  - first:
+      213: -4602666914597142161
+    second: smoke_plume_78
+  - first:
+      213: 3699612319995892170
+    second: smoke_plume_79
+  - first:
+      213: 4109547675986984907
+    second: smoke_plume_80
+  - first:
+      213: 5538435744503190923
+    second: smoke_plume_81
+  - first:
+      213: 1359513943442887409
+    second: smoke_plume_82
+  - first:
+      213: -241344569755058278
+    second: smoke_plume_83
+  - first:
+      213: 7960358152069317418
+    second: smoke_plume_84
+  - first:
+      213: 7731913115737520051
+    second: smoke_plume_85
+  - first:
+      213: 5129393767413001165
+    second: smoke_plume_86
+  - first:
+      213: 1415557797146485856
+    second: smoke_plume_87
+  - first:
+      213: -3812070394771020277
+    second: smoke_plume_88
+  - first:
+      213: -8481477057989623958
+    second: smoke_plume_89
+  - first:
+      213: -4200067945780907484
+    second: smoke_plume_90
+  - first:
+      213: -6835027479971251999
+    second: smoke_plume_91
+  - first:
+      213: 2390680771391714040
+    second: smoke_plume_92
+  - first:
+      213: -3357826745691757549
+    second: smoke_plume_93
+  - first:
+      213: -2865351221823522096
+    second: smoke_plume_94
+  - first:
+      213: -8858118137093123033
+    second: smoke_plume_95
+  - first:
+      213: -7156019666713930990
+    second: smoke_plume_96
+  - first:
+      213: -4394405210477212753
+    second: smoke_plume_97
+  - first:
+      213: -2197423208112690961
+    second: smoke_plume_98
+  - first:
+      213: -398391357268553251
+    second: smoke_plume_99
+  - first:
+      213: -4684028421114896119
+    second: smoke_plume_100
+  - first:
+      213: 4171702492855835076
+    second: smoke_plume_101
+  - first:
+      213: -5966472958400069149
+    second: smoke_plume_102
+  - first:
+      213: 6257474669223159555
+    second: smoke_plume_103
+  - first:
+      213: 9130690489228572191
+    second: smoke_plume_104
+  - first:
+      213: 7208586539204157766
+    second: smoke_plume_105
+  - first:
+      213: -1368546950908572228
+    second: smoke_plume_106
+  - first:
+      213: -948383551483786899
+    second: smoke_plume_107
+  - first:
+      213: 6640011630822414676
+    second: smoke_plume_108
+  - first:
+      213: -5525378418355010174
+    second: smoke_plume_109
+  - first:
+      213: 6657446841681885499
+    second: smoke_plume_110
+  - first:
+      213: 8691148718855589750
+    second: smoke_plume_111
+  - first:
+      213: 8413688922525683886
+    second: smoke_plume_112
+  - first:
+      213: 8605758775102793111
+    second: smoke_plume_113
+  - first:
+      213: 1068631593433759922
+    second: smoke_plume_114
+  - first:
+      213: -8029296557223841728
+    second: smoke_plume_115
+  - first:
+      213: 1236722802693285111
+    second: smoke_plume_116
+  - first:
+      213: 4609635121006101408
+    second: smoke_plume_117
+  - first:
+      213: -7595189313395387581
+    second: smoke_plume_118
+  - first:
+      213: -4290257191073643699
+    second: smoke_plume_119
+  - first:
+      213: 398099524096720599
+    second: smoke_plume_120
+  - first:
+      213: -969006454966209640
+    second: smoke_plume_121
+  - first:
+      213: 1859376137859413964
+    second: smoke_plume_122
+  - first:
+      213: -7328885088893085144
+    second: smoke_plume_123
+  - first:
+      213: -2509875622698705903
+    second: smoke_plume_124
+  - first:
+      213: 690673582283881398
+    second: smoke_plume_125
+  - first:
+      213: -799151750941984387
+    second: smoke_plume_126
+  - first:
+      213: 9107748429612706375
+    second: smoke_plume_127
+  - first:
+      213: 7149022149965468245
+    second: smoke_plume_128
+  - first:
+      213: 5728267311251430358
+    second: smoke_plume_129
+  - first:
+      213: 4748612630784556386
+    second: smoke_plume_130
+  - first:
+      213: 7026808251930950643
+    second: smoke_plume_131
+  - first:
+      213: -6377891688603453339
+    second: smoke_plume_132
+  - first:
+      213: 6188729437307889121
+    second: smoke_plume_133
+  - first:
+      213: 4625088145092082376
+    second: smoke_plume_134
+  - first:
+      213: 694206040720806174
+    second: smoke_plume_135
+  - first:
+      213: -7204510630467231306
+    second: smoke_plume_136
+  - first:
+      213: -4871187583321883900
+    second: smoke_plume_137
+  - first:
+      213: 4199501710217592464
+    second: smoke_plume_138
+  - first:
+      213: -1716875876403927062
+    second: smoke_plume_139
+  - first:
+      213: -510642392305114485
+    second: smoke_plume_140
+  - first:
+      213: 870945654258585592
+    second: smoke_plume_141
+  - first:
+      213: -6129903637470950966
+    second: smoke_plume_142
+  - first:
+      213: -4852526325729472416
+    second: smoke_plume_143
+  - first:
+      213: 6790788155440458491
+    second: smoke_plume_144
+  - first:
+      213: -132770687273878505
+    second: smoke_plume_145
+  - first:
+      213: -6601971006740175861
+    second: smoke_plume_146
+  - first:
+      213: -2986240537449795166
+    second: smoke_plume_147
+  - first:
+      213: 3855605724956911108
+    second: smoke_plume_148
+  - first:
+      213: 3416585942843239601
+    second: smoke_plume_149
+  - first:
+      213: 280438941301089631
+    second: smoke_plume_150
+  - first:
+      213: 5204106608317077018
+    second: smoke_plume_151
+  - first:
+      213: -9147864415113160672
+    second: smoke_plume_152
+  - first:
+      213: -3587575111823054854
+    second: smoke_plume_153
+  - first:
+      213: -6175165801682829066
+    second: smoke_plume_154
+  - first:
+      213: 7161152774708519658
+    second: smoke_plume_155
+  - first:
+      213: -855207121055661590
+    second: smoke_plume_156
+  - first:
+      213: -8567996875297058110
+    second: smoke_plume_157
+  - first:
+      213: -2644959830336508184
+    second: smoke_plume_158
+  - first:
+      213: -7921779898596245372
+    second: smoke_plume_159
+  - first:
+      213: -588775711067196818
+    second: smoke_plume_160
+  - first:
+      213: -7507361473387466295
+    second: smoke_plume_161
+  - first:
+      213: 8808029525322582804
+    second: smoke_plume_162
+  - first:
+      213: -5432172937590837658
+    second: smoke_plume_163
+  - first:
+      213: 6170499383512792662
+    second: smoke_plume_164
+  - first:
+      213: 3439969642304959383
+    second: smoke_plume_165
+  - first:
+      213: 2080296631562741026
+    second: smoke_plume_166
+  - first:
+      213: -6456330157954192770
+    second: smoke_plume_167
+  - first:
+      213: -5813136375417280365
+    second: smoke_plume_168
+  - first:
+      213: 8508689932341445368
+    second: smoke_plume_169
+  - first:
+      213: 1264413508603156684
+    second: smoke_plume_170
+  - first:
+      213: 5437610318570044250
+    second: smoke_plume_171
+  - first:
+      213: -7134604736471960240
+    second: smoke_plume_172
+  - first:
+      213: 3882886571860380332
+    second: smoke_plume_173
+  - first:
+      213: -1817971261943084631
+    second: smoke_plume_174
+  - first:
+      213: 257355041250177046
+    second: smoke_plume_175
+  - first:
+      213: -3187903376662841842
+    second: smoke_plume_176
+  - first:
+      213: 4269883170259724240
+    second: smoke_plume_177
+  - first:
+      213: -1789817425553457072
+    second: smoke_plume_178
+  - first:
+      213: 5902071558415195854
+    second: smoke_plume_179
+  - first:
+      213: -8205219965425830327
+    second: smoke_plume_180
+  - first:
+      213: 3179361200874749872
+    second: smoke_plume_181
+  - first:
+      213: -3351767780553950702
+    second: smoke_plume_182
+  - first:
+      213: -362366859212722008
+    second: smoke_plume_183
+  - first:
+      213: -5589028110698040133
+    second: smoke_plume_184
+  - first:
+      213: 6613988542244157357
+    second: smoke_plume_185
+  - first:
+      213: -3838857442290430803
+    second: smoke_plume_186
+  - first:
+      213: -615879125491659330
+    second: smoke_plume_187
+  - first:
+      213: 6639550102050776205
+    second: smoke_plume_188
+  - first:
+      213: -3235961016577244893
+    second: smoke_plume_189
+  - first:
+      213: 682880612374569476
+    second: smoke_plume_190
+  - first:
+      213: -229846746036142042
+    second: smoke_plume_191
+  - first:
+      213: 8547170877801925321
+    second: smoke_plume_192
+  - first:
+      213: -5004640903253512952
+    second: smoke_plume_193
+  - first:
+      213: -1389938394794421983
+    second: smoke_plume_194
+  - first:
+      213: 7618454541789840148
+    second: smoke_plume_195
+  - first:
+      213: 6089351309829400319
+    second: smoke_plume_196
+  - first:
+      213: -4507137251007366515
+    second: smoke_plume_197
+  - first:
+      213: 5189310944365132435
+    second: smoke_plume_198
+  - first:
+      213: -8697901854449307181
+    second: smoke_plume_199
+  - first:
+      213: 4587153357334331401
+    second: smoke_plume_200
+  - first:
+      213: -8900780158522744385
+    second: smoke_plume_201
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: smoke_plume_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 136
+        width: 48
+        height: 68
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8800a17d14bd9060800000000000000
+      internalID: 6961918637538019466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_plume_01
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 136
+        width: 48
+        height: 68
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa0bad7b66ab5df00800000000000000
+      internalID: 1141023030942281903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_plume_02
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 136
+        width: 48
+        height: 68
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af0b55e31670e1db0800000000000000
+      internalID: -4819406437000826630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_plume_03
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 136
+        width: 48
+        height: 68
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f8906720f7c08030800000000000000
+      internalID: 3495013145106225392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_plume_04
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 136
+        width: 48
+        height: 68
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d74aa3c788cf35b0800000000000000
+      internalID: -5386366143882967088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_plume_05
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 136
+        width: 48
+        height: 68
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e504f9ca5c4f86c0800000000000000
+      internalID: -4139005579711216151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_plume_06
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 136
+        width: 48
+        height: 68
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5d802958f29deef0800000000000000
+      internalID: -77244023250580129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_plume_07
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 136
+        width: 48
+        height: 68
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 491f850691d6d7a80800000000000000
+      internalID: -8467491768628612716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_plume_08
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 136
+        width: 48
+        height: 68
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 957867df62c51a520800000000000000
+      internalID: 2711549773184665433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_plume_09
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 136
+        width: 48
+        height: 68
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae3e8b2c3c37c7c90800000000000000
+      internalID: -7170729222057958422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_plume_10
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 136
+        width: 48
+        height: 68
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00130753f9bb128f0800000000000000
+      internalID: -566965785601232640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_plume_11
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 136
+        width: 48
+        height: 68
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a4c8c39f1e12fb40800000000000000
+      internalID: 5472469618180801703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_plume_12
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 136
+        width: 48
+        height: 68
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d4e95224c797e3a0800000000000000
+      internalID: -6636168657261435696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_plume_13
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 136
+        width: 48
+        height: 68
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b1cd3e17f6fcd240800000000000000
+      internalID: 4817997242604306866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_plume_14
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 136
+        width: 48
+        height: 68
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 851b51986bdc1aac0800000000000000
+      internalID: -3845566422930050728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_plume_15
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 136
+        width: 48
+        height: 68
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3eb69fde1a0dfd030800000000000000
+      internalID: 3521762827527875555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_plume_16
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 136
+        width: 48
+        height: 68
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f87c0bd79d264880800000000000000
+      internalID: -8627157905943267086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_plume_17
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 136
+        width: 48
+        height: 68
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 854d37edb1eda9e00800000000000000
+      internalID: 1052397674222048344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_plume_18
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 136
+        width: 48
+        height: 68
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a76f8117816407a00800000000000000
+      internalID: 752178208561493626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_plume_19
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 136
+        width: 48
+        height: 68
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf36be8533f91fe80800000000000000
+      internalID: -8146555208052546564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_plume_20
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 136
+        width: 48
+        height: 68
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4ce0bdad68914cf0800000000000000
+      internalID: -269766905832608690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_plume_21
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 136
+        width: 48
+        height: 68
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bdb752a0d384ca50800000000000000
+      internalID: 6540497490948898231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_plume_22
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 136
+        width: 48
+        height: 68
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3d90faed047d5350800000000000000
+      internalID: 6007085081107143998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_plume_23
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 136
+        width: 48
+        height: 68
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 460e073b7c426b1c0800000000000000
+      internalID: -4488359538500509596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_plume_24
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 136
+        width: 48
+        height: 68
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 638cd4fc532974490800000000000000
+      internalID: -7762074672940857290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_plume_25
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 136
+        width: 48
+        height: 68
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a80689355197e040800000000000000
+      internalID: 4676866533270882464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_plume_26
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 136
+        width: 48
+        height: 68
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 312eaa16adba66c80800000000000000
+      internalID: -8329781506345344493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_plume_27
+      rect:
+        serializedVersion: 2
+        x: 1296
+        y: 136
+        width: 48
+        height: 68
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a33bba87e41281da0800000000000000
+      internalID: -5973988284791278790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_plume_28
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 136
+        width: 48
+        height: 68
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f370db07e073cc90800000000000000
+      internalID: -7150747645696248840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_plume_29
+      rect:
+        serializedVersion: 2
+        x: 1392
+        y: 136
+        width: 48
+        height: 68
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8e4e5e62971fa0d0800000000000000
+      internalID: -3409480475211837813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_plume_30
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 136
+        width: 48
+        height: 68
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 158625ea51e87fc40800000000000000
+      internalID: 5546057689900148817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_plume_31
+      rect:
+        serializedVersion: 2
+        x: 1488
+        y: 136
+        width: 48
+        height: 68
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13d562f158dc8c730800000000000000
+      internalID: 4019688639065120049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_plume_32
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 136
+        width: 48
+        height: 68
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 754a9daebfffe0a20800000000000000
+      internalID: 3030641056708928599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_plume_33
+      rect:
+        serializedVersion: 2
+        x: 1584
+        y: 136
+        width: 48
+        height: 68
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6110b689774fbd90800000000000000
+      internalID: -7079861501926829718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_plume_34
+      rect:
+        serializedVersion: 2
+        x: 1632
+        y: 136
+        width: 48
+        height: 68
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dda91f9db086808c0800000000000000
+      internalID: -4032859066199860515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_plume_35
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 136
+        width: 48
+        height: 68
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce6e85f11f6f514f0800000000000000
+      internalID: -858508638470740244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_plume_36
+      rect:
+        serializedVersion: 2
+        x: 1728
+        y: 136
+        width: 48
+        height: 68
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01036a1d51421b0c0800000000000000
+      internalID: -4561825271419359216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_plume_37
+      rect:
+        serializedVersion: 2
+        x: 1776
+        y: 136
+        width: 48
+        height: 68
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0f9db845a4c22150800000000000000
+      internalID: 5846451480449359631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_plume_38
+      rect:
+        serializedVersion: 2
+        x: 1824
+        y: 136
+        width: 48
+        height: 68
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 014c39331431a1d40800000000000000
+      internalID: 5555774261074052112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_plume_39
+      rect:
+        serializedVersion: 2
+        x: 1872
+        y: 136
+        width: 48
+        height: 68
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e86aa059ee212bf80800000000000000
+      internalID: -8092384764519340402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_plume_40
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 136
+        width: 48
+        height: 68
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ad9067ad41153010800000000000000
+      internalID: 1167858703590792609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_plume_41
+      rect:
+        serializedVersion: 2
+        x: 1968
+        y: 136
+        width: 48
+        height: 68
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 281da159a2d09f750800000000000000
+      internalID: 6339112427042034050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_plume_42
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 68
+        width: 48
+        height: 68
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3776b379ecf3229f0800000000000000
+      internalID: -494762852524267661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_plume_43
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 68
+        width: 48
+        height: 68
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 909f6521979a4dbc0800000000000000
+      internalID: -3759193451483694839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_plume_44
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 68
+        width: 48
+        height: 68
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62040d0fac72957f0800000000000000
+      internalID: -623423320837046234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_plume_45
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 68
+        width: 48
+        height: 68
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97286e9cf37e743c0800000000000000
+      internalID: -4375274251810864519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_plume_46
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 68
+        width: 48
+        height: 68
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7eca802a310b4730800000000000000
+      internalID: 3984279644505034367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_plume_47
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 68
+        width: 48
+        height: 68
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b64109146f8613450800000000000000
+      internalID: 6066745579915973739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_plume_48
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 68
+        width: 48
+        height: 68
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15fcc6c6e42d61740800000000000000
+      internalID: 5122512860448870225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_plume_49
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 68
+        width: 48
+        height: 68
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 718908d85ece443c0800000000000000
+      internalID: -4376112467231598569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_plume_50
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 68
+        width: 48
+        height: 68
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f25bbca3c73af2a0800000000000000
+      internalID: -6702983781831453967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_plume_51
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 68
+        width: 48
+        height: 68
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db9ac39e2456accb0800000000000000
+      internalID: -4842947111228233283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_plume_52
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 68
+        width: 48
+        height: 68
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 000ef2bf68d31c930800000000000000
+      internalID: 4161675180616179712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_plume_53
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 68
+        width: 48
+        height: 68
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37b801bc0a364fe30800000000000000
+      internalID: 4536360266921708403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_plume_54
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 68
+        width: 48
+        height: 68
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 808bf25f5ea447650800000000000000
+      internalID: 6229686536081750024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_plume_55
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 68
+        width: 48
+        height: 68
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af53ee0ddf01f60c0800000000000000
+      internalID: -4580423613694462470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_plume_56
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 68
+        width: 48
+        height: 68
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92ed84e1e9debdaf0800000000000000
+      internalID: -370441280959226327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_plume_57
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 68
+        width: 48
+        height: 68
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58b2f87ae4c482ab0800000000000000
+      internalID: -5032688682884191355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_plume_58
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 68
+        width: 48
+        height: 68
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b5757d042ff1cb80800000000000000
+      internalID: -8376133301622704719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_plume_59
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 68
+        width: 48
+        height: 68
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bd44e17728cdf610800000000000000
+      internalID: 1656700309682277815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_plume_60
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 68
+        width: 48
+        height: 68
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcd8501e243f5e6e0800000000000000
+      internalID: -1808772206750757429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_plume_61
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 68
+        width: 48
+        height: 68
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8eee06e044d6689f0800000000000000
+      internalID: -466565372319830296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_plume_62
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 68
+        width: 48
+        height: 68
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d36adc034bc21840800000000000000
+      internalID: 5193436809150489557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_plume_63
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 68
+        width: 48
+        height: 68
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 609d6193b0d021810800000000000000
+      internalID: 1734463148344662278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_plume_64
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 68
+        width: 48
+        height: 68
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c59e7cd9e7814f050800000000000000
+      internalID: 5833314349443705180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_plume_65
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 68
+        width: 48
+        height: 68
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3dceaada36a52710800000000000000
+      internalID: 1667922008717839674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_plume_66
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 68
+        width: 48
+        height: 68
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a273c9b12c0866c0800000000000000
+      internalID: -4150053717631864152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_plume_67
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 68
+        width: 48
+        height: 68
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36a17ad1b9c024190800000000000000
+      internalID: -7979801729390142877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_plume_68
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 68
+        width: 48
+        height: 68
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71b9bab529a64f530800000000000000
+      internalID: 3887849555163323159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_plume_69
+      rect:
+        serializedVersion: 2
+        x: 1296
+        y: 68
+        width: 48
+        height: 68
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89d20ae0b95cfe240800000000000000
+      internalID: 4823290995693071768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_plume_70
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 68
+        width: 48
+        height: 68
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88db8bdee52cd3b40800000000000000
+      internalID: 5421703239394966920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_plume_71
+      rect:
+        serializedVersion: 2
+        x: 1392
+        y: 68
+        width: 48
+        height: 68
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a18a58d1d0e94da50800000000000000
+      internalID: 6545029937643235354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_plume_72
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 68
+        width: 48
+        height: 68
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b20c86c5d46c85730800000000000000
+      internalID: 3988155505601724459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_plume_73
+      rect:
+        serializedVersion: 2
+        x: 1488
+        y: 68
+        width: 48
+        height: 68
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5ce188b9031f8c50800000000000000
+      internalID: 6669570505630149727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_plume_74
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 68
+        width: 48
+        height: 68
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e7941ed29ed975e0800000000000000
+      internalID: -1911251844469581853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_plume_75
+      rect:
+        serializedVersion: 2
+        x: 1584
+        y: 68
+        width: 48
+        height: 68
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea74c86f55a836eb0800000000000000
+      internalID: -4727783081995647058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_plume_76
+      rect:
+        serializedVersion: 2
+        x: 1632
+        y: 68
+        width: 48
+        height: 68
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80d520592fdb25dc0800000000000000
+      internalID: -3651647498264355576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_plume_77
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 68
+        width: 48
+        height: 68
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74b9403d454f312f0800000000000000
+      internalID: -1003189646818763961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_plume_78
+      rect:
+        serializedVersion: 2
+        x: 1728
+        y: 68
+        width: 48
+        height: 68
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f618effb3da0020c0800000000000000
+      internalID: -4602666914597142161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_plume_79
+      rect:
+        serializedVersion: 2
+        x: 1776
+        y: 68
+        width: 48
+        height: 68
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac1930cbdc9a75330800000000000000
+      internalID: 3699612319995892170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_plume_80
+      rect:
+        serializedVersion: 2
+        x: 1824
+        y: 68
+        width: 48
+        height: 68
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcf7cb686db080930800000000000000
+      internalID: 4109547675986984907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_plume_81
+      rect:
+        serializedVersion: 2
+        x: 1872
+        y: 68
+        width: 48
+        height: 68
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b85507a37f97cdc40800000000000000
+      internalID: 5538435744503190923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_plume_82
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 68
+        width: 48
+        height: 68
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f29a128ab6fdd210800000000000000
+      internalID: 1359513943442887409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_plume_83
+      rect:
+        serializedVersion: 2
+        x: 1968
+        y: 68
+        width: 48
+        height: 68
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9fb74b746296acf0800000000000000
+      internalID: -241344569755058278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_plume_84
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 48
+        height: 68
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a230af2409fd87e60800000000000000
+      internalID: 7960358152069317418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_plume_85
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 0
+        width: 48
+        height: 68
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b7f7b963064d4b60800000000000000
+      internalID: 7731913115737520051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_plume_86
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 0
+        width: 48
+        height: 68
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcb21cb64744f2740800000000000000
+      internalID: 5129393767413001165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_plume_87
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 0
+        width: 48
+        height: 68
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06463f9015215a310800000000000000
+      internalID: 1415557797146485856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_plume_88
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 48
+        height: 68
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b06e3e45c2ec81bc0800000000000000
+      internalID: -3812070394771020277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_plume_89
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 0
+        width: 48
+        height: 68
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6f37e37d8dbb4a80800000000000000
+      internalID: -8481477057989623958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_plume_90
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 0
+        width: 48
+        height: 68
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 422793bc47c56b5c0800000000000000
+      internalID: -4200067945780907484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_plume_91
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 0
+        width: 48
+        height: 68
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e8b74278ba1521a0800000000000000
+      internalID: -6835027479971251999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_plume_92
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 48
+        height: 68
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f2f826ce776d2120800000000000000
+      internalID: 2390680771391714040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_plume_93
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 0
+        width: 48
+        height: 68
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 314acb58d5a9661d0800000000000000
+      internalID: -3357826745691757549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_plume_94
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 0
+        width: 48
+        height: 68
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0da3a7abe3a3c38d0800000000000000
+      internalID: -2865351221823522096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_plume_95
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 0
+        width: 48
+        height: 68
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7249e149c74a11580800000000000000
+      internalID: -8858118137093123033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: a1a4f8839e4763544a5dafd165103b8b
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      smoke_plume_00: 6961918637538019466
+      smoke_plume_01: 1141023030942281903
+      smoke_plume_02: -4819406437000826630
+      smoke_plume_03: 3495013145106225392
+      smoke_plume_04: -5386366143882967088
+      smoke_plume_05: -4139005579711216151
+      smoke_plume_06: -77244023250580129
+      smoke_plume_07: -8467491768628612716
+      smoke_plume_08: 2711549773184665433
+      smoke_plume_09: -7170729222057958422
+      smoke_plume_10: -566965785601232640
+      smoke_plume_11: 5472469618180801703
+      smoke_plume_12: -6636168657261435696
+      smoke_plume_13: 4817997242604306866
+      smoke_plume_14: -3845566422930050728
+      smoke_plume_15: 3521762827527875555
+      smoke_plume_16: -8627157905943267086
+      smoke_plume_17: 1052397674222048344
+      smoke_plume_18: 752178208561493626
+      smoke_plume_19: -8146555208052546564
+      smoke_plume_20: -269766905832608690
+      smoke_plume_21: 6540497490948898231
+      smoke_plume_22: 6007085081107143998
+      smoke_plume_23: -4488359538500509596
+      smoke_plume_24: -7762074672940857290
+      smoke_plume_25: 4676866533270882464
+      smoke_plume_26: -8329781506345344493
+      smoke_plume_27: -5973988284791278790
+      smoke_plume_28: -7150747645696248840
+      smoke_plume_29: -3409480475211837813
+      smoke_plume_30: 5546057689900148817
+      smoke_plume_31: 4019688639065120049
+      smoke_plume_32: 3030641056708928599
+      smoke_plume_33: -7079861501926829718
+      smoke_plume_34: -4032859066199860515
+      smoke_plume_35: -858508638470740244
+      smoke_plume_36: -4561825271419359216
+      smoke_plume_37: 5846451480449359631
+      smoke_plume_38: 5555774261074052112
+      smoke_plume_39: -8092384764519340402
+      smoke_plume_40: 1167858703590792609
+      smoke_plume_41: 6339112427042034050
+      smoke_plume_42: -494762852524267661
+      smoke_plume_43: -3759193451483694839
+      smoke_plume_44: -623423320837046234
+      smoke_plume_45: -4375274251810864519
+      smoke_plume_46: 3984279644505034367
+      smoke_plume_47: 6066745579915973739
+      smoke_plume_48: 5122512860448870225
+      smoke_plume_49: -4376112467231598569
+      smoke_plume_50: -6702983781831453967
+      smoke_plume_51: -4842947111228233283
+      smoke_plume_52: 4161675180616179712
+      smoke_plume_53: 4536360266921708403
+      smoke_plume_54: 6229686536081750024
+      smoke_plume_55: -4580423613694462470
+      smoke_plume_56: -370441280959226327
+      smoke_plume_57: -5032688682884191355
+      smoke_plume_58: -8376133301622704719
+      smoke_plume_59: 1656700309682277815
+      smoke_plume_60: -1808772206750757429
+      smoke_plume_61: -466565372319830296
+      smoke_plume_62: 5193436809150489557
+      smoke_plume_63: 1734463148344662278
+      smoke_plume_64: 5833314349443705180
+      smoke_plume_65: 1667922008717839674
+      smoke_plume_66: -4150053717631864152
+      smoke_plume_67: -7979801729390142877
+      smoke_plume_68: 3887849555163323159
+      smoke_plume_69: 4823290995693071768
+      smoke_plume_70: 5421703239394966920
+      smoke_plume_71: 6545029937643235354
+      smoke_plume_72: 3988155505601724459
+      smoke_plume_73: 6669570505630149727
+      smoke_plume_74: -1911251844469581853
+      smoke_plume_75: -4727783081995647058
+      smoke_plume_76: -3651647498264355576
+      smoke_plume_77: -1003189646818763961
+      smoke_plume_78: -4602666914597142161
+      smoke_plume_79: 3699612319995892170
+      smoke_plume_80: 4109547675986984907
+      smoke_plume_81: 5538435744503190923
+      smoke_plume_82: 1359513943442887409
+      smoke_plume_83: -241344569755058278
+      smoke_plume_84: 7960358152069317418
+      smoke_plume_85: 7731913115737520051
+      smoke_plume_86: 5129393767413001165
+      smoke_plume_87: 1415557797146485856
+      smoke_plume_88: -3812070394771020277
+      smoke_plume_89: -8481477057989623958
+      smoke_plume_90: -4200067945780907484
+      smoke_plume_91: -6835027479971251999
+      smoke_plume_92: 2390680771391714040
+      smoke_plume_93: -3357826745691757549
+      smoke_plume_94: -2865351221823522096
+      smoke_plume_95: -8858118137093123033
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

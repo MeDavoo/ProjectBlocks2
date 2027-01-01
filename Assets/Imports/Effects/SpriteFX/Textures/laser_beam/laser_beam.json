@@ -1,0 +1,673 @@
+{
+ "image": "laser_beam.png",
+ "frame_size": [
+  128,
+  40
+ ],
+ "anchor": [
+  16,
+  20
+ ],
+ "fps": 30,
+ "loop": true,
+ "frames": [
+  {
+   "x": 0,
+   "y": 0,
+   "w": 128,
+   "h": 40,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 128,
+   "y": 0,
+   "w": 128,
+   "h": 40,
+   "ticks": 1,
+   "duration": 34
+  },
+  {
+   "x": 256,
+   "y": 0,
+   "w": 128,
+   "h": 40,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 384,
+   "y": 0,
+   "w": 128,
+   "h": 40,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 512,
+   "y": 0,
+   "w": 128,
+   "h": 40,
+   "ticks": 1,
+   "duration": 34
+  },
+  {
+   "x": 640,
+   "y": 0,
+   "w": 128,
+   "h": 40,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 768,
+   "y": 0,
+   "w": 128,
+   "h": 40,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 896,
+   "y": 0,
+   "w": 128,
+   "h": 40,
+   "ticks": 1,
+   "duration": 34
+  },
+  {
+   "x": 1024,
+   "y": 0,
+   "w": 128,
+   "h": 40,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 1152,
+   "y": 0,
+   "w": 128,
+   "h": 40,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 1280,
+   "y": 0,
+   "w": 128,
+   "h": 40,
+   "ticks": 1,
+   "duration": 34
+  },
+  {
+   "x": 1408,
+   "y": 0,
+   "w": 128,
+   "h": 40,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 1536,
+   "y": 0,
+   "w": 128,
+   "h": 40,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 1664,
+   "y": 0,
+   "w": 128,
+   "h": 40,
+   "ticks": 1,
+   "duration": 34
+  },
+  {
+   "x": 1792,
+   "y": 0,
+   "w": 128,
+   "h": 40,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 1920,
+   "y": 0,
+   "w": 128,
+   "h": 40,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 0,
+   "y": 40,
+   "w": 128,
+   "h": 40,
+   "ticks": 1,
+   "duration": 34
+  },
+  {
+   "x": 128,
+   "y": 40,
+   "w": 128,
+   "h": 40,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 256,
+   "y": 40,
+   "w": 128,
+   "h": 40,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 384,
+   "y": 40,
+   "w": 128,
+   "h": 40,
+   "ticks": 1,
+   "duration": 34
+  },
+  {
+   "x": 512,
+   "y": 40,
+   "w": 128,
+   "h": 40,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 640,
+   "y": 40,
+   "w": 128,
+   "h": 40,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 768,
+   "y": 40,
+   "w": 128,
+   "h": 40,
+   "ticks": 1,
+   "duration": 34
+  },
+  {
+   "x": 896,
+   "y": 40,
+   "w": 128,
+   "h": 40,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 1024,
+   "y": 40,
+   "w": 128,
+   "h": 40,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 1152,
+   "y": 40,
+   "w": 128,
+   "h": 40,
+   "ticks": 1,
+   "duration": 34
+  },
+  {
+   "x": 1280,
+   "y": 40,
+   "w": 128,
+   "h": 40,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 1408,
+   "y": 40,
+   "w": 128,
+   "h": 40,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 1536,
+   "y": 40,
+   "w": 128,
+   "h": 40,
+   "ticks": 1,
+   "duration": 34
+  },
+  {
+   "x": 1664,
+   "y": 40,
+   "w": 128,
+   "h": 40,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 1792,
+   "y": 40,
+   "w": 128,
+   "h": 40,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 1920,
+   "y": 40,
+   "w": 128,
+   "h": 40,
+   "ticks": 1,
+   "duration": 34
+  },
+  {
+   "x": 0,
+   "y": 80,
+   "w": 128,
+   "h": 40,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 128,
+   "y": 80,
+   "w": 128,
+   "h": 40,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 256,
+   "y": 80,
+   "w": 128,
+   "h": 40,
+   "ticks": 1,
+   "duration": 34
+  },
+  {
+   "x": 384,
+   "y": 80,
+   "w": 128,
+   "h": 40,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 512,
+   "y": 80,
+   "w": 128,
+   "h": 40,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 640,
+   "y": 80,
+   "w": 128,
+   "h": 40,
+   "ticks": 1,
+   "duration": 34
+  },
+  {
+   "x": 768,
+   "y": 80,
+   "w": 128,
+   "h": 40,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 896,
+   "y": 80,
+   "w": 128,
+   "h": 40,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 1024,
+   "y": 80,
+   "w": 128,
+   "h": 40,
+   "ticks": 1,
+   "duration": 34
+  },
+  {
+   "x": 1152,
+   "y": 80,
+   "w": 128,
+   "h": 40,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 1280,
+   "y": 80,
+   "w": 128,
+   "h": 40,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 1408,
+   "y": 80,
+   "w": 128,
+   "h": 40,
+   "ticks": 1,
+   "duration": 34
+  },
+  {
+   "x": 1536,
+   "y": 80,
+   "w": 128,
+   "h": 40,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 1664,
+   "y": 80,
+   "w": 128,
+   "h": 40,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 1792,
+   "y": 80,
+   "w": 128,
+   "h": 40,
+   "ticks": 1,
+   "duration": 34
+  },
+  {
+   "x": 1920,
+   "y": 80,
+   "w": 128,
+   "h": 40,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 0,
+   "y": 120,
+   "w": 128,
+   "h": 40,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 128,
+   "y": 120,
+   "w": 128,
+   "h": 40,
+   "ticks": 1,
+   "duration": 34
+  },
+  {
+   "x": 256,
+   "y": 120,
+   "w": 128,
+   "h": 40,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 384,
+   "y": 120,
+   "w": 128,
+   "h": 40,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 512,
+   "y": 120,
+   "w": 128,
+   "h": 40,
+   "ticks": 1,
+   "duration": 34
+  },
+  {
+   "x": 640,
+   "y": 120,
+   "w": 128,
+   "h": 40,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 768,
+   "y": 120,
+   "w": 128,
+   "h": 40,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 896,
+   "y": 120,
+   "w": 128,
+   "h": 40,
+   "ticks": 1,
+   "duration": 34
+  },
+  {
+   "x": 1024,
+   "y": 120,
+   "w": 128,
+   "h": 40,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 1152,
+   "y": 120,
+   "w": 128,
+   "h": 40,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 1280,
+   "y": 120,
+   "w": 128,
+   "h": 40,
+   "ticks": 1,
+   "duration": 34
+  },
+  {
+   "x": 1408,
+   "y": 120,
+   "w": 128,
+   "h": 40,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 1536,
+   "y": 120,
+   "w": 128,
+   "h": 40,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 1664,
+   "y": 120,
+   "w": 128,
+   "h": 40,
+   "ticks": 1,
+   "duration": 34
+  },
+  {
+   "x": 1792,
+   "y": 120,
+   "w": 128,
+   "h": 40,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 1920,
+   "y": 120,
+   "w": 128,
+   "h": 40,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 0,
+   "y": 160,
+   "w": 128,
+   "h": 40,
+   "ticks": 1,
+   "duration": 34
+  },
+  {
+   "x": 128,
+   "y": 160,
+   "w": 128,
+   "h": 40,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 256,
+   "y": 160,
+   "w": 128,
+   "h": 40,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 384,
+   "y": 160,
+   "w": 128,
+   "h": 40,
+   "ticks": 1,
+   "duration": 34
+  },
+  {
+   "x": 512,
+   "y": 160,
+   "w": 128,
+   "h": 40,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 640,
+   "y": 160,
+   "w": 128,
+   "h": 40,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 768,
+   "y": 160,
+   "w": 128,
+   "h": 40,
+   "ticks": 1,
+   "duration": 34
+  }
+ ],
+ "frameTags": [
+  {
+   "name": "charge",
+   "from": 0,
+   "to": 13,
+   "direction": "forward",
+   "repeat": "1"
+  },
+  {
+   "name": "shoot",
+   "from": 14,
+   "to": 16,
+   "direction": "forward",
+   "repeat": "1"
+  },
+  {
+   "name": "beam",
+   "from": 17,
+   "to": 52,
+   "direction": "forward"
+  },
+  {
+   "name": "thin",
+   "from": 53,
+   "to": 58,
+   "direction": "forward",
+   "repeat": "1"
+  },
+  {
+   "name": "snap",
+   "from": 59,
+   "to": 60,
+   "direction": "forward",
+   "repeat": "1"
+  },
+  {
+   "name": "fade",
+   "from": 61,
+   "to": 70,
+   "direction": "forward",
+   "repeat": "1"
+  },
+  {
+   "name": "start",
+   "from": 0,
+   "to": 16,
+   "direction": "forward",
+   "repeat": "1"
+  },
+  {
+   "name": "loop",
+   "from": 17,
+   "to": 52,
+   "direction": "forward"
+  },
+  {
+   "name": "end",
+   "from": 53,
+   "to": 70,
+   "direction": "forward",
+   "repeat": "1"
+  }
+ ],
+ "events": [
+  {
+   "frame": 14,
+   "name": "fire"
+  },
+  {
+   "frame": 59,
+   "name": "stop"
+  }
+ ],
+ "images": {
+  "base": "laser_beam.png",
+  "emissive": "laser_beam_emissive.png",
+  "indexed": "laser_beam_indexed.png"
+ },
+ "blend": {},
+ "palette": [
+  "#3c0a2c",
+  "#8e1544",
+  "#e0305f",
+  "#ff7a9c",
+  "#ffd2df",
+  "#ffffff",
+  "#3a2638",
+  "#5e4458",
+  "#8c7084"
+ ]
+}

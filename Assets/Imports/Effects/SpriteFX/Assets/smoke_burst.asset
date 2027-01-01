@@ -1,0 +1,173 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c817e140dbb084419594142282a6cd8, type: 3}
+  m_Name: smoke_burst
+  m_EditorClassIdentifier: Assembly-CSharp::SpriteFX.SpriteFxAsset
+  effectName: smoke_burst
+  effectType: puff
+  groupName: main
+  layerSummary: burst:smoke
+  frameSize: {x: 76, y: 68}
+  anchorPixels: {x: 38, y: 62}
+  fps: 30
+  pixelsPerUnit: 16
+  loop: 0
+  hasAddLayer: 0
+  hasEmissiveLayer: 0
+  palette:
+  - {r: 0.18039216, g: 0.16470589, b: 0.22745098, a: 1}
+  - {r: 0.31764707, g: 0.29803923, b: 0.3882353, a: 1}
+  - {r: 0.49019608, g: 0.4745098, b: 0.5647059, a: 1}
+  - {r: 0.76862746, g: 0.7607843, b: 0.8235294, a: 1}
+  frames:
+  - ticks: 1
+    durationMs: 33
+    phase: pop
+  - ticks: 1
+    durationMs: 34
+    phase: pop
+  - ticks: 1
+    durationMs: 33
+    phase: pop
+  - ticks: 1
+    durationMs: 33
+    phase: billow
+  - ticks: 1
+    durationMs: 34
+    phase: billow
+  - ticks: 1
+    durationMs: 33
+    phase: billow
+  - ticks: 1
+    durationMs: 33
+    phase: billow
+  - ticks: 1
+    durationMs: 34
+    phase: billow
+  - ticks: 1
+    durationMs: 33
+    phase: billow
+  - ticks: 1
+    durationMs: 33
+    phase: billow
+  - ticks: 1
+    durationMs: 34
+    phase: billow
+  - ticks: 1
+    durationMs: 33
+    phase: billow
+  - ticks: 1
+    durationMs: 33
+    phase: fade
+  - ticks: 1
+    durationMs: 34
+    phase: fade
+  - ticks: 1
+    durationMs: 33
+    phase: fade
+  - ticks: 1
+    durationMs: 33
+    phase: fade
+  - ticks: 1
+    durationMs: 34
+    phase: fade
+  - ticks: 1
+    durationMs: 33
+    phase: fade
+  - ticks: 1
+    durationMs: 33
+    phase: fade
+  - ticks: 1
+    durationMs: 34
+    phase: fade
+  - ticks: 1
+    durationMs: 33
+    phase: fade
+  - ticks: 1
+    durationMs: 33
+    phase: fade
+  - ticks: 1
+    durationMs: 34
+    phase: fade
+  - ticks: 1
+    durationMs: 33
+    phase: fade
+  - ticks: 1
+    durationMs: 33
+    phase: fade
+  - ticks: 1
+    durationMs: 34
+    phase: fade
+  - ticks: 1
+    durationMs: 33
+    phase: fade
+  - ticks: 1
+    durationMs: 33
+    phase: fade
+  - ticks: 1
+    durationMs: 34
+    phase: fade
+  - ticks: 1
+    durationMs: 33
+    phase: fade
+  tags:
+  - name: pop
+    from: 0
+    to: 2
+    loop: 0
+  - name: billow
+    from: 3
+    to: 11
+    loop: 0
+  - name: fade
+    from: 12
+    to: 29
+    loop: 0
+  events: []
+  sprites:
+  - {fileID: 6977912812351641990, guid: c385cd5a122223f4fa84d990a2ac6328, type: 3}
+  - {fileID: 1753285760985149520, guid: c385cd5a122223f4fa84d990a2ac6328, type: 3}
+  - {fileID: 9060329885300644469, guid: c385cd5a122223f4fa84d990a2ac6328, type: 3}
+  - {fileID: 483844389196516235, guid: c385cd5a122223f4fa84d990a2ac6328, type: 3}
+  - {fileID: -1617170238280802193, guid: c385cd5a122223f4fa84d990a2ac6328, type: 3}
+  - {fileID: 4089967179354881864, guid: c385cd5a122223f4fa84d990a2ac6328, type: 3}
+  - {fileID: 4057484793634963221, guid: c385cd5a122223f4fa84d990a2ac6328, type: 3}
+  - {fileID: -1972578501993277845, guid: c385cd5a122223f4fa84d990a2ac6328, type: 3}
+  - {fileID: 1787707574420543673, guid: c385cd5a122223f4fa84d990a2ac6328, type: 3}
+  - {fileID: -1759687175185008875, guid: c385cd5a122223f4fa84d990a2ac6328, type: 3}
+  - {fileID: -5362869852855281959, guid: c385cd5a122223f4fa84d990a2ac6328, type: 3}
+  - {fileID: 6563059455692281619, guid: c385cd5a122223f4fa84d990a2ac6328, type: 3}
+  - {fileID: -7568748615232366395, guid: c385cd5a122223f4fa84d990a2ac6328, type: 3}
+  - {fileID: -8844715497866486209, guid: c385cd5a122223f4fa84d990a2ac6328, type: 3}
+  - {fileID: 7170614747948052169, guid: c385cd5a122223f4fa84d990a2ac6328, type: 3}
+  - {fileID: -7416561854210313893, guid: c385cd5a122223f4fa84d990a2ac6328, type: 3}
+  - {fileID: -4909142847050438387, guid: c385cd5a122223f4fa84d990a2ac6328, type: 3}
+  - {fileID: -4775220470380863227, guid: c385cd5a122223f4fa84d990a2ac6328, type: 3}
+  - {fileID: -8639355138248287151, guid: c385cd5a122223f4fa84d990a2ac6328, type: 3}
+  - {fileID: -6493436652124963947, guid: c385cd5a122223f4fa84d990a2ac6328, type: 3}
+  - {fileID: 8366480666619328854, guid: c385cd5a122223f4fa84d990a2ac6328, type: 3}
+  - {fileID: -6361024980138239337, guid: c385cd5a122223f4fa84d990a2ac6328, type: 3}
+  - {fileID: 5916009418364677416, guid: c385cd5a122223f4fa84d990a2ac6328, type: 3}
+  - {fileID: -943103101720686210, guid: c385cd5a122223f4fa84d990a2ac6328, type: 3}
+  - {fileID: 1832791336537692187, guid: c385cd5a122223f4fa84d990a2ac6328, type: 3}
+  - {fileID: -2069409916556839093, guid: c385cd5a122223f4fa84d990a2ac6328, type: 3}
+  - {fileID: -6553428623627180764, guid: c385cd5a122223f4fa84d990a2ac6328, type: 3}
+  - {fileID: -9204245244421600794, guid: c385cd5a122223f4fa84d990a2ac6328, type: 3}
+  - {fileID: 1218109802532989991, guid: c385cd5a122223f4fa84d990a2ac6328, type: 3}
+  - {fileID: 4654634501203668892, guid: c385cd5a122223f4fa84d990a2ac6328, type: 3}
+  baseNoAddSprites: []
+  addSprites: []
+  emissiveSprites: []
+  mainClip: {fileID: 7400000, guid: de88468655fa1c143bb0e7f0993c18c9, type: 2}
+  startClip: {fileID: 0}
+  loopClip: {fileID: 0}
+  endClip: {fileID: 0}

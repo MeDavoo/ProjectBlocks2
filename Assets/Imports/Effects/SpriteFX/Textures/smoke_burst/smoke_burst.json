@@ -1,0 +1,290 @@
+{
+ "image": "smoke_burst.png",
+ "frame_size": [
+  76,
+  68
+ ],
+ "anchor": [
+  38,
+  62
+ ],
+ "fps": 30,
+ "loop": false,
+ "frames": [
+  {
+   "x": 0,
+   "y": 0,
+   "w": 76,
+   "h": 68,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 76,
+   "y": 0,
+   "w": 76,
+   "h": 68,
+   "ticks": 1,
+   "duration": 34
+  },
+  {
+   "x": 152,
+   "y": 0,
+   "w": 76,
+   "h": 68,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 228,
+   "y": 0,
+   "w": 76,
+   "h": 68,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 304,
+   "y": 0,
+   "w": 76,
+   "h": 68,
+   "ticks": 1,
+   "duration": 34
+  },
+  {
+   "x": 380,
+   "y": 0,
+   "w": 76,
+   "h": 68,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 456,
+   "y": 0,
+   "w": 76,
+   "h": 68,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 532,
+   "y": 0,
+   "w": 76,
+   "h": 68,
+   "ticks": 1,
+   "duration": 34
+  },
+  {
+   "x": 608,
+   "y": 0,
+   "w": 76,
+   "h": 68,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 684,
+   "y": 0,
+   "w": 76,
+   "h": 68,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 760,
+   "y": 0,
+   "w": 76,
+   "h": 68,
+   "ticks": 1,
+   "duration": 34
+  },
+  {
+   "x": 836,
+   "y": 0,
+   "w": 76,
+   "h": 68,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 912,
+   "y": 0,
+   "w": 76,
+   "h": 68,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 988,
+   "y": 0,
+   "w": 76,
+   "h": 68,
+   "ticks": 1,
+   "duration": 34
+  },
+  {
+   "x": 1064,
+   "y": 0,
+   "w": 76,
+   "h": 68,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 1140,
+   "y": 0,
+   "w": 76,
+   "h": 68,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 1216,
+   "y": 0,
+   "w": 76,
+   "h": 68,
+   "ticks": 1,
+   "duration": 34
+  },
+  {
+   "x": 1292,
+   "y": 0,
+   "w": 76,
+   "h": 68,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 1368,
+   "y": 0,
+   "w": 76,
+   "h": 68,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 1444,
+   "y": 0,
+   "w": 76,
+   "h": 68,
+   "ticks": 1,
+   "duration": 34
+  },
+  {
+   "x": 1520,
+   "y": 0,
+   "w": 76,
+   "h": 68,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 1596,
+   "y": 0,
+   "w": 76,
+   "h": 68,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 1672,
+   "y": 0,
+   "w": 76,
+   "h": 68,
+   "ticks": 1,
+   "duration": 34
+  },
+  {
+   "x": 1748,
+   "y": 0,
+   "w": 76,
+   "h": 68,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 1824,
+   "y": 0,
+   "w": 76,
+   "h": 68,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 1900,
+   "y": 0,
+   "w": 76,
+   "h": 68,
+   "ticks": 1,
+   "duration": 34
+  },
+  {
+   "x": 0,
+   "y": 68,
+   "w": 76,
+   "h": 68,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 76,
+   "y": 68,
+   "w": 76,
+   "h": 68,
+   "ticks": 1,
+   "duration": 33
+  },
+  {
+   "x": 152,
+   "y": 68,
+   "w": 76,
+   "h": 68,
+   "ticks": 1,
+   "duration": 34
+  },
+  {
+   "x": 228,
+   "y": 68,
+   "w": 76,
+   "h": 68,
+   "ticks": 1,
+   "duration": 33
+  }
+ ],
+ "frameTags": [
+  {
+   "name": "pop",
+   "from": 0,
+   "to": 2,
+   "direction": "forward",
+   "repeat": "1"
+  },
+  {
+   "name": "billow",
+   "from": 3,
+   "to": 11,
+   "direction": "forward",
+   "repeat": "1"
+  },
+  {
+   "name": "fade",
+   "from": 12,
+   "to": 29,
+   "direction": "forward",
+   "repeat": "1"
+  }
+ ],
+ "events": [],
+ "images": {
+  "base": "smoke_burst.png",
+  "indexed": "smoke_burst_indexed.png"
+ },
+ "blend": {},
+ "palette": [
+  "#2e2a3a",
+  "#514c63",
+  "#7d7990",
+  "#c4c2d2"
+ ]
+}

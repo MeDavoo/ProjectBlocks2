@@ -56,6 +56,7 @@ public class PlayerController : MonoBehaviour
     [Tooltip("Any collider with this tag kills the Player on touch and respawns at the last checkpoint.")]
     [SerializeField] private string deathTag = "Death";
     [SerializeField] private ParticleSystem deathParticlesPrefab;
+    [SerializeField] private float deathCooldown = 0.5f;
 
     // Components
     private Rigidbody2D _rb;
@@ -67,6 +68,7 @@ public class PlayerController : MonoBehaviour
     private bool _jumpHeld;
     private bool _sprinting;
     private bool _onWall;
+    private bool _isDead;
 
     // Jump internals
     private bool _jumpToConsume;
@@ -92,6 +94,9 @@ public class PlayerController : MonoBehaviour
     public bool IsGrounded => _grounded;
     public Vector2 Velocity => _rb.linearVelocity;
     public int FacingDirection => _facingDirection;
+    public float MaxSpeed => maxSpeed;
+    public bool IsWallSliding => _onWall;
+    public int WallDirection => _wallDirection;
 
     // 0-1, how charged the current throw is — handy later for a charge-bar UI.
     public float ThrowChargeRatio => Mathf.Clamp01(_throwCharge / maxChargeTime);
@@ -173,12 +178,15 @@ public class PlayerController : MonoBehaviour
     // ── Death / Respawn ──────────────────────────────────────────────────
     private void OnTriggerEnter2D(Collider2D other)
     {
+        if (_isDead) return;
         if (!other.CompareTag(deathTag)) return;
         Die();
     }
 
     private void Die()
     {
+        _isDead = true;
+
         Debug.Log("Player died - respawning at checkpoint");
 
         if (deathParticlesPrefab != null)
@@ -192,6 +200,13 @@ public class PlayerController : MonoBehaviour
             : transform.position;
 
         transform.position = respawn;
+
+        Invoke(nameof(ClearDeathFlag), deathCooldown);
+    }
+
+    private void ClearDeathFlag()
+    {
+        _isDead = false;
     }
 
     // ── Builder Throw ────────────────────────────────────────────────────

@@ -6,6 +6,7 @@ TagManager:
   tags:
   - Builder
   - Death
+  - Room
   layers:
   - Default
   - TransparentFX
