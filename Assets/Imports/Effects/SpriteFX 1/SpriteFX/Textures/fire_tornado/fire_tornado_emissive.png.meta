@@ -1,0 +1,1998 @@
+fileFormatVersion: 2
+guid: 50cd9a43688a71c4e89f7a0ad8c6ffa4
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3933774203214612532
+    second: fire_tornado_emissive_0
+  - first:
+      213: -8875196462348193406
+    second: fire_tornado_emissive_1
+  - first:
+      213: -3362003246467043527
+    second: fire_tornado_emissive_2
+  - first:
+      213: 8334856089981294936
+    second: fire_tornado_emissive_3
+  - first:
+      213: -6192253865218111468
+    second: fire_tornado_emissive_4
+  - first:
+      213: 2639802981558355051
+    second: fire_tornado_emissive_5
+  - first:
+      213: 6155270998053442928
+    second: fire_tornado_emissive_6
+  - first:
+      213: -213219706139431237
+    second: fire_tornado_emissive_7
+  - first:
+      213: -2632394375834859620
+    second: fire_tornado_emissive_8
+  - first:
+      213: -8187400998978998248
+    second: fire_tornado_emissive_9
+  - first:
+      213: -3459231412392330803
+    second: fire_tornado_emissive_10
+  - first:
+      213: 1072804691102147813
+    second: fire_tornado_emissive_11
+  - first:
+      213: 7735006028453835054
+    second: fire_tornado_emissive_12
+  - first:
+      213: -8396170232759220062
+    second: fire_tornado_emissive_13
+  - first:
+      213: 3492448162418679273
+    second: fire_tornado_emissive_14
+  - first:
+      213: -3973463723733234605
+    second: fire_tornado_emissive_15
+  - first:
+      213: -1544125266775643949
+    second: fire_tornado_emissive_16
+  - first:
+      213: 1874858983235616895
+    second: fire_tornado_emissive_17
+  - first:
+      213: -5941253316219159112
+    second: fire_tornado_emissive_18
+  - first:
+      213: -9220556102818372078
+    second: fire_tornado_emissive_19
+  - first:
+      213: 6157000896707519731
+    second: fire_tornado_emissive_20
+  - first:
+      213: -3480214587647559096
+    second: fire_tornado_emissive_21
+  - first:
+      213: -8703705082639359321
+    second: fire_tornado_emissive_22
+  - first:
+      213: 3906404964596171207
+    second: fire_tornado_emissive_23
+  - first:
+      213: 1416501990596582373
+    second: fire_tornado_emissive_24
+  - first:
+      213: 8680677617000374317
+    second: fire_tornado_emissive_25
+  - first:
+      213: -5743243905770782027
+    second: fire_tornado_emissive_26
+  - first:
+      213: -2189600864091499738
+    second: fire_tornado_emissive_27
+  - first:
+      213: -3577745737002661334
+    second: fire_tornado_emissive_28
+  - first:
+      213: -7895074298502779249
+    second: fire_tornado_emissive_29
+  - first:
+      213: -6885354362698166153
+    second: fire_tornado_emissive_30
+  - first:
+      213: -3258539547826984929
+    second: fire_tornado_emissive_31
+  - first:
+      213: 1429953791980882800
+    second: fire_tornado_emissive_32
+  - first:
+      213: 3503044171367492104
+    second: fire_tornado_emissive_33
+  - first:
+      213: 314545889035133855
+    second: fire_tornado_emissive_34
+  - first:
+      213: 9072107619817643636
+    second: fire_tornado_emissive_35
+  - first:
+      213: 8036791167948483861
+    second: fire_tornado_emissive_36
+  - first:
+      213: -9102105405518048494
+    second: fire_tornado_emissive_37
+  - first:
+      213: -6446006370912700509
+    second: fire_tornado_emissive_38
+  - first:
+      213: -6720649830052454555
+    second: fire_tornado_emissive_39
+  - first:
+      213: -6551965057538643640
+    second: fire_tornado_emissive_40
+  - first:
+      213: 4606914185673468561
+    second: fire_tornado_emissive_41
+  - first:
+      213: 7805249878666869416
+    second: fire_tornado_emissive_42
+  - first:
+      213: 194350484042115216
+    second: fire_tornado_emissive_43
+  - first:
+      213: -4191272380705123452
+    second: fire_tornado_emissive_44
+  - first:
+      213: 9015837173076204279
+    second: fire_tornado_emissive_45
+  - first:
+      213: -7283111904007689988
+    second: fire_tornado_emissive_46
+  - first:
+      213: -4685835922436502507
+    second: fire_tornado_emissive_47
+  - first:
+      213: 3800065557907383171
+    second: fire_tornado_emissive_48
+  - first:
+      213: 3819567720933694496
+    second: fire_tornado_emissive_49
+  - first:
+      213: -3226281489496552916
+    second: fire_tornado_emissive_50
+  - first:
+      213: -1041889332822935561
+    second: fire_tornado_emissive_51
+  - first:
+      213: 386215648760290078
+    second: fire_tornado_emissive_52
+  - first:
+      213: 660462561836780035
+    second: fire_tornado_emissive_53
+  - first:
+      213: -120611954087234326
+    second: fire_tornado_emissive_54
+  - first:
+      213: 2577970377182588871
+    second: fire_tornado_emissive_55
+  - first:
+      213: -3478656632210339651
+    second: fire_tornado_emissive_56
+  - first:
+      213: 2811980558315262926
+    second: fire_tornado_emissive_57
+  - first:
+      213: -4606280008754536531
+    second: fire_tornado_emissive_58
+  - first:
+      213: 7070342752447587714
+    second: fire_tornado_emissive_59
+  - first:
+      213: 6442013786710818741
+    second: fire_tornado_emissive_60
+  - first:
+      213: 3324579242885497002
+    second: fire_tornado_emissive_61
+  - first:
+      213: -209462300652302880
+    second: fire_tornado_emissive_62
+  - first:
+      213: -8720510597475480690
+    second: fire_tornado_emissive_63
+  - first:
+      213: 8035886494164799789
+    second: fire_tornado_emissive_64
+  - first:
+      213: -9096558192190978691
+    second: fire_tornado_emissive_65
+  - first:
+      213: 1157862857445280097
+    second: fire_tornado_emissive_66
+  - first:
+      213: 4330899415482553355
+    second: fire_tornado_emissive_67
+  - first:
+      213: -8334470638965457549
+    second: fire_tornado_emissive_68
+  - first:
+      213: -8947530763047774247
+    second: fire_tornado_emissive_69
+  - first:
+      213: -2970370106300172552
+    second: fire_tornado_emissive_70
+  - first:
+      213: -7836864418548818097
+    second: fire_tornado_emissive_71
+  - first:
+      213: -1870156500596102346
+    second: fire_tornado_emissive_72
+  - first:
+      213: -6038292880158927345
+    second: fire_tornado_emissive_73
+  - first:
+      213: -5260595908445138552
+    second: fire_tornado_emissive_74
+  - first:
+      213: 5146498136142659686
+    second: fire_tornado_emissive_75
+  - first:
+      213: -184635849087745371
+    second: fire_tornado_emissive_76
+  - first:
+      213: -7712414176950550030
+    second: fire_tornado_emissive_77
+  - first:
+      213: -8777367745762840359
+    second: fire_tornado_emissive_78
+  - first:
+      213: -303660319932726865
+    second: fire_tornado_emissive_79
+  - first:
+      213: -1276447968212622000
+    second: fire_tornado_emissive_80
+  - first:
+      213: -2894527617049232355
+    second: fire_tornado_emissive_81
+  - first:
+      213: 3661196048539509108
+    second: fire_tornado_emissive_82
+  - first:
+      213: -6446215418426015915
+    second: fire_tornado_emissive_83
+  - first:
+      213: 675269409960230579
+    second: fire_tornado_emissive_84
+  - first:
+      213: -3038038502614127237
+    second: fire_tornado_emissive_85
+  - first:
+      213: 3941342270092898360
+    second: fire_tornado_emissive_86
+  - first:
+      213: -896878571579548442
+    second: fire_tornado_emissive_87
+  - first:
+      213: -300048072824433795
+    second: fire_tornado_emissive_88
+  - first:
+      213: -7993912560743830290
+    second: fire_tornado_emissive_89
+  - first:
+      213: 682969775021938952
+    second: fire_tornado_emissive_90
+  - first:
+      213: 455601936129151470
+    second: fire_tornado_emissive_91
+  - first:
+      213: 6028755559318262104
+    second: fire_tornado_emissive_92
+  - first:
+      213: -921537401018433003
+    second: fire_tornado_emissive_93
+  - first:
+      213: 4037843210654726050
+    second: fire_tornado_emissive_94
+  - first:
+      213: -6625940451981061860
+    second: fire_tornado_emissive_95
+  - first:
+      213: -3933780074155917187
+    second: fire_tornado_emissive_96
+  - first:
+      213: -5368356150405772224
+    second: fire_tornado_emissive_97
+  - first:
+      213: -3305186330359389333
+    second: fire_tornado_emissive_98
+  - first:
+      213: 1494395886342564982
+    second: fire_tornado_emissive_99
+  - first:
+      213: 7379039552732719120
+    second: fire_tornado_emissive_100
+  - first:
+      213: 6382236056503627638
+    second: fire_tornado_emissive_101
+  - first:
+      213: 1748420866856158981
+    second: fire_tornado_emissive_102
+  - first:
+      213: -4621333029944734244
+    second: fire_tornado_emissive_103
+  - first:
+      213: -6659341355821723236
+    second: fire_tornado_emissive_104
+  - first:
+      213: -2989560270966652998
+    second: fire_tornado_emissive_105
+  - first:
+      213: 3329604148034405000
+    second: fire_tornado_emissive_106
+  - first:
+      213: 788184484069692319
+    second: fire_tornado_emissive_107
+  - first:
+      213: -1808141810526932211
+    second: fire_tornado_emissive_108
+  - first:
+      213: -1810852866665132227
+    second: fire_tornado_emissive_109
+  - first:
+      213: 7692524485924574632
+    second: fire_tornado_emissive_110
+  - first:
+      213: -673116112111124510
+    second: fire_tornado_emissive_111
+  - first:
+      213: -1382378566682322193
+    second: fire_tornado_emissive_112
+  - first:
+      213: -5271839615257003461
+    second: fire_tornado_emissive_113
+  - first:
+      213: 6830801287493550524
+    second: fire_tornado_emissive_114
+  - first:
+      213: -3050756261186141085
+    second: fire_tornado_emissive_115
+  - first:
+      213: 7892087740744851369
+    second: fire_tornado_emissive_116
+  - first:
+      213: -1872284069077756816
+    second: fire_tornado_emissive_117
+  - first:
+      213: 779500273905209821
+    second: fire_tornado_emissive_118
+  - first:
+      213: 7413428369928040943
+    second: fire_tornado_emissive_119
+  - first:
+      213: -249896277683489527
+    second: fire_tornado_emissive_120
+  - first:
+      213: -4190727309503676144
+    second: fire_tornado_emissive_121
+  - first:
+      213: 8755903727087150613
+    second: fire_tornado_emissive_122
+  - first:
+      213: 4304296727675012246
+    second: fire_tornado_emissive_123
+  - first:
+      213: 6858711028287777819
+    second: fire_tornado_emissive_124
+  - first:
+      213: -543335930599086788
+    second: fire_tornado_emissive_125
+  - first:
+      213: -5282494340869788560
+    second: fire_tornado_emissive_126
+  - first:
+      213: -465095124627258245
+    second: fire_tornado_emissive_127
+  - first:
+      213: 5926866952789041749
+    second: fire_tornado_emissive_128
+  - first:
+      213: -3304612191569688912
+    second: fire_tornado_emissive_129
+  - first:
+      213: -1120841610329738762
+    second: fire_tornado_emissive_130
+  - first:
+      213: -637456096345192562
+    second: fire_tornado_emissive_131
+  - first:
+      213: -3467063790944444337
+    second: fire_tornado_emissive_132
+  - first:
+      213: 8921355320656899570
+    second: fire_tornado_emissive_133
+  - first:
+      213: -1119604238782193411
+    second: fire_tornado_emissive_134
+  - first:
+      213: 7846763883334864646
+    second: fire_tornado_emissive_135
+  - first:
+      213: -8636718310411718415
+    second: fire_tornado_emissive_136
+  - first:
+      213: 6348780909496918285
+    second: fire_tornado_emissive_137
+  - first:
+      213: 9166237703406945564
+    second: fire_tornado_emissive_138
+  - first:
+      213: -2300567370089051073
+    second: fire_tornado_emissive_139
+  - first:
+      213: -166361553617088256
+    second: fire_tornado_emissive_140
+  - first:
+      213: 3983000715330445184
+    second: fire_tornado_emissive_141
+  - first:
+      213: 8759089364277659336
+    second: fire_tornado_emissive_142
+  - first:
+      213: -7320152720997401446
+    second: fire_tornado_emissive_143
+  - first:
+      213: 7253709262879478669
+    second: fire_tornado_emissive_144
+  - first:
+      213: 8387041342370465602
+    second: fire_tornado_emissive_145
+  - first:
+      213: -3944022729605439249
+    second: fire_tornado_emissive_146
+  - first:
+      213: 8674793076362438272
+    second: fire_tornado_emissive_147
+  - first:
+      213: 7252921535300850866
+    second: fire_tornado_emissive_148
+  - first:
+      213: -4424930981012256036
+    second: fire_tornado_emissive_149
+  - first:
+      213: -8729984760205656557
+    second: fire_tornado_emissive_150
+  - first:
+      213: 7887242932060009472
+    second: fire_tornado_emissive_151
+  - first:
+      213: 2012715277553079682
+    second: fire_tornado_emissive_152
+  - first:
+      213: 2495165388257446962
+    second: fire_tornado_emissive_153
+  - first:
+      213: -3101109697219467456
+    second: fire_tornado_emissive_154
+  - first:
+      213: 8929446973222472899
+    second: fire_tornado_emissive_155
+  - first:
+      213: 140920568660595918
+    second: fire_tornado_emissive_156
+  - first:
+      213: 5391244949042276038
+    second: fire_tornado_emissive_157
+  - first:
+      213: 8857453798036229855
+    second: fire_tornado_emissive_158
+  - first:
+      213: 8699293779988886890
+    second: fire_tornado_emissive_159
+  - first:
+      213: 1869168645533037879
+    second: fire_tornado_emissive_160
+  - first:
+      213: -6321738349941684379
+    second: fire_tornado_emissive_161
+  - first:
+      213: -7801467283696460950
+    second: fire_tornado_emissive_162
+  - first:
+      213: 5700968170965138771
+    second: fire_tornado_emissive_163
+  - first:
+      213: 9085467355410613838
+    second: fire_tornado_emissive_164
+  - first:
+      213: -5473396274618121954
+    second: fire_tornado_emissive_165
+  - first:
+      213: -9171110173495260406
+    second: fire_tornado_emissive_166
+  - first:
+      213: -1417750691724084948
+    second: fire_tornado_emissive_167
+  - first:
+      213: 2539160851807903838
+    second: fire_tornado_emissive_168
+  - first:
+      213: 6015022794494253913
+    second: fire_tornado_emissive_169
+  - first:
+      213: -672881772721721384
+    second: fire_tornado_emissive_170
+  - first:
+      213: -3779688832359040001
+    second: fire_tornado_emissive_171
+  - first:
+      213: 2917327370784309889
+    second: fire_tornado_emissive_172
+  - first:
+      213: -1557714098363033936
+    second: fire_tornado_emissive_173
+  - first:
+      213: 2110358406743130883
+    second: fire_tornado_emissive_174
+  - first:
+      213: 4944175928970224487
+    second: fire_tornado_emissive_175
+  - first:
+      213: -7077674283134133562
+    second: fire_tornado_emissive_176
+  - first:
+      213: -6797581936359477293
+    second: fire_tornado_emissive_177
+  - first:
+      213: -1777037472150837038
+    second: fire_tornado_emissive_178
+  - first:
+      213: 8067273080678397176
+    second: fire_tornado_emissive_179
+  - first:
+      213: -1431888198573920803
+    second: fire_tornado_emissive_180
+  - first:
+      213: 6113760275505148021
+    second: fire_tornado_emissive_181
+  - first:
+      213: 2696845982779192819
+    second: fire_tornado_emissive_182
+  - first:
+      213: -7920095488660724840
+    second: fire_tornado_emissive_183
+  - first:
+      213: 7918876888432864767
+    second: fire_tornado_emissive_184
+  - first:
+      213: 3170545743748772728
+    second: fire_tornado_emissive_185
+  - first:
+      213: -9189400875957022124
+    second: fire_tornado_emissive_186
+  - first:
+      213: 407401574475446924
+    second: fire_tornado_emissive_187
+  - first:
+      213: -5726883040030981035
+    second: fire_tornado_emissive_188
+  - first:
+      213: -5012314406610122728
+    second: fire_tornado_emissive_189
+  - first:
+      213: -456955359656670930
+    second: fire_tornado_emissive_190
+  - first:
+      213: -7600095705443468908
+    second: fire_tornado_emissive_191
+  - first:
+      213: 1439051823335940725
+    second: fire_tornado_emissive_192
+  - first:
+      213: -8379313801022723209
+    second: fire_tornado_emissive_193
+  - first:
+      213: 5701999513016991065
+    second: fire_tornado_emissive_194
+  - first:
+      213: -4536396606664878814
+    second: fire_tornado_emissive_195
+  - first:
+      213: 7771811470814766368
+    second: fire_tornado_emissive_196
+  - first:
+      213: 1339515702347644435
+    second: fire_tornado_emissive_197
+  - first:
+      213: -7650236331941276142
+    second: fire_tornado_emissive_198
+  - first:
+      213: -1003215097699282797
+    second: fire_tornado_emissive_199
+  - first:
+      213: 5798622313526201653
+    second: fire_tornado_emissive_200
+  - first:
+      213: 126758533088190490
+    second: fire_tornado_emissive_201
+  - first:
+      213: 3552821629404756321
+    second: fire_tornado_emissive_202
+  - first:
+      213: -5193736942688192044
+    second: fire_tornado_emissive_203
+  - first:
+      213: -7577223897089128088
+    second: fire_tornado_emissive_204
+  - first:
+      213: -478719766374401682
+    second: fire_tornado_emissive_205
+  - first:
+      213: -2193851848521301562
+    second: fire_tornado_emissive_206
+  - first:
+      213: 6949019655034396567
+    second: fire_tornado_emissive_207
+  - first:
+      213: 8642390958570457575
+    second: fire_tornado_emissive_208
+  - first:
+      213: 7391352473173400549
+    second: fire_tornado_emissive_209
+  - first:
+      213: 5334662581199124894
+    second: fire_tornado_emissive_210
+  - first:
+      213: 9179142276382650990
+    second: fire_tornado_emissive_211
+  - first:
+      213: -2340491544326811220
+    second: fire_tornado_emissive_212
+  - first:
+      213: -9219841931255120405
+    second: fire_tornado_emissive_213
+  - first:
+      213: -8733619242360719844
+    second: fire_tornado_emissive_214
+  - first:
+      213: 8441513741307324760
+    second: fire_tornado_emissive_215
+  - first:
+      213: -3143306143761624085
+    second: fire_tornado_emissive_216
+  - first:
+      213: -7093518608761202628
+    second: fire_tornado_emissive_217
+  - first:
+      213: 2271501118429251304
+    second: fire_tornado_emissive_218
+  - first:
+      213: 8681830671839056560
+    second: fire_tornado_emissive_219
+  - first:
+      213: 631923313453417264
+    second: fire_tornado_emissive_220
+  - first:
+      213: -7701152066358892485
+    second: fire_tornado_emissive_221
+  - first:
+      213: 8522887676324085458
+    second: fire_tornado_emissive_222
+  - first:
+      213: 4044838777675666758
+    second: fire_tornado_emissive_223
+  - first:
+      213: 4176533960379369591
+    second: fire_tornado_emissive_224
+  - first:
+      213: -2035261580352704168
+    second: fire_tornado_emissive_225
+  - first:
+      213: 3990165877003344937
+    second: fire_tornado_emissive_226
+  - first:
+      213: -3839940379766052207
+    second: fire_tornado_emissive_227
+  - first:
+      213: 118810803599029553
+    second: fire_tornado_emissive_228
+  - first:
+      213: 419147277453651594
+    second: fire_tornado_emissive_229
+  - first:
+      213: -8293727505358789012
+    second: fire_tornado_emissive_230
+  - first:
+      213: 6711337539558140807
+    second: fire_tornado_emissive_231
+  - first:
+      213: -2461048631630812583
+    second: fire_tornado_emissive_232
+  - first:
+      213: -6456272390318192239
+    second: fire_tornado_emissive_233
+  - first:
+      213: 7170465011975877380
+    second: fire_tornado_emissive_234
+  - first:
+      213: 2305193301146623955
+    second: fire_tornado_emissive_235
+  - first:
+      213: 6942494164673371777
+    second: fire_tornado_emissive_236
+  - first:
+      213: -47408894853927172
+    second: fire_tornado_emissive_237
+  - first:
+      213: -1390472715875578001
+    second: fire_tornado_emissive_238
+  - first:
+      213: 7231400032956694101
+    second: fire_tornado_emissive_239
+  - first:
+      213: -3972695327445053871
+    second: fire_tornado_emissive_240
+  - first:
+      213: -3983572119308562439
+    second: fire_tornado_emissive_241
+  - first:
+      213: -7911042018211698232
+    second: fire_tornado_emissive_242
+  - first:
+      213: -4480670225792217302
+    second: fire_tornado_emissive_243
+  - first:
+      213: -8675002304477442921
+    second: fire_tornado_emissive_244
+  - first:
+      213: 635976504264132195
+    second: fire_tornado_emissive_245
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: fire_tornado_emissive_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 112
+        width: 80
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.017857144}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc73cc6443d6869c0800000000000000
+      internalID: -3933774203214612532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_tornado_emissive_01
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 112
+        width: 80
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.017857144}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 281beed17d7f4d480800000000000000
+      internalID: -8875196462348193406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_tornado_emissive_02
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 112
+        width: 80
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.017857144}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93f2f982cd3c751d0800000000000000
+      internalID: -3362003246467043527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_tornado_emissive_03
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 112
+        width: 80
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.017857144}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8591651347b5ba370800000000000000
+      internalID: 8334856089981294936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_tornado_emissive_04
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 112
+        width: 80
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.017857144}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41882a4eae1b01aa0800000000000000
+      internalID: -6192253865218111468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_tornado_emissive_05
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 112
+        width: 80
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.017857144}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b648dc053d672a420800000000000000
+      internalID: 2639802981558355051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_tornado_emissive_06
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 112
+        width: 80
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.017857144}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0755d375c5aeb6550800000000000000
+      internalID: 6155270998053442928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_tornado_emissive_07
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 112
+        width: 80
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.017857144}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbe22749ecd7a0df0800000000000000
+      internalID: -213219706139431237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_tornado_emissive_08
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 112
+        width: 80
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.017857144}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9780af134bd77bd0800000000000000
+      internalID: -2632394375834859620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_tornado_emissive_09
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 112
+        width: 80
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.017857144}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 810bd2e8b22806e80800000000000000
+      internalID: -8187400998978998248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_tornado_emissive_10
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 112
+        width: 80
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.017857144}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc97b74bb575effc0800000000000000
+      internalID: -3459231412392330803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_tornado_emissive_11
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 112
+        width: 80
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.017857144}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e4248ebe2e53ee00800000000000000
+      internalID: 1072804691102147813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_tornado_emissive_12
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 112
+        width: 80
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.017857144}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e21fe754003485b60800000000000000
+      internalID: 7735006028453835054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_tornado_emissive_13
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 112
+        width: 80
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.017857144}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a88daa78afca7b80800000000000000
+      internalID: -8396170232759220062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_tornado_emissive_14
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 112
+        width: 80
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.017857144}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ed5e65991ba77030800000000000000
+      internalID: 3492448162418679273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_tornado_emissive_15
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 112
+        width: 80
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.017857144}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35ccafaabcb6bd8c0800000000000000
+      internalID: -3973463723733234605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_tornado_emissive_16
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 112
+        width: 80
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.017857144}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d8e121404a229ae0800000000000000
+      internalID: -1544125266775643949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_tornado_emissive_17
+      rect:
+        serializedVersion: 2
+        x: 1360
+        y: 112
+        width: 80
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.017857144}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7085b3df46d40a10800000000000000
+      internalID: 1874858983235616895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_tornado_emissive_18
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 112
+        width: 80
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.017857144}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bd3526469d6c8da0800000000000000
+      internalID: -5941253316219159112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_tornado_emissive_19
+      rect:
+        serializedVersion: 2
+        x: 1520
+        y: 112
+        width: 80
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.017857144}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21663fbb3110a0080800000000000000
+      internalID: -9220556102818372078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_tornado_emissive_20
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 112
+        width: 80
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.017857144}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f46302c1bf027550800000000000000
+      internalID: 6157000896707519731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_tornado_emissive_21
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 112
+        width: 80
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.017857144}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84a7221854bc3bfc0800000000000000
+      internalID: -3480214587647559096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_tornado_emissive_22
+      rect:
+        serializedVersion: 2
+        x: 1760
+        y: 112
+        width: 80
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.017857144}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a2e48f675a363780800000000000000
+      internalID: -8703705082639359321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_tornado_emissive_23
+      rect:
+        serializedVersion: 2
+        x: 1840
+        y: 112
+        width: 80
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.017857144}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c1c3974e96563630800000000000000
+      internalID: 3906404964596171207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_tornado_emissive_24
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 112
+        width: 80
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.017857144}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5eb94253e0d68a310800000000000000
+      internalID: 1416501990596582373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_tornado_emissive_25
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 80
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.017857144}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d20edfaec46f77870800000000000000
+      internalID: 8680677617000374317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_tornado_emissive_26
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 0
+        width: 80
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.017857144}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b20b12c816eb40b0800000000000000
+      internalID: -5743243905770782027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_tornado_emissive_27
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 0
+        width: 80
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.017857144}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62310f77d99fc91e0800000000000000
+      internalID: -2189600864091499738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_tornado_emissive_28
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 0
+        width: 80
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.017857144}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2ac949353b495ec0800000000000000
+      internalID: -3577745737002661334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_tornado_emissive_29
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 0
+        width: 80
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.017857144}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8eec6261cf0f6290800000000000000
+      internalID: -7895074298502779249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_tornado_emissive_30
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 0
+        width: 80
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.017857144}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77090b2ffae4270a0800000000000000
+      internalID: -6885354362698166153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_tornado_emissive_31
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 0
+        width: 80
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.017857144}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f18e535bb8757c2d0800000000000000
+      internalID: -3258539547826984929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_tornado_emissive_32
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 0
+        width: 80
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.017857144}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07b4e38c56738d310800000000000000
+      internalID: 1429953791980882800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_tornado_emissive_33
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 0
+        width: 80
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.017857144}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80aacda2d105d9030800000000000000
+      internalID: 3503044171367492104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_tornado_emissive_34
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 0
+        width: 80
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.017857144}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f93af7dc1dd7d5400800000000000000
+      internalID: 314545889035133855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_tornado_emissive_35
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 0
+        width: 80
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.017857144}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47e585b60d996ed70800000000000000
+      internalID: 9072107619817643636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_tornado_emissive_36
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 0
+        width: 80
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.017857144}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51de09b8cfa688f60800000000000000
+      internalID: 8036791167948483861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_tornado_emissive_37
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 0
+        width: 80
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.017857144}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2131fe3db53dea180800000000000000
+      internalID: -9102105405518048494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_tornado_emissive_38
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 0
+        width: 80
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.017857144}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a7f7d9ab5f2b86a0800000000000000
+      internalID: -6446006370912700509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_tornado_emissive_39
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 0
+        width: 80
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.017857144}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56f1feb46947bb2a0800000000000000
+      internalID: -6720649830052454555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_tornado_emissive_40
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 0
+        width: 80
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.017857144}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84923a47e7eb215a0800000000000000
+      internalID: -6551965057538643640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_tornado_emissive_41
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 0
+        width: 80
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.017857144}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19a66cb1b0c0fef30800000000000000
+      internalID: 4606914185673468561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_tornado_emissive_42
+      rect:
+        serializedVersion: 2
+        x: 1360
+        y: 0
+        width: 80
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.017857144}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8aa79112961d15c60800000000000000
+      internalID: 7805249878666869416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_tornado_emissive_43
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 0
+        width: 80
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.017857144}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 098614b4cb872b200800000000000000
+      internalID: 194350484042115216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_tornado_emissive_44
+      rect:
+        serializedVersion: 2
+        x: 1520
+        y: 0
+        width: 80
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.017857144}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4835a2fd9fb95d5c0800000000000000
+      internalID: -4191272380705123452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_tornado_emissive_45
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 0
+        width: 80
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.017857144}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fa18f51420be1d70800000000000000
+      internalID: 9015837173076204279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_tornado_emissive_46
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 0
+        width: 80
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.017857144}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf8e3369f403dea90800000000000000
+      internalID: -7283111904007689988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_tornado_emissive_47
+      rect:
+        serializedVersion: 2
+        x: 1760
+        y: 0
+        width: 80
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.017857144}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51c486f1e0198feb0800000000000000
+      internalID: -4685835922436502507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: b3a7747f35ce4ab40a4dc529a4da8338
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      fire_tornado_emissive_00: -3933774203214612532
+      fire_tornado_emissive_01: -8875196462348193406
+      fire_tornado_emissive_02: -3362003246467043527
+      fire_tornado_emissive_03: 8334856089981294936
+      fire_tornado_emissive_04: -6192253865218111468
+      fire_tornado_emissive_05: 2639802981558355051
+      fire_tornado_emissive_06: 6155270998053442928
+      fire_tornado_emissive_07: -213219706139431237
+      fire_tornado_emissive_08: -2632394375834859620
+      fire_tornado_emissive_09: -8187400998978998248
+      fire_tornado_emissive_10: -3459231412392330803
+      fire_tornado_emissive_11: 1072804691102147813
+      fire_tornado_emissive_12: 7735006028453835054
+      fire_tornado_emissive_13: -8396170232759220062
+      fire_tornado_emissive_14: 3492448162418679273
+      fire_tornado_emissive_15: -3973463723733234605
+      fire_tornado_emissive_16: -1544125266775643949
+      fire_tornado_emissive_17: 1874858983235616895
+      fire_tornado_emissive_18: -5941253316219159112
+      fire_tornado_emissive_19: -9220556102818372078
+      fire_tornado_emissive_20: 6157000896707519731
+      fire_tornado_emissive_21: -3480214587647559096
+      fire_tornado_emissive_22: -8703705082639359321
+      fire_tornado_emissive_23: 3906404964596171207
+      fire_tornado_emissive_24: 1416501990596582373
+      fire_tornado_emissive_25: 8680677617000374317
+      fire_tornado_emissive_26: -5743243905770782027
+      fire_tornado_emissive_27: -2189600864091499738
+      fire_tornado_emissive_28: -3577745737002661334
+      fire_tornado_emissive_29: -7895074298502779249
+      fire_tornado_emissive_30: -6885354362698166153
+      fire_tornado_emissive_31: -3258539547826984929
+      fire_tornado_emissive_32: 1429953791980882800
+      fire_tornado_emissive_33: 3503044171367492104
+      fire_tornado_emissive_34: 314545889035133855
+      fire_tornado_emissive_35: 9072107619817643636
+      fire_tornado_emissive_36: 8036791167948483861
+      fire_tornado_emissive_37: -9102105405518048494
+      fire_tornado_emissive_38: -6446006370912700509
+      fire_tornado_emissive_39: -6720649830052454555
+      fire_tornado_emissive_40: -6551965057538643640
+      fire_tornado_emissive_41: 4606914185673468561
+      fire_tornado_emissive_42: 7805249878666869416
+      fire_tornado_emissive_43: 194350484042115216
+      fire_tornado_emissive_44: -4191272380705123452
+      fire_tornado_emissive_45: 9015837173076204279
+      fire_tornado_emissive_46: -7283111904007689988
+      fire_tornado_emissive_47: -4685835922436502507
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

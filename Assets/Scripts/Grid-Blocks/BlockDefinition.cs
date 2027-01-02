@@ -6,7 +6,6 @@ public class BlockDefinition : ScriptableObject
     public string blockName;
     public Sprite uiIcon;      // shown in the build UI
     public GameObject worldPrefab; // what actually gets placed
-    public float powerCost = 10f;
 
     [Tooltip("Cells this block occupies, relative to its origin cell (0,0). " +
              "A 4x4 cube = every (x,y) from 0..3. A 1x1 = just (0,0).")]

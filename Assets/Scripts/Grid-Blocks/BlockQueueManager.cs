@@ -63,8 +63,22 @@ public class BlockQueueManager : MonoBehaviour
         if (_queue.Count == 0) return;
 
         _queue.RemoveAt(0);
-        _queue.Add(GetNextBlock());
 
+        // normally this adds one new block. After a sold block was put back the queue is one longer
+        // than usual, so it simply shrinks back - no new random block, which means no re-rolling
+        while (_queue.Count < previewCount + 1)
+            _queue.Add(GetNextBlock());
+
+        RaiseChanged();
+    }
+
+    // puts a sold block back at the FRONT of the queue, so it becomes the current block.
+    // Whatever was current before (even if it is in the player's hand) moves back one place.
+    public void ReturnBlock(BlockDefinition def)
+    {
+        if (def == null) return;
+
+        _queue.Insert(0, def);
         RaiseChanged();
     }
 

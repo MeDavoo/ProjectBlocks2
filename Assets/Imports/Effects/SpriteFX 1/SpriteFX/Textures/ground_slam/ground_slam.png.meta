@@ -1,0 +1,1329 @@
+fileFormatVersion: 2
+guid: d1c5c78e304d9e44caae4d8b276a23a6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6336062064376873526
+    second: ground_slam_0
+  - first:
+      213: 123982608472802915
+    second: ground_slam_1
+  - first:
+      213: -3920706022103358195
+    second: ground_slam_2
+  - first:
+      213: -1441439009999370552
+    second: ground_slam_3
+  - first:
+      213: 7286244038641834607
+    second: ground_slam_4
+  - first:
+      213: 3501051910038497966
+    second: ground_slam_5
+  - first:
+      213: -724736429441359771
+    second: ground_slam_6
+  - first:
+      213: -1876401286606355523
+    second: ground_slam_7
+  - first:
+      213: 2092093612525178162
+    second: ground_slam_8
+  - first:
+      213: 5883881039120113701
+    second: ground_slam_9
+  - first:
+      213: 4556062336898489171
+    second: ground_slam_10
+  - first:
+      213: -1718347214364705313
+    second: ground_slam_11
+  - first:
+      213: -6313243369331912523
+    second: ground_slam_12
+  - first:
+      213: -8581234434004902232
+    second: ground_slam_13
+  - first:
+      213: -11673762602876125
+    second: ground_slam_14
+  - first:
+      213: 7323758364336291478
+    second: ground_slam_15
+  - first:
+      213: 5871784868512050776
+    second: ground_slam_16
+  - first:
+      213: 2940617674496567778
+    second: ground_slam_17
+  - first:
+      213: -2947214733942006843
+    second: ground_slam_18
+  - first:
+      213: 3855713516357348838
+    second: ground_slam_19
+  - first:
+      213: -2624198891630482296
+    second: ground_slam_20
+  - first:
+      213: -9064027867289305789
+    second: ground_slam_21
+  - first:
+      213: 1580582184063437868
+    second: ground_slam_22
+  - first:
+      213: -3353751399611885262
+    second: ground_slam_23
+  - first:
+      213: -2867271953266702203
+    second: ground_slam_24
+  - first:
+      213: -8248491546509561708
+    second: ground_slam_25
+  - first:
+      213: -8487335366890894861
+    second: ground_slam_26
+  - first:
+      213: -1184546032916334026
+    second: ground_slam_27
+  - first:
+      213: 5880586800959448450
+    second: ground_slam_28
+  - first:
+      213: -2227376099834412086
+    second: ground_slam_29
+  - first:
+      213: 8220212939789598559
+    second: ground_slam_30
+  - first:
+      213: 7969954151611463332
+    second: ground_slam_31
+  - first:
+      213: -8574461762642034102
+    second: ground_slam_32
+  - first:
+      213: -7230261839155630199
+    second: ground_slam_33
+  - first:
+      213: 6641315481622078591
+    second: ground_slam_34
+  - first:
+      213: 9098690948032993662
+    second: ground_slam_35
+  - first:
+      213: 9055632650188743779
+    second: ground_slam_36
+  - first:
+      213: 91722858945968495
+    second: ground_slam_37
+  - first:
+      213: 5070175978276233640
+    second: ground_slam_38
+  - first:
+      213: 7084332581257973761
+    second: ground_slam_39
+  - first:
+      213: 243746935134057465
+    second: ground_slam_40
+  - first:
+      213: 7442851472760520764
+    second: ground_slam_41
+  - first:
+      213: -8896921872537996141
+    second: ground_slam_42
+  - first:
+      213: 8979909972833067427
+    second: ground_slam_43
+  - first:
+      213: -5950361945113061642
+    second: ground_slam_44
+  - first:
+      213: -610907885531862565
+    second: ground_slam_45
+  - first:
+      213: 3904591439817815266
+    second: ground_slam_46
+  - first:
+      213: 7300911729905166476
+    second: ground_slam_47
+  - first:
+      213: 8832924730627505464
+    second: ground_slam_48
+  - first:
+      213: 2019107089494681276
+    second: ground_slam_49
+  - first:
+      213: 489635756672642498
+    second: ground_slam_50
+  - first:
+      213: 3304632788228427273
+    second: ground_slam_51
+  - first:
+      213: -768564981872926067
+    second: ground_slam_52
+  - first:
+      213: 2778390784961414117
+    second: ground_slam_53
+  - first:
+      213: 2120391834486859467
+    second: ground_slam_54
+  - first:
+      213: 4711838885875734611
+    second: ground_slam_55
+  - first:
+      213: 7642382331997147191
+    second: ground_slam_56
+  - first:
+      213: -3665175970351206589
+    second: ground_slam_57
+  - first:
+      213: 114851553642277799
+    second: ground_slam_58
+  - first:
+      213: 9155734066381485367
+    second: ground_slam_59
+  - first:
+      213: -9189822887818679289
+    second: ground_slam_60
+  - first:
+      213: -3297600508940209954
+    second: ground_slam_61
+  - first:
+      213: -650669149372427522
+    second: ground_slam_62
+  - first:
+      213: 3370218546766358077
+    second: ground_slam_63
+  - first:
+      213: -470360118527751102
+    second: ground_slam_64
+  - first:
+      213: -3128305277836695264
+    second: ground_slam_65
+  - first:
+      213: 2056144094758438096
+    second: ground_slam_66
+  - first:
+      213: 3679990699709323261
+    second: ground_slam_67
+  - first:
+      213: -6263715882110048074
+    second: ground_slam_68
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ground_slam_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 112
+        width: 112
+        height: 56
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3392857}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acdfcf15f19c118a0800000000000000
+      internalID: -6336062064376873526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground_slam_01
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 112
+        width: 112
+        height: 56
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3392857}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3660958868978b100800000000000000
+      internalID: 123982608472802915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground_slam_02
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 112
+        width: 112
+        height: 56
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3392857}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d056bcb45aad699c0800000000000000
+      internalID: -3920706022103358195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground_slam_03
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 112
+        width: 112
+        height: 56
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3392857}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c6c8938bdafefbe0800000000000000
+      internalID: -1441439009999370552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground_slam_04
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 112
+        width: 112
+        height: 56
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3392857}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6add065950fd1560800000000000000
+      internalID: 7286244038641834607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground_slam_05
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 112
+        width: 112
+        height: 56
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3392857}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eaa2c0ea92c369030800000000000000
+      internalID: 3501051910038497966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground_slam_06
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 112
+        width: 112
+        height: 56
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3392857}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 560ec57ae0831f5f0800000000000000
+      internalID: -724736429441359771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground_slam_07
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 112
+        width: 112
+        height: 56
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3392857}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db30ebfa8fea5f5e0800000000000000
+      internalID: -1876401286606355523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground_slam_08
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 112
+        width: 112
+        height: 56
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3392857}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23d4d636e0c980d10800000000000000
+      internalID: 2092093612525178162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground_slam_09
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 112
+        width: 112
+        height: 56
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3392857}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 520296581aeb7a150800000000000000
+      internalID: 5883881039120113701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground_slam_10
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 112
+        width: 112
+        height: 56
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3392857}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35bde5d6e826a3f30800000000000000
+      internalID: 4556062336898489171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground_slam_11
+      rect:
+        serializedVersion: 2
+        x: 1232
+        y: 112
+        width: 112
+        height: 56
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3392857}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdd720f00543728e0800000000000000
+      internalID: -1718347214364705313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground_slam_12
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 112
+        width: 112
+        height: 56
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3392857}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b09166ca9ad268a0800000000000000
+      internalID: -6313243369331912523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground_slam_13
+      rect:
+        serializedVersion: 2
+        x: 1456
+        y: 112
+        width: 112
+        height: 56
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3392857}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ae99c26fb459e880800000000000000
+      internalID: -8581234434004902232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground_slam_14
+      rect:
+        serializedVersion: 2
+        x: 1568
+        y: 112
+        width: 112
+        height: 56
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3392857}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3230dd656c686dff0800000000000000
+      internalID: -11673762602876125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground_slam_15
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 112
+        width: 112
+        height: 56
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3392857}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69e7f0fed6733a560800000000000000
+      internalID: 7323758364336291478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground_slam_16
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 112
+        width: 112
+        height: 56
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3392857}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85eac255a35cc7150800000000000000
+      internalID: 5871784868512050776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground_slam_17
+      rect:
+        serializedVersion: 2
+        x: 1904
+        y: 112
+        width: 112
+        height: 56
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3392857}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e96a94e13c2fc820800000000000000
+      internalID: 2940617674496567778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground_slam_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 56
+        width: 112
+        height: 56
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3392857}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cbd69280d36917d0800000000000000
+      internalID: -2947214733942006843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground_slam_19
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 56
+        width: 112
+        height: 56
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3392857}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ede622c30f328530800000000000000
+      internalID: 3855713516357348838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground_slam_20
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 56
+        width: 112
+        height: 56
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3392857}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88c246cf209f49bd0800000000000000
+      internalID: -2624198891630482296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground_slam_21
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 56
+        width: 112
+        height: 56
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3392857}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34dbaff8daa163280800000000000000
+      internalID: -9064027867289305789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground_slam_22
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 56
+        width: 112
+        height: 56
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3392857}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2c89634f1b5fe510800000000000000
+      internalID: 1580582184063437868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground_slam_23
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 56
+        width: 112
+        height: 56
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3392857}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2391a29fed41571d0800000000000000
+      internalID: -3353751399611885262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground_slam_24
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 56
+        width: 112
+        height: 56
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3392857}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 588091799576538d0800000000000000
+      internalID: -2867271953266702203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground_slam_25
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 56
+        width: 112
+        height: 56
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3392857}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4903c7d04a8778d80800000000000000
+      internalID: -8248491546509561708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground_slam_26
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 56
+        width: 112
+        height: 56
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3392857}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f9cbde937de63a80800000000000000
+      internalID: -8487335366890894861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground_slam_27
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 56
+        width: 112
+        height: 56
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3392857}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63a7ce7b8a5af8fe0800000000000000
+      internalID: -1184546032916334026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground_slam_28
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 56
+        width: 112
+        height: 56
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3392857}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 285e90ee98a0c9150800000000000000
+      internalID: 5880586800959448450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground_slam_29
+      rect:
+        serializedVersion: 2
+        x: 1232
+        y: 56
+        width: 112
+        height: 56
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3392857}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac3cc240d35c611e0800000000000000
+      internalID: -2227376099834412086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground_slam_30
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 56
+        width: 112
+        height: 56
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3392857}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5f7a3ebd10141270800000000000000
+      internalID: 8220212939789598559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground_slam_31
+      rect:
+        serializedVersion: 2
+        x: 1456
+        y: 56
+        width: 112
+        height: 56
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3392857}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a673f20317fa9e60800000000000000
+      internalID: 7969954151611463332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground_slam_32
+      rect:
+        serializedVersion: 2
+        x: 1568
+        y: 56
+        width: 112
+        height: 56
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3392857}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a424d81d474610980800000000000000
+      internalID: -8574461762642034102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground_slam_33
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 56
+        width: 112
+        height: 56
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3392857}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98fe0143a23f8ab90800000000000000
+      internalID: -7230261839155630199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground_slam_34
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 56
+        width: 112
+        height: 56
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3392857}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f74e26b4e31ba2c50800000000000000
+      internalID: 6641315481622078591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground_slam_35
+      rect:
+        serializedVersion: 2
+        x: 1904
+        y: 56
+        width: 112
+        height: 56
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3392857}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e799196d53b054e70800000000000000
+      internalID: 9098690948032993662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground_slam_36
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 112
+        height: 56
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3392857}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 364ede2aae11cad70800000000000000
+      internalID: 9055632650188743779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground_slam_37
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 0
+        width: 112
+        height: 56
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3392857}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f69f149447dd54100800000000000000
+      internalID: 91722858945968495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground_slam_38
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 0
+        width: 112
+        height: 56
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3392857}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a1afd57032ec5640800000000000000
+      internalID: 5070175978276233640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground_slam_39
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 0
+        width: 112
+        height: 56
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3392857}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1009b90c2fa905260800000000000000
+      internalID: 7084332581257973761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground_slam_40
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 0
+        width: 112
+        height: 56
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3392857}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f371cbcb86f16300800000000000000
+      internalID: 243746935134057465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground_slam_41
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 0
+        width: 112
+        height: 56
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3392857}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3042e50bf15a4760800000000000000
+      internalID: 7442851472760520764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: ea0001aec5fe1674ab0166b17844f308
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ground_slam_00: -6336062064376873526
+      ground_slam_01: 123982608472802915
+      ground_slam_02: -3920706022103358195
+      ground_slam_03: -1441439009999370552
+      ground_slam_04: 7286244038641834607
+      ground_slam_05: 3501051910038497966
+      ground_slam_06: -724736429441359771
+      ground_slam_07: -1876401286606355523
+      ground_slam_08: 2092093612525178162
+      ground_slam_09: 5883881039120113701
+      ground_slam_10: 4556062336898489171
+      ground_slam_11: -1718347214364705313
+      ground_slam_12: -6313243369331912523
+      ground_slam_13: -8581234434004902232
+      ground_slam_14: -11673762602876125
+      ground_slam_15: 7323758364336291478
+      ground_slam_16: 5871784868512050776
+      ground_slam_17: 2940617674496567778
+      ground_slam_18: -2947214733942006843
+      ground_slam_19: 3855713516357348838
+      ground_slam_20: -2624198891630482296
+      ground_slam_21: -9064027867289305789
+      ground_slam_22: 1580582184063437868
+      ground_slam_23: -3353751399611885262
+      ground_slam_24: -2867271953266702203
+      ground_slam_25: -8248491546509561708
+      ground_slam_26: -8487335366890894861
+      ground_slam_27: -1184546032916334026
+      ground_slam_28: 5880586800959448450
+      ground_slam_29: -2227376099834412086
+      ground_slam_30: 8220212939789598559
+      ground_slam_31: 7969954151611463332
+      ground_slam_32: -8574461762642034102
+      ground_slam_33: -7230261839155630199
+      ground_slam_34: 6641315481622078591
+      ground_slam_35: 9098690948032993662
+      ground_slam_36: 9055632650188743779
+      ground_slam_37: 91722858945968495
+      ground_slam_38: 5070175978276233640
+      ground_slam_39: 7084332581257973761
+      ground_slam_40: 243746935134057465
+      ground_slam_41: 7442851472760520764
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -12,7 +12,18 @@ public class RoomTransitionManager : MonoBehaviour
 
     private Coroutine _activeFade;
 
-    private void Awake() => Instance = this;
+    private void Awake()
+    {
+        Instance = this;
+
+        // the full-screen fade must never eat mouse input, or the Builder's UI
+        // (hover, grab button) stops working while it sits on top
+        if (fadeCanvas != null)
+        {
+            fadeCanvas.blocksRaycasts = false;
+            fadeCanvas.interactable = false;
+        }
+    }
 
     public void BeginFadeOut()
     {

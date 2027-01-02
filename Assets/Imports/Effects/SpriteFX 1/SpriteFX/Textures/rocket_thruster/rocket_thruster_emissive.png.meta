@@ -1,0 +1,1488 @@
+fileFormatVersion: 2
+guid: b7bbed49b91e4ab40afd652c0c95645d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1910804512750872586
+    second: rocket_thruster_emissive_0
+  - first:
+      213: 5511912418204275074
+    second: rocket_thruster_emissive_1
+  - first:
+      213: 2862796409767811388
+    second: rocket_thruster_emissive_2
+  - first:
+      213: 3136569727245233633
+    second: rocket_thruster_emissive_3
+  - first:
+      213: 6050128147835235723
+    second: rocket_thruster_emissive_4
+  - first:
+      213: -3119268294273633731
+    second: rocket_thruster_emissive_5
+  - first:
+      213: -4563937747382984226
+    second: rocket_thruster_emissive_6
+  - first:
+      213: 8036198402813444167
+    second: rocket_thruster_emissive_7
+  - first:
+      213: 8197349593644684036
+    second: rocket_thruster_emissive_8
+  - first:
+      213: 4449795847833068006
+    second: rocket_thruster_emissive_9
+  - first:
+      213: -8060435282462738703
+    second: rocket_thruster_emissive_10
+  - first:
+      213: -2852714056308976592
+    second: rocket_thruster_emissive_11
+  - first:
+      213: 3881167717085939307
+    second: rocket_thruster_emissive_12
+  - first:
+      213: 2113857890660521834
+    second: rocket_thruster_emissive_13
+  - first:
+      213: -3201293566419107545
+    second: rocket_thruster_emissive_14
+  - first:
+      213: 7004122727906383205
+    second: rocket_thruster_emissive_15
+  - first:
+      213: 2234449759800213971
+    second: rocket_thruster_emissive_16
+  - first:
+      213: -3972614326973665730
+    second: rocket_thruster_emissive_17
+  - first:
+      213: -8730232872512599696
+    second: rocket_thruster_emissive_18
+  - first:
+      213: 2748205338389288187
+    second: rocket_thruster_emissive_19
+  - first:
+      213: -4497008769264155935
+    second: rocket_thruster_emissive_20
+  - first:
+      213: 4779573251986896974
+    second: rocket_thruster_emissive_21
+  - first:
+      213: -5712522248930010115
+    second: rocket_thruster_emissive_22
+  - first:
+      213: -31354042979822395
+    second: rocket_thruster_emissive_23
+  - first:
+      213: -5427976987009739877
+    second: rocket_thruster_emissive_24
+  - first:
+      213: -3752108137191854746
+    second: rocket_thruster_emissive_25
+  - first:
+      213: 8045011290961982956
+    second: rocket_thruster_emissive_26
+  - first:
+      213: -859083250288677351
+    second: rocket_thruster_emissive_27
+  - first:
+      213: -2594693675310086648
+    second: rocket_thruster_emissive_28
+  - first:
+      213: 6714338267287558327
+    second: rocket_thruster_emissive_29
+  - first:
+      213: -1191140840665002191
+    second: rocket_thruster_emissive_30
+  - first:
+      213: -1625979961181547332
+    second: rocket_thruster_emissive_31
+  - first:
+      213: -9030418877681137681
+    second: rocket_thruster_emissive_32
+  - first:
+      213: -2779406711507184067
+    second: rocket_thruster_emissive_33
+  - first:
+      213: -2861889608510265077
+    second: rocket_thruster_emissive_34
+  - first:
+      213: 7104961202715955244
+    second: rocket_thruster_emissive_35
+  - first:
+      213: -8135232724704772982
+    second: rocket_thruster_emissive_36
+  - first:
+      213: -4713186266936440641
+    second: rocket_thruster_emissive_37
+  - first:
+      213: -549047671822685321
+    second: rocket_thruster_emissive_38
+  - first:
+      213: 1670213601746838219
+    second: rocket_thruster_emissive_39
+  - first:
+      213: 7355693882903790865
+    second: rocket_thruster_emissive_40
+  - first:
+      213: 6928536694570217920
+    second: rocket_thruster_emissive_41
+  - first:
+      213: 6533692817380740067
+    second: rocket_thruster_emissive_42
+  - first:
+      213: -4407182756927650145
+    second: rocket_thruster_emissive_43
+  - first:
+      213: 1562851193147440144
+    second: rocket_thruster_emissive_44
+  - first:
+      213: -1031126909849287694
+    second: rocket_thruster_emissive_45
+  - first:
+      213: 7600239839397659432
+    second: rocket_thruster_emissive_46
+  - first:
+      213: -8174824804971328318
+    second: rocket_thruster_emissive_47
+  - first:
+      213: -7410075059116549079
+    second: rocket_thruster_emissive_48
+  - first:
+      213: 7056456031045654742
+    second: rocket_thruster_emissive_49
+  - first:
+      213: 1958446770997080540
+    second: rocket_thruster_emissive_50
+  - first:
+      213: -1171108810983461885
+    second: rocket_thruster_emissive_51
+  - first:
+      213: -6649091836381163762
+    second: rocket_thruster_emissive_52
+  - first:
+      213: 3779423087798585807
+    second: rocket_thruster_emissive_53
+  - first:
+      213: -1765185638905419912
+    second: rocket_thruster_emissive_54
+  - first:
+      213: -1777431764911573183
+    second: rocket_thruster_emissive_55
+  - first:
+      213: 8519006198386852688
+    second: rocket_thruster_emissive_56
+  - first:
+      213: 4804774164404740904
+    second: rocket_thruster_emissive_57
+  - first:
+      213: 3918883512602538807
+    second: rocket_thruster_emissive_58
+  - first:
+      213: -5013805095598447770
+    second: rocket_thruster_emissive_59
+  - first:
+      213: 5367154284051149249
+    second: rocket_thruster_emissive_60
+  - first:
+      213: -6060148828341617940
+    second: rocket_thruster_emissive_61
+  - first:
+      213: 4136004848084629596
+    second: rocket_thruster_emissive_62
+  - first:
+      213: 7459518729040402851
+    second: rocket_thruster_emissive_63
+  - first:
+      213: -3719077568000203446
+    second: rocket_thruster_emissive_64
+  - first:
+      213: -1470913630192155494
+    second: rocket_thruster_emissive_65
+  - first:
+      213: 5529015970427083400
+    second: rocket_thruster_emissive_66
+  - first:
+      213: -2284262585996487798
+    second: rocket_thruster_emissive_67
+  - first:
+      213: -359867377878681038
+    second: rocket_thruster_emissive_68
+  - first:
+      213: 2432920614759738674
+    second: rocket_thruster_emissive_69
+  - first:
+      213: 7283800714180799624
+    second: rocket_thruster_emissive_70
+  - first:
+      213: -1677773058880635755
+    second: rocket_thruster_emissive_71
+  - first:
+      213: -6840198445786539463
+    second: rocket_thruster_emissive_72
+  - first:
+      213: -8046973843118286929
+    second: rocket_thruster_emissive_73
+  - first:
+      213: 7633186621018703708
+    second: rocket_thruster_emissive_74
+  - first:
+      213: 5893724161491303837
+    second: rocket_thruster_emissive_75
+  - first:
+      213: -8808865879293999210
+    second: rocket_thruster_emissive_76
+  - first:
+      213: -8635911777093712550
+    second: rocket_thruster_emissive_77
+  - first:
+      213: 3545707771800622477
+    second: rocket_thruster_emissive_78
+  - first:
+      213: -5254473219974258201
+    second: rocket_thruster_emissive_79
+  - first:
+      213: -4183346786113851053
+    second: rocket_thruster_emissive_80
+  - first:
+      213: -7361957870906410696
+    second: rocket_thruster_emissive_81
+  - first:
+      213: 4347318652539141555
+    second: rocket_thruster_emissive_82
+  - first:
+      213: 2962362684732922248
+    second: rocket_thruster_emissive_83
+  - first:
+      213: 9151811685099640262
+    second: rocket_thruster_emissive_84
+  - first:
+      213: 3061794151948759492
+    second: rocket_thruster_emissive_85
+  - first:
+      213: -2944413633125692751
+    second: rocket_thruster_emissive_86
+  - first:
+      213: 3740647762550104845
+    second: rocket_thruster_emissive_87
+  - first:
+      213: 8318911115112467504
+    second: rocket_thruster_emissive_88
+  - first:
+      213: 8221588249998937104
+    second: rocket_thruster_emissive_89
+  - first:
+      213: -3041960294543999471
+    second: rocket_thruster_emissive_90
+  - first:
+      213: -7532357448354735059
+    second: rocket_thruster_emissive_91
+  - first:
+      213: 4744489652212098534
+    second: rocket_thruster_emissive_92
+  - first:
+      213: -639923375521836382
+    second: rocket_thruster_emissive_93
+  - first:
+      213: -893483435040627084
+    second: rocket_thruster_emissive_94
+  - first:
+      213: 6370100204514073668
+    second: rocket_thruster_emissive_95
+  - first:
+      213: 5423588519425149770
+    second: rocket_thruster_emissive_96
+  - first:
+      213: -4081660154853525292
+    second: rocket_thruster_emissive_97
+  - first:
+      213: 7630535703729399890
+    second: rocket_thruster_emissive_98
+  - first:
+      213: 3573550859449979631
+    second: rocket_thruster_emissive_99
+  - first:
+      213: -7113391859224773264
+    second: rocket_thruster_emissive_100
+  - first:
+      213: -2453020743560178971
+    second: rocket_thruster_emissive_101
+  - first:
+      213: 5095184372379702699
+    second: rocket_thruster_emissive_102
+  - first:
+      213: 4274322089021373711
+    second: rocket_thruster_emissive_103
+  - first:
+      213: -1754506781804976315
+    second: rocket_thruster_emissive_104
+  - first:
+      213: 6324311031766448615
+    second: rocket_thruster_emissive_105
+  - first:
+      213: 7011149385858020651
+    second: rocket_thruster_emissive_106
+  - first:
+      213: -3189865817996666413
+    second: rocket_thruster_emissive_107
+  - first:
+      213: -9074299076062504571
+    second: rocket_thruster_emissive_108
+  - first:
+      213: 573974937247505273
+    second: rocket_thruster_emissive_109
+  - first:
+      213: -1881770732065288099
+    second: rocket_thruster_emissive_110
+  - first:
+      213: 7532559066504009570
+    second: rocket_thruster_emissive_111
+  - first:
+      213: 1857799259291286334
+    second: rocket_thruster_emissive_112
+  - first:
+      213: 3337518383330086955
+    second: rocket_thruster_emissive_113
+  - first:
+      213: 857187201543930723
+    second: rocket_thruster_emissive_114
+  - first:
+      213: -4307790864405843208
+    second: rocket_thruster_emissive_115
+  - first:
+      213: 9064460131966306661
+    second: rocket_thruster_emissive_116
+  - first:
+      213: 5186635772258963591
+    second: rocket_thruster_emissive_117
+  - first:
+      213: -8069922437594051609
+    second: rocket_thruster_emissive_118
+  - first:
+      213: 6305966581023340538
+    second: rocket_thruster_emissive_119
+  - first:
+      213: 313213647027840406
+    second: rocket_thruster_emissive_120
+  - first:
+      213: -7255826351808142939
+    second: rocket_thruster_emissive_121
+  - first:
+      213: -8312488253323994615
+    second: rocket_thruster_emissive_122
+  - first:
+      213: 4148316109184210907
+    second: rocket_thruster_emissive_123
+  - first:
+      213: 6481139847074954806
+    second: rocket_thruster_emissive_124
+  - first:
+      213: -6448535970729387231
+    second: rocket_thruster_emissive_125
+  - first:
+      213: 6358402976247674968
+    second: rocket_thruster_emissive_126
+  - first:
+      213: -1182674575066171479
+    second: rocket_thruster_emissive_127
+  - first:
+      213: 5508877476014809451
+    second: rocket_thruster_emissive_128
+  - first:
+      213: -8985684631251286617
+    second: rocket_thruster_emissive_129
+  - first:
+      213: -6939649492107393926
+    second: rocket_thruster_emissive_130
+  - first:
+      213: -7622466617637980164
+    second: rocket_thruster_emissive_131
+  - first:
+      213: -6207223173172038261
+    second: rocket_thruster_emissive_132
+  - first:
+      213: 6466668981194717947
+    second: rocket_thruster_emissive_133
+  - first:
+      213: -1050217595681631329
+    second: rocket_thruster_emissive_134
+  - first:
+      213: -4119647980006438604
+    second: rocket_thruster_emissive_135
+  - first:
+      213: -3509408811914151830
+    second: rocket_thruster_emissive_136
+  - first:
+      213: 1079670253634518106
+    second: rocket_thruster_emissive_137
+  - first:
+      213: 7156666313573654967
+    second: rocket_thruster_emissive_138
+  - first:
+      213: 8570220662775454278
+    second: rocket_thruster_emissive_139
+  - first:
+      213: 3450364705847177206
+    second: rocket_thruster_emissive_140
+  - first:
+      213: -5587443677032747391
+    second: rocket_thruster_emissive_141
+  - first:
+      213: -1613129504153703662
+    second: rocket_thruster_emissive_142
+  - first:
+      213: -1982749371233059266
+    second: rocket_thruster_emissive_143
+  - first:
+      213: -8079394246072701329
+    second: rocket_thruster_emissive_144
+  - first:
+      213: 358754909220575688
+    second: rocket_thruster_emissive_145
+  - first:
+      213: -8766779056981671389
+    second: rocket_thruster_emissive_146
+  - first:
+      213: 3200034593325521019
+    second: rocket_thruster_emissive_147
+  - first:
+      213: -5886402093903040842
+    second: rocket_thruster_emissive_148
+  - first:
+      213: 5485880550488809587
+    second: rocket_thruster_emissive_149
+  - first:
+      213: -1042255709223189512
+    second: rocket_thruster_emissive_150
+  - first:
+      213: -7268357011335058101
+    second: rocket_thruster_emissive_151
+  - first:
+      213: 5131181813646600575
+    second: rocket_thruster_emissive_152
+  - first:
+      213: -3469184572093632070
+    second: rocket_thruster_emissive_153
+  - first:
+      213: 6737880861680957484
+    second: rocket_thruster_emissive_154
+  - first:
+      213: -7466743675004251511
+    second: rocket_thruster_emissive_155
+  - first:
+      213: -7848070385504288287
+    second: rocket_thruster_emissive_156
+  - first:
+      213: -8273525549486958491
+    second: rocket_thruster_emissive_157
+  - first:
+      213: 3214269027089909363
+    second: rocket_thruster_emissive_158
+  - first:
+      213: 472612451410908550
+    second: rocket_thruster_emissive_159
+  - first:
+      213: -586823752338842478
+    second: rocket_thruster_emissive_160
+  - first:
+      213: -6302353367843443062
+    second: rocket_thruster_emissive_161
+  - first:
+      213: 438344380205562491
+    second: rocket_thruster_emissive_162
+  - first:
+      213: -382956480036857169
+    second: rocket_thruster_emissive_163
+  - first:
+      213: -5873130913917423527
+    second: rocket_thruster_emissive_164
+  - first:
+      213: 8761230177566901726
+    second: rocket_thruster_emissive_165
+  - first:
+      213: -8194324571402545622
+    second: rocket_thruster_emissive_166
+  - first:
+      213: 5761676069590954032
+    second: rocket_thruster_emissive_167
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: rocket_thruster_emissive_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 40
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.89285713}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a08aab9949a848a10800000000000000
+      internalID: 1910804512750872586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocket_thruster_emissive_01
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 0
+        width: 40
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.89285713}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2815128142f3e7c40800000000000000
+      internalID: 5511912418204275074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocket_thruster_emissive_02
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 0
+        width: 40
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.89285713}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c39597cba22bab720800000000000000
+      internalID: 2862796409767811388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocket_thruster_emissive_03
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 0
+        width: 40
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.89285713}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ed22b57c85578b20800000000000000
+      internalID: 3136569727245233633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocket_thruster_emissive_04
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 0
+        width: 40
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.89285713}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8daf49de7f56f350800000000000000
+      internalID: 6050128147835235723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocket_thruster_emissive_05
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 0
+        width: 40
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.89285713}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d327ea0530226b4d0800000000000000
+      internalID: -3119268294273633731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocket_thruster_emissive_06
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 0
+        width: 40
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.89285713}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed1ad3eacc2a9a0c0800000000000000
+      internalID: -4563937747382984226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocket_thruster_emissive_07
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 0
+        width: 40
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.89285713}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 740c148aedf468f60800000000000000
+      internalID: 8036198402813444167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocket_thruster_emissive_08
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 0
+        width: 40
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.89285713}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40352e42606d2c170800000000000000
+      internalID: 8197349593644684036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocket_thruster_emissive_09
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 0
+        width: 40
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.89285713}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e129116fb9d0cd30800000000000000
+      internalID: 4449795847833068006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocket_thruster_emissive_10
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 0
+        width: 40
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.89285713}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f678cd01d4932090800000000000000
+      internalID: -8060435282462738703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocket_thruster_emissive_11
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 0
+        width: 40
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.89285713}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03490fb1eaf1968d0800000000000000
+      internalID: -2852714056308976592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocket_thruster_emissive_12
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 0
+        width: 40
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.89285713}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b660f92b97dacd530800000000000000
+      internalID: 3881167717085939307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocket_thruster_emissive_13
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 0
+        width: 40
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.89285713}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a671a764d8ee55d10800000000000000
+      internalID: 2113857890660521834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocket_thruster_emissive_14
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 0
+        width: 40
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.89285713}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72188d76678b293d0800000000000000
+      internalID: -3201293566419107545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocket_thruster_emissive_15
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 0
+        width: 40
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.89285713}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5659918f284a33160800000000000000
+      internalID: 7004122727906383205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocket_thruster_emissive_16
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 0
+        width: 40
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.89285713}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d14959c73c520f10800000000000000
+      internalID: 2234449759800213971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocket_thruster_emissive_17
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 0
+        width: 40
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.89285713}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3e6b1341507ed8c0800000000000000
+      internalID: -3972614326973665730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocket_thruster_emissive_18
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 0
+        width: 40
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.89285713}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 079c27b057bf7d680800000000000000
+      internalID: -8730232872512599696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocket_thruster_emissive_19
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 0
+        width: 40
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.89285713}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf49684d136932620800000000000000
+      internalID: 2748205338389288187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocket_thruster_emissive_20
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 0
+        width: 40
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.89285713}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e2813cb95a6791c0800000000000000
+      internalID: -4497008769264155935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocket_thruster_emissive_21
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 0
+        width: 40
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.89285713}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4833a6ac84745240800000000000000
+      internalID: 4779573251986896974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocket_thruster_emissive_22
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 0
+        width: 40
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.89285713}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfbd205e74b09b0b0800000000000000
+      internalID: -5712522248930010115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocket_thruster_emissive_23
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 0
+        width: 40
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.89285713}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c45aedf9ab909ff0800000000000000
+      internalID: -31354042979822395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocket_thruster_emissive_24
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 0
+        width: 40
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.89285713}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b931a4060b3fba4b0800000000000000
+      internalID: -5427976987009739877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocket_thruster_emissive_25
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 0
+        width: 40
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.89285713}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66da3db5785ddebc0800000000000000
+      internalID: -3752108137191854746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocket_thruster_emissive_26
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 0
+        width: 40
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.89285713}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce5bbc3152f95af60800000000000000
+      internalID: 8045011290961982956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocket_thruster_emissive_27
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 0
+        width: 40
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.89285713}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91e2e02e55ce314f0800000000000000
+      internalID: -859083250288677351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocket_thruster_emissive_28
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 0
+        width: 40
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.89285713}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 806803e79dbcdfbd0800000000000000
+      internalID: -2594693675310086648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocket_thruster_emissive_29
+      rect:
+        serializedVersion: 2
+        x: 1160
+        y: 0
+        width: 40
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.89285713}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b89c7b741f1e2d50800000000000000
+      internalID: 6714338267287558327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocket_thruster_emissive_30
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 0
+        width: 40
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.89285713}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13fc3b267b7387fe0800000000000000
+      internalID: -1191140840665002191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocket_thruster_emissive_31
+      rect:
+        serializedVersion: 2
+        x: 1240
+        y: 0
+        width: 40
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.89285713}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb4ded117db5f69e0800000000000000
+      internalID: -1625979961181547332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocket_thruster_emissive_32
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 0
+        width: 40
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.89285713}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe785de30e18da280800000000000000
+      internalID: -9030418877681137681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocket_thruster_emissive_33
+      rect:
+        serializedVersion: 2
+        x: 1320
+        y: 0
+        width: 40
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.89285713}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d36174262509d69d0800000000000000
+      internalID: -2779406711507184067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocket_thruster_emissive_34
+      rect:
+        serializedVersion: 2
+        x: 1360
+        y: 0
+        width: 40
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.89285713}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b092d5260968848d0800000000000000
+      internalID: -2861889608510265077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocket_thruster_emissive_35
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 0
+        width: 40
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.89285713}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2011d6f194e99260800000000000000
+      internalID: 7104961202715955244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: dca7025d4527a1b43a18e627e8c8ca33
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      rocket_thruster_emissive_00: 1910804512750872586
+      rocket_thruster_emissive_01: 5511912418204275074
+      rocket_thruster_emissive_02: 2862796409767811388
+      rocket_thruster_emissive_03: 3136569727245233633
+      rocket_thruster_emissive_04: 6050128147835235723
+      rocket_thruster_emissive_05: -3119268294273633731
+      rocket_thruster_emissive_06: -4563937747382984226
+      rocket_thruster_emissive_07: 8036198402813444167
+      rocket_thruster_emissive_08: 8197349593644684036
+      rocket_thruster_emissive_09: 4449795847833068006
+      rocket_thruster_emissive_10: -8060435282462738703
+      rocket_thruster_emissive_11: -2852714056308976592
+      rocket_thruster_emissive_12: 3881167717085939307
+      rocket_thruster_emissive_13: 2113857890660521834
+      rocket_thruster_emissive_14: -3201293566419107545
+      rocket_thruster_emissive_15: 7004122727906383205
+      rocket_thruster_emissive_16: 2234449759800213971
+      rocket_thruster_emissive_17: -3972614326973665730
+      rocket_thruster_emissive_18: -8730232872512599696
+      rocket_thruster_emissive_19: 2748205338389288187
+      rocket_thruster_emissive_20: -4497008769264155935
+      rocket_thruster_emissive_21: 4779573251986896974
+      rocket_thruster_emissive_22: -5712522248930010115
+      rocket_thruster_emissive_23: -31354042979822395
+      rocket_thruster_emissive_24: -5427976987009739877
+      rocket_thruster_emissive_25: -3752108137191854746
+      rocket_thruster_emissive_26: 8045011290961982956
+      rocket_thruster_emissive_27: -859083250288677351
+      rocket_thruster_emissive_28: -2594693675310086648
+      rocket_thruster_emissive_29: 6714338267287558327
+      rocket_thruster_emissive_30: -1191140840665002191
+      rocket_thruster_emissive_31: -1625979961181547332
+      rocket_thruster_emissive_32: -9030418877681137681
+      rocket_thruster_emissive_33: -2779406711507184067
+      rocket_thruster_emissive_34: -2861889608510265077
+      rocket_thruster_emissive_35: 7104961202715955244
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

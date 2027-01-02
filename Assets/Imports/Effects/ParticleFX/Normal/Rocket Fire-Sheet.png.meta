@@ -1,0 +1,520 @@
+fileFormatVersion: 2
+guid: 66054eb516ff80b43967906cd1fe7e6b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4683147213973148062
+    second: Rocket Fire-Sheet_0
+  - first:
+      213: -3722473552650314391
+    second: Rocket Fire-Sheet_1
+  - first:
+      213: -1542912295286063374
+    second: Rocket Fire-Sheet_2
+  - first:
+      213: -1392538363046851668
+    second: Rocket Fire-Sheet_3
+  - first:
+      213: -6389473682811637647
+    second: Rocket Fire-Sheet_4
+  - first:
+      213: 5243797047333177638
+    second: Rocket Fire-Sheet_5
+  - first:
+      213: 6026852735336170927
+    second: Rocket Fire-Sheet_6
+  - first:
+      213: -1518498486969275052
+    second: Rocket Fire-Sheet_7
+  - first:
+      213: -5914310921781484394
+    second: Rocket Fire-Sheet_8
+  - first:
+      213: 8302746791641768120
+    second: Rocket Fire-Sheet_9
+  - first:
+      213: -5001890354385134242
+    second: Rocket Fire-Sheet_10
+  - first:
+      213: -2729539931462131868
+    second: Rocket Fire-Sheet_11
+  - first:
+      213: -798539451666965006
+    second: Rocket Fire-Sheet_12
+  - first:
+      213: -3656051316431559969
+    second: Rocket Fire-Sheet_13
+  - first:
+      213: 1948587151198456729
+    second: Rocket Fire-Sheet_14
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Rocket Fire-Sheet_0
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 813
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26e2548db6e120fb0800000000000000
+      internalID: -4683147213973148062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rocket Fire-Sheet_1
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 808
+        width: 22
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96ddd70c60e175cc0800000000000000
+      internalID: -3722473552650314391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rocket Fire-Sheet_2
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 801
+        width: 20
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fe34ef2179769ae0800000000000000
+      internalID: -1542912295286063374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rocket Fire-Sheet_3
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 650
+        width: 24
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cab0d7e9cb5bcace0800000000000000
+      internalID: -1392538363046851668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rocket Fire-Sheet_4
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 648
+        width: 24
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1703e42d9870457a0800000000000000
+      internalID: -6389473682811637647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rocket Fire-Sheet_5
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 641
+        width: 27
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6294988b1a5b5c840800000000000000
+      internalID: 5243797047333177638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rocket Fire-Sheet_6
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 483
+        width: 32
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa5cd4391aea3a350800000000000000
+      internalID: 6026852735336170927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rocket Fire-Sheet_7
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 480
+        width: 38
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45d6a34eba53deae0800000000000000
+      internalID: -1518498486969275052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rocket Fire-Sheet_8
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 481
+        width: 31
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69460005d852ceda0800000000000000
+      internalID: -5914310921781484394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rocket Fire-Sheet_9
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 332
+        width: 22
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b062d79738493370800000000000000
+      internalID: 8302746791641768120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rocket Fire-Sheet_10
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 326
+        width: 24
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5ddb6d4937b59ab0800000000000000
+      internalID: -5001890354385134242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rocket Fire-Sheet_11
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 325
+        width: 19
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46f94f0e4e9be1ad0800000000000000
+      internalID: -2729539931462131868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rocket Fire-Sheet_12
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 24
+        width: 18
+        height: 181
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fd514c79940be4f0800000000000000
+      internalID: -798539451666965006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rocket Fire-Sheet_13
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 179
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd26f73c2b8134dc0800000000000000
+      internalID: -3656051316431559969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rocket Fire-Sheet_14
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 180
+        width: 16
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99b0311a0b5ca0b10800000000000000
+      internalID: 1948587151198456729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Rocket Fire-Sheet_0: -4683147213973148062
+      Rocket Fire-Sheet_1: -3722473552650314391
+      Rocket Fire-Sheet_10: -5001890354385134242
+      Rocket Fire-Sheet_11: -2729539931462131868
+      Rocket Fire-Sheet_12: -798539451666965006
+      Rocket Fire-Sheet_13: -3656051316431559969
+      Rocket Fire-Sheet_14: 1948587151198456729
+      Rocket Fire-Sheet_2: -1542912295286063374
+      Rocket Fire-Sheet_3: -1392538363046851668
+      Rocket Fire-Sheet_4: -6389473682811637647
+      Rocket Fire-Sheet_5: 5243797047333177638
+      Rocket Fire-Sheet_6: 6026852735336170927
+      Rocket Fire-Sheet_7: -1518498486969275052
+      Rocket Fire-Sheet_8: -5914310921781484394
+      Rocket Fire-Sheet_9: 8302746791641768120
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

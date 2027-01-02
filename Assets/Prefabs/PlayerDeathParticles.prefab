@@ -170,7 +170,7 @@ ParticleSystem:
       serializedVersion: 2
       minMaxState: 3
       scalar: 5
-      minScalar: 80
+      minScalar: 50
       maxCurve:
         serializedVersion: 2
         m_Curve:

@@ -1,0 +1,1979 @@
+fileFormatVersion: 2
+guid: de1aff7a43d9f834f93d8365a5409779
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1819267274921469938
+    second: demon_skull_emissive_0
+  - first:
+      213: -6044212008133860539
+    second: demon_skull_emissive_1
+  - first:
+      213: 8758529470305761168
+    second: demon_skull_emissive_2
+  - first:
+      213: 7103065640518947806
+    second: demon_skull_emissive_3
+  - first:
+      213: 2451552155510150056
+    second: demon_skull_emissive_4
+  - first:
+      213: 1914591007263718472
+    second: demon_skull_emissive_5
+  - first:
+      213: -3382185945732920076
+    second: demon_skull_emissive_6
+  - first:
+      213: -5939198895531582772
+    second: demon_skull_emissive_7
+  - first:
+      213: -5643660879423996015
+    second: demon_skull_emissive_8
+  - first:
+      213: -4285854904256413198
+    second: demon_skull_emissive_9
+  - first:
+      213: -2544580090413838709
+    second: demon_skull_emissive_10
+  - first:
+      213: 7311678684430788466
+    second: demon_skull_emissive_11
+  - first:
+      213: 7653661341313306447
+    second: demon_skull_emissive_12
+  - first:
+      213: 5759564924339144752
+    second: demon_skull_emissive_13
+  - first:
+      213: -2188142118122799787
+    second: demon_skull_emissive_14
+  - first:
+      213: -1802035681278561271
+    second: demon_skull_emissive_15
+  - first:
+      213: 5141220240280623320
+    second: demon_skull_emissive_16
+  - first:
+      213: 5490851021817826208
+    second: demon_skull_emissive_17
+  - first:
+      213: -3254207185299783902
+    second: demon_skull_emissive_18
+  - first:
+      213: -1376026268301530601
+    second: demon_skull_emissive_19
+  - first:
+      213: -5395648680798961884
+    second: demon_skull_emissive_20
+  - first:
+      213: 7184253010848989704
+    second: demon_skull_emissive_21
+  - first:
+      213: -4184421967995145037
+    second: demon_skull_emissive_22
+  - first:
+      213: -4452435081953147016
+    second: demon_skull_emissive_23
+  - first:
+      213: -758096351492464570
+    second: demon_skull_emissive_24
+  - first:
+      213: -2656377888758165122
+    second: demon_skull_emissive_25
+  - first:
+      213: -314920474094955066
+    second: demon_skull_emissive_26
+  - first:
+      213: 3186515191867473008
+    second: demon_skull_emissive_27
+  - first:
+      213: -4645697811980858678
+    second: demon_skull_emissive_28
+  - first:
+      213: -6889873003608350834
+    second: demon_skull_emissive_29
+  - first:
+      213: 1132390388095256729
+    second: demon_skull_emissive_30
+  - first:
+      213: -3907873055833445417
+    second: demon_skull_emissive_31
+  - first:
+      213: -3748325895485134996
+    second: demon_skull_emissive_32
+  - first:
+      213: -366274247888752170
+    second: demon_skull_emissive_33
+  - first:
+      213: -3382683904064812703
+    second: demon_skull_emissive_34
+  - first:
+      213: 3858141069282832442
+    second: demon_skull_emissive_35
+  - first:
+      213: -1352812418887311232
+    second: demon_skull_emissive_36
+  - first:
+      213: 4610446918679932935
+    second: demon_skull_emissive_37
+  - first:
+      213: -4028944173667003162
+    second: demon_skull_emissive_38
+  - first:
+      213: 6703758110739721266
+    second: demon_skull_emissive_39
+  - first:
+      213: -8486817391682097852
+    second: demon_skull_emissive_40
+  - first:
+      213: 5626461626485854983
+    second: demon_skull_emissive_41
+  - first:
+      213: 5248911963873047144
+    second: demon_skull_emissive_42
+  - first:
+      213: 4353680389045530324
+    second: demon_skull_emissive_43
+  - first:
+      213: 1498305604914513243
+    second: demon_skull_emissive_44
+  - first:
+      213: 8879276669504842929
+    second: demon_skull_emissive_45
+  - first:
+      213: -100031742510325814
+    second: demon_skull_emissive_46
+  - first:
+      213: -4943445880100406727
+    second: demon_skull_emissive_47
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: demon_skull_emissive_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 174
+        width: 80
+        height: 87
+      alignment: 9
+      pivot: {x: 0.5, y: 0.057471264}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f7ef2992f55f3910800000000000000
+      internalID: 1819267274921469938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: demon_skull_emissive_01
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 174
+        width: 80
+        height: 87
+      alignment: 9
+      pivot: {x: 0.5, y: 0.057471264}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 543e704c335ae1ca0800000000000000
+      internalID: -6044212008133860539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: demon_skull_emissive_02
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 174
+        width: 80
+        height: 87
+      alignment: 9
+      pivot: {x: 0.5, y: 0.057471264}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0977d58062c8c8970800000000000000
+      internalID: 8758529470305761168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: demon_skull_emissive_03
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 174
+        width: 80
+        height: 87
+      alignment: 9
+      pivot: {x: 0.5, y: 0.057471264}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed31a6ff098239260800000000000000
+      internalID: 7103065640518947806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: demon_skull_emissive_04
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 174
+        width: 80
+        height: 87
+      alignment: 9
+      pivot: {x: 0.5, y: 0.057471264}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a3968152b9a50220800000000000000
+      internalID: 2451552155510150056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: demon_skull_emissive_05
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 174
+        width: 80
+        height: 87
+      alignment: 9
+      pivot: {x: 0.5, y: 0.057471264}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84c7c1e806ef19a10800000000000000
+      internalID: 1914591007263718472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: demon_skull_emissive_06
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 174
+        width: 80
+        height: 87
+      alignment: 9
+      pivot: {x: 0.5, y: 0.057471264}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fc454c4dcf0011d0800000000000000
+      internalID: -3382185945732920076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: demon_skull_emissive_07
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 174
+        width: 80
+        height: 87
+      alignment: 9
+      pivot: {x: 0.5, y: 0.057471264}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cca927d521ab39da0800000000000000
+      internalID: -5939198895531582772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: demon_skull_emissive_08
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 174
+        width: 80
+        height: 87
+      alignment: 9
+      pivot: {x: 0.5, y: 0.057471264}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19ff921e450bda1b0800000000000000
+      internalID: -5643660879423996015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: demon_skull_emissive_09
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 174
+        width: 80
+        height: 87
+      alignment: 9
+      pivot: {x: 0.5, y: 0.057471264}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f14ee80ca59584c0800000000000000
+      internalID: -4285854904256413198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: demon_skull_emissive_10
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 174
+        width: 80
+        height: 87
+      alignment: 9
+      pivot: {x: 0.5, y: 0.057471264}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8e0a58b3e5dfacd0800000000000000
+      internalID: -2544580090413838709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: demon_skull_emissive_11
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 174
+        width: 80
+        height: 87
+      alignment: 9
+      pivot: {x: 0.5, y: 0.057471264}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 277ea49460d487560800000000000000
+      internalID: 7311678684430788466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: demon_skull_emissive_12
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 174
+        width: 80
+        height: 87
+      alignment: 9
+      pivot: {x: 0.5, y: 0.057471264}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4f8e186074473a60800000000000000
+      internalID: 7653661341313306447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: demon_skull_emissive_13
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 174
+        width: 80
+        height: 87
+      alignment: 9
+      pivot: {x: 0.5, y: 0.057471264}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 038c80088c51eef40800000000000000
+      internalID: 5759564924339144752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: demon_skull_emissive_14
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 174
+        width: 80
+        height: 87
+      alignment: 9
+      pivot: {x: 0.5, y: 0.057471264}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55d383b365822a1e0800000000000000
+      internalID: -2188142118122799787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: demon_skull_emissive_15
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 174
+        width: 80
+        height: 87
+      alignment: 9
+      pivot: {x: 0.5, y: 0.057471264}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 904ffc07812edf6e0800000000000000
+      internalID: -1802035681278561271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: demon_skull_emissive_16
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 174
+        width: 80
+        height: 87
+      alignment: 9
+      pivot: {x: 0.5, y: 0.057471264}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d899f5b198495740800000000000000
+      internalID: 5141220240280623320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: demon_skull_emissive_17
+      rect:
+        serializedVersion: 2
+        x: 1360
+        y: 174
+        width: 80
+        height: 87
+      alignment: 9
+      pivot: {x: 0.5, y: 0.057471264}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0abca0e99eb633c40800000000000000
+      internalID: 5490851021817826208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: demon_skull_emissive_18
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 174
+        width: 80
+        height: 87
+      alignment: 9
+      pivot: {x: 0.5, y: 0.057471264}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22fbea67ecbb6d2d0800000000000000
+      internalID: -3254207185299783902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: demon_skull_emissive_19
+      rect:
+        serializedVersion: 2
+        x: 1520
+        y: 174
+        width: 80
+        height: 87
+      alignment: 9
+      pivot: {x: 0.5, y: 0.057471264}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71ae744466f57ece0800000000000000
+      internalID: -1376026268301530601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: demon_skull_emissive_20
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 174
+        width: 80
+        height: 87
+      alignment: 9
+      pivot: {x: 0.5, y: 0.057471264}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42f3c28bc1ece15b0800000000000000
+      internalID: -5395648680798961884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: demon_skull_emissive_21
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 174
+        width: 80
+        height: 87
+      alignment: 9
+      pivot: {x: 0.5, y: 0.057471264}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8024f20bc0893b360800000000000000
+      internalID: 7184253010848989704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: demon_skull_emissive_22
+      rect:
+        serializedVersion: 2
+        x: 1760
+        y: 174
+        width: 80
+        height: 87
+      alignment: 9
+      pivot: {x: 0.5, y: 0.057471264}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b4fe4fd362fde5c0800000000000000
+      internalID: -4184421967995145037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: demon_skull_emissive_23
+      rect:
+        serializedVersion: 2
+        x: 1840
+        y: 174
+        width: 80
+        height: 87
+      alignment: 9
+      pivot: {x: 0.5, y: 0.057471264}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87702ba02e5c532c0800000000000000
+      internalID: -4452435081953147016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: demon_skull_emissive_24
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 174
+        width: 80
+        height: 87
+      alignment: 9
+      pivot: {x: 0.5, y: 0.057471264}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 640a5c78263ba75f0800000000000000
+      internalID: -758096351492464570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: demon_skull_emissive_25
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 87
+        width: 80
+        height: 87
+      alignment: 9
+      pivot: {x: 0.5, y: 0.057471264}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e711e5f5266a22bd0800000000000000
+      internalID: -2656377888758165122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: demon_skull_emissive_26
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 87
+        width: 80
+        height: 87
+      alignment: 9
+      pivot: {x: 0.5, y: 0.057471264}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c592115f7d21abf0800000000000000
+      internalID: -314920474094955066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: demon_skull_emissive_27
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 87
+        width: 80
+        height: 87
+      alignment: 9
+      pivot: {x: 0.5, y: 0.057471264}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07c75a22fa6c83c20800000000000000
+      internalID: 3186515191867473008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: demon_skull_emissive_28
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 87
+        width: 80
+        height: 87
+      alignment: 9
+      pivot: {x: 0.5, y: 0.057471264}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aca4217347a278fb0800000000000000
+      internalID: -4645697811980858678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: demon_skull_emissive_29
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 87
+        width: 80
+        height: 87
+      alignment: 9
+      pivot: {x: 0.5, y: 0.057471264}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8fde50e1014260a0800000000000000
+      internalID: -6889873003608350834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: demon_skull_emissive_30
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 87
+        width: 80
+        height: 87
+      alignment: 9
+      pivot: {x: 0.5, y: 0.057471264}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9980c7dee0f07bf00800000000000000
+      internalID: 1132390388095256729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: demon_skull_emissive_31
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 87
+        width: 80
+        height: 87
+      alignment: 9
+      pivot: {x: 0.5, y: 0.057471264}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7db2ab7192274c9c0800000000000000
+      internalID: -3907873055833445417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: demon_skull_emissive_32
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 87
+        width: 80
+        height: 87
+      alignment: 9
+      pivot: {x: 0.5, y: 0.057471264}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c67e53125754bfbc0800000000000000
+      internalID: -3748325895485134996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: demon_skull_emissive_33
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 87
+        width: 80
+        height: 87
+      alignment: 9
+      pivot: {x: 0.5, y: 0.057471264}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d1b73c138bbaeaf0800000000000000
+      internalID: -366274247888752170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: demon_skull_emissive_34
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 87
+        width: 80
+        height: 87
+      alignment: 9
+      pivot: {x: 0.5, y: 0.057471264}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16909c659ea4e01d0800000000000000
+      internalID: -3382683904064812703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: demon_skull_emissive_35
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 87
+        width: 80
+        height: 87
+      alignment: 9
+      pivot: {x: 0.5, y: 0.057471264}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a30f2f77cdeda8530800000000000000
+      internalID: 3858141069282832442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: demon_skull_emissive_36
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 87
+        width: 80
+        height: 87
+      alignment: 9
+      pivot: {x: 0.5, y: 0.057471264}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0802c74c548d93de0800000000000000
+      internalID: -1352812418887311232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: demon_skull_emissive_37
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 87
+        width: 80
+        height: 87
+      alignment: 9
+      pivot: {x: 0.5, y: 0.057471264}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70036bb9b099bff30800000000000000
+      internalID: 4610446918679932935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: demon_skull_emissive_38
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 87
+        width: 80
+        height: 87
+      alignment: 9
+      pivot: {x: 0.5, y: 0.057471264}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e4d2bcce905618c0800000000000000
+      internalID: -4028944173667003162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: demon_skull_emissive_39
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 87
+        width: 80
+        height: 87
+      alignment: 9
+      pivot: {x: 0.5, y: 0.057471264}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23ce8c2db78880d50800000000000000
+      internalID: 6703758110739721266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: demon_skull_emissive_40
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 87
+        width: 80
+        height: 87
+      alignment: 9
+      pivot: {x: 0.5, y: 0.057471264}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44d6e2f1c84c83a80800000000000000
+      internalID: -8486817391682097852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: demon_skull_emissive_41
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 87
+        width: 80
+        height: 87
+      alignment: 9
+      pivot: {x: 0.5, y: 0.057471264}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7035e0df905351e40800000000000000
+      internalID: 5626461626485854983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: demon_skull_emissive_42
+      rect:
+        serializedVersion: 2
+        x: 1360
+        y: 87
+        width: 80
+        height: 87
+      alignment: 9
+      pivot: {x: 0.5, y: 0.057471264}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86273f70f91e7d840800000000000000
+      internalID: 5248911963873047144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: demon_skull_emissive_43
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 87
+        width: 80
+        height: 87
+      alignment: 9
+      pivot: {x: 0.5, y: 0.057471264}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dea4ae3f316b6c30800000000000000
+      internalID: 4353680389045530324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: demon_skull_emissive_44
+      rect:
+        serializedVersion: 2
+        x: 1520
+        y: 87
+        width: 80
+        height: 87
+      alignment: 9
+      pivot: {x: 0.5, y: 0.057471264}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5508e1620d0bc410800000000000000
+      internalID: 1498305604914513243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: demon_skull_emissive_45
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 87
+        width: 80
+        height: 87
+      alignment: 9
+      pivot: {x: 0.5, y: 0.057471264}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bcef342617893b70800000000000000
+      internalID: 8879276669504842929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: demon_skull_emissive_46
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 87
+        width: 80
+        height: 87
+      alignment: 9
+      pivot: {x: 0.5, y: 0.057471264}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acf986109ad9c9ef0800000000000000
+      internalID: -100031742510325814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: demon_skull_emissive_47
+      rect:
+        serializedVersion: 2
+        x: 1760
+        y: 87
+        width: 80
+        height: 87
+      alignment: 9
+      pivot: {x: 0.5, y: 0.057471264}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93a3f3ed92a556bb0800000000000000
+      internalID: -4943445880100406727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: demon_skull_emissive_48
+      rect:
+        serializedVersion: 2
+        x: 1840
+        y: 87
+        width: 80
+        height: 87
+      alignment: 9
+      pivot: {x: 0.5, y: 0.057471264}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fe9244b391e95ed4988684a28cc53db3
+      internalID: -1635716361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: demon_skull_emissive_49
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 87
+        width: 80
+        height: 87
+      alignment: 9
+      pivot: {x: 0.5, y: 0.057471264}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ecaa1946a11a2c4eb970de19c9bd9b7
+      internalID: -1713753518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: demon_skull_emissive_50
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 80
+        height: 87
+      alignment: 9
+      pivot: {x: 0.5, y: 0.057471264}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 11fde34c66c2726408351db3c1f10f52
+      internalID: 346084719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: demon_skull_emissive_51
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 0
+        width: 80
+        height: 87
+      alignment: 9
+      pivot: {x: 0.5, y: 0.057471264}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f779b58099d6dec4b8311f4edaac8e36
+      internalID: 474151160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: demon_skull_emissive_52
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 0
+        width: 80
+        height: 87
+      alignment: 9
+      pivot: {x: 0.5, y: 0.057471264}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 91c1d83688df09647a97d9a958fcdab5
+      internalID: 1121421811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: demon_skull_emissive_53
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 0
+        width: 80
+        height: 87
+      alignment: 9
+      pivot: {x: 0.5, y: 0.057471264}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0fb2a8f0ed16d894fb2ee12e2197b2b5
+      internalID: 140763655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: demon_skull_emissive_54
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 0
+        width: 80
+        height: 87
+      alignment: 9
+      pivot: {x: 0.5, y: 0.057471264}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f5a6985b91451f742a0447c681756902
+      internalID: -1085820680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: demon_skull_emissive_55
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 0
+        width: 80
+        height: 87
+      alignment: 9
+      pivot: {x: 0.5, y: 0.057471264}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 92927e2956bb08a4980ca7c61566a4bb
+      internalID: -1868337228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: demon_skull_emissive_56
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 0
+        width: 80
+        height: 87
+      alignment: 9
+      pivot: {x: 0.5, y: 0.057471264}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d12dc8115dc696d47b1a140b8260b538
+      internalID: 2038596775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: demon_skull_emissive_57
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 0
+        width: 80
+        height: 87
+      alignment: 9
+      pivot: {x: 0.5, y: 0.057471264}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 80bed78a34a09064e9fca9520726d673
+      internalID: -1174185587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: demon_skull_emissive_58
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 0
+        width: 80
+        height: 87
+      alignment: 9
+      pivot: {x: 0.5, y: 0.057471264}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 91fc9361231be2442afa238f8826836f
+      internalID: -1491084131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: demon_skull_emissive_59
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 0
+        width: 80
+        height: 87
+      alignment: 9
+      pivot: {x: 0.5, y: 0.057471264}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9bf9542d98383614da2774d19d66c897
+      internalID: 2043104708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: demon_skull_emissive_60
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 0
+        width: 80
+        height: 87
+      alignment: 9
+      pivot: {x: 0.5, y: 0.057471264}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1d29b2aa9cafd1447820eb44fde27951
+      internalID: -1847348424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: demon_skull_emissive_61
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 0
+        width: 80
+        height: 87
+      alignment: 9
+      pivot: {x: 0.5, y: 0.057471264}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 004fa5c6869163d4482068237fec32a9
+      internalID: -2140759381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: demon_skull_emissive_62
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 0
+        width: 80
+        height: 87
+      alignment: 9
+      pivot: {x: 0.5, y: 0.057471264}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7b778471cfb825f44bd8c14e95bef6fd
+      internalID: 803039530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: demon_skull_emissive_63
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 0
+        width: 80
+        height: 87
+      alignment: 9
+      pivot: {x: 0.5, y: 0.057471264}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e3c70bc46cffcb844afb263e08f55ac7
+      internalID: 284960628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: demon_skull_emissive_64
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 0
+        width: 80
+        height: 87
+      alignment: 9
+      pivot: {x: 0.5, y: 0.057471264}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 518dd09a4d68dc647a67ac1c61d5ce89
+      internalID: 1936425336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: demon_skull_emissive_65
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 0
+        width: 80
+        height: 87
+      alignment: 9
+      pivot: {x: 0.5, y: 0.057471264}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 91edd735c498bb4478b925852555dff5
+      internalID: 1762285592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: demon_skull_emissive_66
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 0
+        width: 80
+        height: 87
+      alignment: 9
+      pivot: {x: 0.5, y: 0.057471264}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2d06ae2d028f7ab479c3a1493a2000e0
+      internalID: -226067278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: demon_skull_emissive_67
+      rect:
+        serializedVersion: 2
+        x: 1360
+        y: 0
+        width: 80
+        height: 87
+      alignment: 9
+      pivot: {x: 0.5, y: 0.057471264}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: be85eb747ae0f6f4f99b503bcd5cb38d
+      internalID: -181138153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: demon_skull_emissive_68
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 0
+        width: 80
+        height: 87
+      alignment: 9
+      pivot: {x: 0.5, y: 0.057471264}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4472a71a0da227e4b9cdf6cb532f6d9c
+      internalID: 1924807478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: demon_skull_emissive_69
+      rect:
+        serializedVersion: 2
+        x: 1520
+        y: 0
+        width: 80
+        height: 87
+      alignment: 9
+      pivot: {x: 0.5, y: 0.057471264}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 51859e14fd0406d45ac1b923fe5d60f9
+      internalID: 2071472472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: demon_skull_emissive_70
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 0
+        width: 80
+        height: 87
+      alignment: 9
+      pivot: {x: 0.5, y: 0.057471264}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 945fffe6fd5040e488df84f8f22a7f99
+      internalID: 774913613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: demon_skull_emissive_71
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 0
+        width: 80
+        height: 87
+      alignment: 9
+      pivot: {x: 0.5, y: 0.057471264}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6c4896b28f80ca042b0c5cbb0033fd1a
+      internalID: 1142992732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: demon_skull_emissive_72
+      rect:
+        serializedVersion: 2
+        x: 1760
+        y: 0
+        width: 80
+        height: 87
+      alignment: 9
+      pivot: {x: 0.5, y: 0.057471264}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ae327e49d89aa646a0c9421d892f018
+      internalID: -1732184444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: b2d6fcfd01f335c4280de1b0240f2313
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      demon_skull_emissive_00: 1819267274921469938
+      demon_skull_emissive_01: -6044212008133860539
+      demon_skull_emissive_02: 8758529470305761168
+      demon_skull_emissive_03: 7103065640518947806
+      demon_skull_emissive_04: 2451552155510150056
+      demon_skull_emissive_05: 1914591007263718472
+      demon_skull_emissive_06: -3382185945732920076
+      demon_skull_emissive_07: -5939198895531582772
+      demon_skull_emissive_08: -5643660879423996015
+      demon_skull_emissive_09: -4285854904256413198
+      demon_skull_emissive_10: -2544580090413838709
+      demon_skull_emissive_11: 7311678684430788466
+      demon_skull_emissive_12: 7653661341313306447
+      demon_skull_emissive_13: 5759564924339144752
+      demon_skull_emissive_14: -2188142118122799787
+      demon_skull_emissive_15: -1802035681278561271
+      demon_skull_emissive_16: 5141220240280623320
+      demon_skull_emissive_17: 5490851021817826208
+      demon_skull_emissive_18: -3254207185299783902
+      demon_skull_emissive_19: -1376026268301530601
+      demon_skull_emissive_20: -5395648680798961884
+      demon_skull_emissive_21: 7184253010848989704
+      demon_skull_emissive_22: -4184421967995145037
+      demon_skull_emissive_23: -4452435081953147016
+      demon_skull_emissive_24: -758096351492464570
+      demon_skull_emissive_25: -2656377888758165122
+      demon_skull_emissive_26: -314920474094955066
+      demon_skull_emissive_27: 3186515191867473008
+      demon_skull_emissive_28: -4645697811980858678
+      demon_skull_emissive_29: -6889873003608350834
+      demon_skull_emissive_30: 1132390388095256729
+      demon_skull_emissive_31: -3907873055833445417
+      demon_skull_emissive_32: -3748325895485134996
+      demon_skull_emissive_33: -366274247888752170
+      demon_skull_emissive_34: -3382683904064812703
+      demon_skull_emissive_35: 3858141069282832442
+      demon_skull_emissive_36: -1352812418887311232
+      demon_skull_emissive_37: 4610446918679932935
+      demon_skull_emissive_38: -4028944173667003162
+      demon_skull_emissive_39: 6703758110739721266
+      demon_skull_emissive_40: -8486817391682097852
+      demon_skull_emissive_41: 5626461626485854983
+      demon_skull_emissive_42: 5248911963873047144
+      demon_skull_emissive_43: 4353680389045530324
+      demon_skull_emissive_44: 1498305604914513243
+      demon_skull_emissive_45: 8879276669504842929
+      demon_skull_emissive_46: -100031742510325814
+      demon_skull_emissive_47: -4943445880100406727
+      demon_skull_emissive_48: -1635716361
+      demon_skull_emissive_49: -1713753518
+      demon_skull_emissive_50: 346084719
+      demon_skull_emissive_51: 474151160
+      demon_skull_emissive_52: 1121421811
+      demon_skull_emissive_53: 140763655
+      demon_skull_emissive_54: -1085820680
+      demon_skull_emissive_55: -1868337228
+      demon_skull_emissive_56: 2038596775
+      demon_skull_emissive_57: -1174185587
+      demon_skull_emissive_58: -1491084131
+      demon_skull_emissive_59: 2043104708
+      demon_skull_emissive_60: -1847348424
+      demon_skull_emissive_61: -2140759381
+      demon_skull_emissive_62: 803039530
+      demon_skull_emissive_63: 284960628
+      demon_skull_emissive_64: 1936425336
+      demon_skull_emissive_65: 1762285592
+      demon_skull_emissive_66: -226067278
+      demon_skull_emissive_67: -181138153
+      demon_skull_emissive_68: 1924807478
+      demon_skull_emissive_69: 2071472472
+      demon_skull_emissive_70: 774913613
+      demon_skull_emissive_71: 1142992732
+      demon_skull_emissive_72: -1732184444
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

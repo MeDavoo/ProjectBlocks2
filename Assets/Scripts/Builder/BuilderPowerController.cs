@@ -1,47 +1,50 @@
 using System;
 using UnityEngine;
 
+// The Builder's block budget, counted in bubbles. One block = one bubble.
+// Souls the Runner collects give bubbles back, up to the max.
 public class BuilderPowerController : MonoBehaviour
 {
     public static BuilderPowerController Instance { get; private set; }
 
-    [Header("Power Settings")]
-    [SerializeField] private float maxPower = 100f;
-    [SerializeField] private float startingPower = 50f;
+    [Header("Bubbles")]
+    [SerializeField] private int maxBubbles = 5;
+    [SerializeField] private int startingBubbles = 3;
 
-    public float MaxPower => maxPower;
-    public float CurrentPower { get; private set; }
-    public event Action<float, float> OnPowerChanged;
+    public int MaxBubbles => maxBubbles;
+    public int Bubbles { get; private set; }
+    public bool HasBubble => Bubbles > 0;
+
+    // (current, max)
+    public event Action<int, int> OnBubblesChanged;
 
     private void Awake()
     {
         Instance = this;
-        CurrentPower = Mathf.Clamp(startingPower, 0f, maxPower);
+        Bubbles = Mathf.Clamp(startingBubbles, 0, maxBubbles);
     }
 
-    public void AddPower(float amount)
+    public void AddBubbles(int amount)
     {
-        if (amount <= 0f) return;
-        CurrentPower = Mathf.Clamp(CurrentPower + amount, 0f, maxPower);
-        OnPowerChanged?.Invoke(CurrentPower, maxPower);
+        if (amount <= 0) return;
+        int before = Bubbles;
+        Bubbles = Mathf.Min(Bubbles + amount, maxBubbles);
+        if (Bubbles != before) OnBubblesChanged?.Invoke(Bubbles, maxBubbles);
     }
 
-    public bool HasEnough(float amount) => CurrentPower >= amount;
-
-    public bool TrySpend(float amount)
+    public bool TrySpendBubble()
     {
-        if (amount <= 0f) return true;
-        if (CurrentPower < amount) return false;
-
-        CurrentPower -= amount;
-        OnPowerChanged?.Invoke(CurrentPower, maxPower);
+        if (Bubbles <= 0) return false;
+        Bubbles--;
+        OnBubblesChanged?.Invoke(Bubbles, maxBubbles);
         return true;
     }
 
-    public void SetMax(float newMax)
+    // for upgrades / chapters that raise the cap
+    public void SetMax(int newMax)
     {
-        maxPower = newMax;
-        CurrentPower = Mathf.Clamp(CurrentPower, 0f, maxPower);
-        OnPowerChanged?.Invoke(CurrentPower, maxPower);
+        maxBubbles = Mathf.Max(0, newMax);
+        Bubbles = Mathf.Min(Bubbles, maxBubbles);
+        OnBubblesChanged?.Invoke(Bubbles, maxBubbles);
     }
 }

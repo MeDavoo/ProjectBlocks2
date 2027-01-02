@@ -1,0 +1,1677 @@
+fileFormatVersion: 2
+guid: f3bc93dee8f985249b33929734b2a05d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -227233768428106113
+    second: rocket_thruster_add_0
+  - first:
+      213: -8981797930429954800
+    second: rocket_thruster_add_1
+  - first:
+      213: 2916002016669712725
+    second: rocket_thruster_add_2
+  - first:
+      213: 3349723899276920199
+    second: rocket_thruster_add_3
+  - first:
+      213: 7867545848039976677
+    second: rocket_thruster_add_4
+  - first:
+      213: 6868783452116268259
+    second: rocket_thruster_add_5
+  - first:
+      213: -4616026493148374292
+    second: rocket_thruster_add_6
+  - first:
+      213: -7273065376250644717
+    second: rocket_thruster_add_7
+  - first:
+      213: 3773921984522100492
+    second: rocket_thruster_add_8
+  - first:
+      213: 2640638803180553111
+    second: rocket_thruster_add_9
+  - first:
+      213: -3898570916782351141
+    second: rocket_thruster_add_10
+  - first:
+      213: -1133928086303809285
+    second: rocket_thruster_add_11
+  - first:
+      213: -9017905645768453603
+    second: rocket_thruster_add_12
+  - first:
+      213: -794395443530451081
+    second: rocket_thruster_add_13
+  - first:
+      213: -7994520874038906449
+    second: rocket_thruster_add_14
+  - first:
+      213: -1839307145323241482
+    second: rocket_thruster_add_15
+  - first:
+      213: 774047002954364531
+    second: rocket_thruster_add_16
+  - first:
+      213: 7376937219865410053
+    second: rocket_thruster_add_17
+  - first:
+      213: -984476673646989856
+    second: rocket_thruster_add_18
+  - first:
+      213: 8049099168560319822
+    second: rocket_thruster_add_19
+  - first:
+      213: -8306496699146200918
+    second: rocket_thruster_add_20
+  - first:
+      213: -7158722158225701915
+    second: rocket_thruster_add_21
+  - first:
+      213: 47167106409978436
+    second: rocket_thruster_add_22
+  - first:
+      213: -48658155423850082
+    second: rocket_thruster_add_23
+  - first:
+      213: 2998693279708266161
+    second: rocket_thruster_add_24
+  - first:
+      213: -6000872139207377827
+    second: rocket_thruster_add_25
+  - first:
+      213: -4244945949921173084
+    second: rocket_thruster_add_26
+  - first:
+      213: 1465455919827237450
+    second: rocket_thruster_add_27
+  - first:
+      213: 5478157492053715707
+    second: rocket_thruster_add_28
+  - first:
+      213: 7741954744845340051
+    second: rocket_thruster_add_29
+  - first:
+      213: -8411053829556909807
+    second: rocket_thruster_add_30
+  - first:
+      213: 5883556400791633833
+    second: rocket_thruster_add_31
+  - first:
+      213: -454781943782949914
+    second: rocket_thruster_add_32
+  - first:
+      213: -4690434569878143525
+    second: rocket_thruster_add_33
+  - first:
+      213: -4313269134575761197
+    second: rocket_thruster_add_34
+  - first:
+      213: -5354654231213579018
+    second: rocket_thruster_add_35
+  - first:
+      213: 6017702829470866649
+    second: rocket_thruster_add_36
+  - first:
+      213: -3020061374208015177
+    second: rocket_thruster_add_37
+  - first:
+      213: -8267953800256998797
+    second: rocket_thruster_add_38
+  - first:
+      213: -667957991001509111
+    second: rocket_thruster_add_39
+  - first:
+      213: 4417930682079113610
+    second: rocket_thruster_add_40
+  - first:
+      213: -6165419793403691957
+    second: rocket_thruster_add_41
+  - first:
+      213: 793658826317102859
+    second: rocket_thruster_add_42
+  - first:
+      213: -4388964179884122548
+    second: rocket_thruster_add_43
+  - first:
+      213: 3565687218422237611
+    second: rocket_thruster_add_44
+  - first:
+      213: -3274440445586709535
+    second: rocket_thruster_add_45
+  - first:
+      213: 1548961437505328654
+    second: rocket_thruster_add_46
+  - first:
+      213: 1759753946468310990
+    second: rocket_thruster_add_47
+  - first:
+      213: -2019926665061884082
+    second: rocket_thruster_add_48
+  - first:
+      213: 5358286647076127249
+    second: rocket_thruster_add_49
+  - first:
+      213: -5474249191181107011
+    second: rocket_thruster_add_50
+  - first:
+      213: 6635367751047478930
+    second: rocket_thruster_add_51
+  - first:
+      213: 3621473635432978010
+    second: rocket_thruster_add_52
+  - first:
+      213: -4084295063760009066
+    second: rocket_thruster_add_53
+  - first:
+      213: -6562993693256067796
+    second: rocket_thruster_add_54
+  - first:
+      213: -4750839747803274237
+    second: rocket_thruster_add_55
+  - first:
+      213: -4455164667619717153
+    second: rocket_thruster_add_56
+  - first:
+      213: -341102623073605918
+    second: rocket_thruster_add_57
+  - first:
+      213: -2921544414460776995
+    second: rocket_thruster_add_58
+  - first:
+      213: 1679784262272459074
+    second: rocket_thruster_add_59
+  - first:
+      213: -3112466752987492811
+    second: rocket_thruster_add_60
+  - first:
+      213: 2117631397841461680
+    second: rocket_thruster_add_61
+  - first:
+      213: 136360870392473842
+    second: rocket_thruster_add_62
+  - first:
+      213: -3897347026365942653
+    second: rocket_thruster_add_63
+  - first:
+      213: -13181297972998392
+    second: rocket_thruster_add_64
+  - first:
+      213: 3382818485018798232
+    second: rocket_thruster_add_65
+  - first:
+      213: 6021009400754420949
+    second: rocket_thruster_add_66
+  - first:
+      213: -7197239694911087400
+    second: rocket_thruster_add_67
+  - first:
+      213: 2840889355410348416
+    second: rocket_thruster_add_68
+  - first:
+      213: -1381588799092189196
+    second: rocket_thruster_add_69
+  - first:
+      213: 4437552971639863201
+    second: rocket_thruster_add_70
+  - first:
+      213: 2887405125832152010
+    second: rocket_thruster_add_71
+  - first:
+      213: -2066537739338807126
+    second: rocket_thruster_add_72
+  - first:
+      213: -3571822997184562343
+    second: rocket_thruster_add_73
+  - first:
+      213: 8044138933840783932
+    second: rocket_thruster_add_74
+  - first:
+      213: -376752217889110330
+    second: rocket_thruster_add_75
+  - first:
+      213: 5017898962454225215
+    second: rocket_thruster_add_76
+  - first:
+      213: 8676926713247714689
+    second: rocket_thruster_add_77
+  - first:
+      213: -4792950692054082684
+    second: rocket_thruster_add_78
+  - first:
+      213: 3644933039183390549
+    second: rocket_thruster_add_79
+  - first:
+      213: -4810157323144778161
+    second: rocket_thruster_add_80
+  - first:
+      213: -2847260226945995461
+    second: rocket_thruster_add_81
+  - first:
+      213: 2200448543904429752
+    second: rocket_thruster_add_82
+  - first:
+      213: -8491878282101614222
+    second: rocket_thruster_add_83
+  - first:
+      213: -7101027441715233526
+    second: rocket_thruster_add_84
+  - first:
+      213: -8878507026358617130
+    second: rocket_thruster_add_85
+  - first:
+      213: -7468354701638126679
+    second: rocket_thruster_add_86
+  - first:
+      213: 7483065802970805008
+    second: rocket_thruster_add_87
+  - first:
+      213: 3869142392586190559
+    second: rocket_thruster_add_88
+  - first:
+      213: 1856391837941086617
+    second: rocket_thruster_add_89
+  - first:
+      213: 1602595904961548382
+    second: rocket_thruster_add_90
+  - first:
+      213: -3013399283296621807
+    second: rocket_thruster_add_91
+  - first:
+      213: -7945586006432462553
+    second: rocket_thruster_add_92
+  - first:
+      213: 2687181075202438169
+    second: rocket_thruster_add_93
+  - first:
+      213: -3824161846653415219
+    second: rocket_thruster_add_94
+  - first:
+      213: 2371531113131809009
+    second: rocket_thruster_add_95
+  - first:
+      213: 852104030983924807
+    second: rocket_thruster_add_96
+  - first:
+      213: 4335419550743430055
+    second: rocket_thruster_add_97
+  - first:
+      213: 2548577517729875989
+    second: rocket_thruster_add_98
+  - first:
+      213: 3580833210796662653
+    second: rocket_thruster_add_99
+  - first:
+      213: 3545734139772601943
+    second: rocket_thruster_add_100
+  - first:
+      213: 1244514144751419712
+    second: rocket_thruster_add_101
+  - first:
+      213: 4941182771603121136
+    second: rocket_thruster_add_102
+  - first:
+      213: 1805809382907562649
+    second: rocket_thruster_add_103
+  - first:
+      213: -1965819903227503745
+    second: rocket_thruster_add_104
+  - first:
+      213: -1857028025647346506
+    second: rocket_thruster_add_105
+  - first:
+      213: 8050569649366732563
+    second: rocket_thruster_add_106
+  - first:
+      213: -3789842943904055691
+    second: rocket_thruster_add_107
+  - first:
+      213: 7982768312026152538
+    second: rocket_thruster_add_108
+  - first:
+      213: 7873603375735939881
+    second: rocket_thruster_add_109
+  - first:
+      213: 5676460060028776849
+    second: rocket_thruster_add_110
+  - first:
+      213: -4564238268016191205
+    second: rocket_thruster_add_111
+  - first:
+      213: 2919191213642194287
+    second: rocket_thruster_add_112
+  - first:
+      213: 7979825542561860311
+    second: rocket_thruster_add_113
+  - first:
+      213: 1847324660012098116
+    second: rocket_thruster_add_114
+  - first:
+      213: 3431024473480068158
+    second: rocket_thruster_add_115
+  - first:
+      213: -6100567117953179158
+    second: rocket_thruster_add_116
+  - first:
+      213: -300083256548826310
+    second: rocket_thruster_add_117
+  - first:
+      213: 1001542563471167275
+    second: rocket_thruster_add_118
+  - first:
+      213: -6388841067069964552
+    second: rocket_thruster_add_119
+  - first:
+      213: 1780613610870846793
+    second: rocket_thruster_add_120
+  - first:
+      213: 4564964189199213655
+    second: rocket_thruster_add_121
+  - first:
+      213: 8513846282768079430
+    second: rocket_thruster_add_122
+  - first:
+      213: 6084754070080745191
+    second: rocket_thruster_add_123
+  - first:
+      213: 853483868157860218
+    second: rocket_thruster_add_124
+  - first:
+      213: -6659226802777652401
+    second: rocket_thruster_add_125
+  - first:
+      213: 2274491019567007251
+    second: rocket_thruster_add_126
+  - first:
+      213: -3940784488089843621
+    second: rocket_thruster_add_127
+  - first:
+      213: -2374030590369293722
+    second: rocket_thruster_add_128
+  - first:
+      213: -6843782835645161681
+    second: rocket_thruster_add_129
+  - first:
+      213: 1207191050598187089
+    second: rocket_thruster_add_130
+  - first:
+      213: 6186672880868318695
+    second: rocket_thruster_add_131
+  - first:
+      213: -982959826134056653
+    second: rocket_thruster_add_132
+  - first:
+      213: 6093842249708524871
+    second: rocket_thruster_add_133
+  - first:
+      213: -4182585722715919115
+    second: rocket_thruster_add_134
+  - first:
+      213: 5185512768757850789
+    second: rocket_thruster_add_135
+  - first:
+      213: -8043421833766730723
+    second: rocket_thruster_add_136
+  - first:
+      213: -2407750286672067718
+    second: rocket_thruster_add_137
+  - first:
+      213: -7697077334702947767
+    second: rocket_thruster_add_138
+  - first:
+      213: -7533337539633637680
+    second: rocket_thruster_add_139
+  - first:
+      213: 1107362728937673178
+    second: rocket_thruster_add_140
+  - first:
+      213: 8611372714025893363
+    second: rocket_thruster_add_141
+  - first:
+      213: -8676355182670948885
+    second: rocket_thruster_add_142
+  - first:
+      213: 5591523692505737351
+    second: rocket_thruster_add_143
+  - first:
+      213: -3268324470407142322
+    second: rocket_thruster_add_144
+  - first:
+      213: 3871816605869737733
+    second: rocket_thruster_add_145
+  - first:
+      213: 1662102835189630628
+    second: rocket_thruster_add_146
+  - first:
+      213: -3600378641207960809
+    second: rocket_thruster_add_147
+  - first:
+      213: 8319549784099588656
+    second: rocket_thruster_add_148
+  - first:
+      213: 7073800895467964848
+    second: rocket_thruster_add_149
+  - first:
+      213: -2604409314587435336
+    second: rocket_thruster_add_150
+  - first:
+      213: 6074721999031071803
+    second: rocket_thruster_add_151
+  - first:
+      213: -196468294364030773
+    second: rocket_thruster_add_152
+  - first:
+      213: 9005183173047056145
+    second: rocket_thruster_add_153
+  - first:
+      213: 1314579727776721775
+    second: rocket_thruster_add_154
+  - first:
+      213: 3127175320109621212
+    second: rocket_thruster_add_155
+  - first:
+      213: -2090086919748687278
+    second: rocket_thruster_add_156
+  - first:
+      213: 4627796432826221025
+    second: rocket_thruster_add_157
+  - first:
+      213: -8180472246694705311
+    second: rocket_thruster_add_158
+  - first:
+      213: -7952025735848240714
+    second: rocket_thruster_add_159
+  - first:
+      213: 4785062079717162689
+    second: rocket_thruster_add_160
+  - first:
+      213: 3614445588785224419
+    second: rocket_thruster_add_161
+  - first:
+      213: 8148569958049953650
+    second: rocket_thruster_add_162
+  - first:
+      213: 967481654778880813
+    second: rocket_thruster_add_163
+  - first:
+      213: -2687817314421054390
+    second: rocket_thruster_add_164
+  - first:
+      213: -4022298900831532167
+    second: rocket_thruster_add_165
+  - first:
+      213: 4225923231402405640
+    second: rocket_thruster_add_166
+  - first:
+      213: -7597905753922121683
+    second: rocket_thruster_add_167
+  - first:
+      213: -9116056236133058803
+    second: rocket_thruster_add_168
+  - first:
+      213: 3357474280789901699
+    second: rocket_thruster_add_169
+  - first:
+      213: -325271913592857001
+    second: rocket_thruster_add_170
+  - first:
+      213: 3027926749841808637
+    second: rocket_thruster_add_171
+  - first:
+      213: -1975051979132731800
+    second: rocket_thruster_add_172
+  - first:
+      213: 4097315305152165214
+    second: rocket_thruster_add_173
+  - first:
+      213: 2324958554277935019
+    second: rocket_thruster_add_174
+  - first:
+      213: -2060069884373828595
+    second: rocket_thruster_add_175
+  - first:
+      213: -7816746295139338106
+    second: rocket_thruster_add_176
+  - first:
+      213: -2009226685413611495
+    second: rocket_thruster_add_177
+  - first:
+      213: -2325782100429278080
+    second: rocket_thruster_add_178
+  - first:
+      213: -7586958499163072950
+    second: rocket_thruster_add_179
+  - first:
+      213: -1598089138850466713
+    second: rocket_thruster_add_180
+  - first:
+      213: 3179782702500958615
+    second: rocket_thruster_add_181
+  - first:
+      213: -8838927236004195824
+    second: rocket_thruster_add_182
+  - first:
+      213: 8533002712810991128
+    second: rocket_thruster_add_183
+  - first:
+      213: 4985916140059062708
+    second: rocket_thruster_add_184
+  - first:
+      213: 2964465599303489079
+    second: rocket_thruster_add_185
+  - first:
+      213: -2181285963508667819
+    second: rocket_thruster_add_186
+  - first:
+      213: -75094719022609947
+    second: rocket_thruster_add_187
+  - first:
+      213: -1969474627940117046
+    second: rocket_thruster_add_188
+  - first:
+      213: -1671966160366579183
+    second: rocket_thruster_add_189
+  - first:
+      213: -6028446305869412218
+    second: rocket_thruster_add_190
+  - first:
+      213: -9028264390837637711
+    second: rocket_thruster_add_191
+  - first:
+      213: -1579470688454709931
+    second: rocket_thruster_add_192
+  - first:
+      213: -1459655127334995007
+    second: rocket_thruster_add_193
+  - first:
+      213: -1230969103250303242
+    second: rocket_thruster_add_194
+  - first:
+      213: 1457685262357573449
+    second: rocket_thruster_add_195
+  - first:
+      213: 5446210856691695413
+    second: rocket_thruster_add_196
+  - first:
+      213: -6084565130851605494
+    second: rocket_thruster_add_197
+  - first:
+      213: -2484248939464340761
+    second: rocket_thruster_add_198
+  - first:
+      213: -6761595014088371920
+    second: rocket_thruster_add_199
+  - first:
+      213: -4884268369511626195
+    second: rocket_thruster_add_200
+  - first:
+      213: 8858857574941739007
+    second: rocket_thruster_add_201
+  - first:
+      213: 2645314950989793517
+    second: rocket_thruster_add_202
+  - first:
+      213: 1941169991269331773
+    second: rocket_thruster_add_203
+  - first:
+      213: -3258840657489286461
+    second: rocket_thruster_add_204
+  - first:
+      213: -8809308246053950160
+    second: rocket_thruster_add_205
+  - first:
+      213: 6166059889792416654
+    second: rocket_thruster_add_206
+  - first:
+      213: -1741908675550908453
+    second: rocket_thruster_add_207
+  - first:
+      213: -3856570247996115870
+    second: rocket_thruster_add_208
+  - first:
+      213: -6760062467806346677
+    second: rocket_thruster_add_209
+  - first:
+      213: -6769333338809478326
+    second: rocket_thruster_add_210
+  - first:
+      213: 324843546079089222
+    second: rocket_thruster_add_211
+  - first:
+      213: -2589442027261008947
+    second: rocket_thruster_add_212
+  - first:
+      213: 4633041712420629871
+    second: rocket_thruster_add_213
+  - first:
+      213: 8067069813118380347
+    second: rocket_thruster_add_214
+  - first:
+      213: 7640753919499998628
+    second: rocket_thruster_add_215
+  - first:
+      213: -1542560463538172264
+    second: rocket_thruster_add_216
+  - first:
+      213: -6719484917443732856
+    second: rocket_thruster_add_217
+  - first:
+      213: -1694064841527482254
+    second: rocket_thruster_add_218
+  - first:
+      213: -4055310540659173842
+    second: rocket_thruster_add_219
+  - first:
+      213: -4887193518230381452
+    second: rocket_thruster_add_220
+  - first:
+      213: -5836552027151830936
+    second: rocket_thruster_add_221
+  - first:
+      213: -1057160945103549538
+    second: rocket_thruster_add_222
+  - first:
+      213: -8518833070231951367
+    second: rocket_thruster_add_223
+  - first:
+      213: 4161705539801950449
+    second: rocket_thruster_add_224
+  - first:
+      213: 3655007142934865557
+    second: rocket_thruster_add_225
+  - first:
+      213: -7176188169312692884
+    second: rocket_thruster_add_226
+  - first:
+      213: 5645918121574210441
+    second: rocket_thruster_add_227
+  - first:
+      213: -3372378656345532786
+    second: rocket_thruster_add_228
+  - first:
+      213: -4928278743462358165
+    second: rocket_thruster_add_229
+  - first:
+      213: -552280580851365161
+    second: rocket_thruster_add_230
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: rocket_thruster_add_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 40
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.89285713}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7e8edf6714b8dcf0800000000000000
+      internalID: -227233768428106113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocket_thruster_add_01
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 0
+        width: 40
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.89285713}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0154260be5e3a5380800000000000000
+      internalID: -8981797930429954800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocket_thruster_add_02
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 0
+        width: 40
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.89285713}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 551cbef6268b77820800000000000000
+      internalID: 2916002016669712725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocket_thruster_add_03
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 0
+        width: 40
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.89285713}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7858908832c9c7e20800000000000000
+      internalID: 3349723899276920199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocket_thruster_add_04
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 0
+        width: 40
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.89285713}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5eea586c3432f2d60800000000000000
+      internalID: 7867545848039976677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocket_thruster_add_05
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 0
+        width: 40
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.89285713}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e4b8764822d25f50800000000000000
+      internalID: 6868783452116268259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocket_thruster_add_06
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 0
+        width: 40
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.89285713}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cea591a7c5490ffb0800000000000000
+      internalID: -4616026493148374292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocket_thruster_add_07
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 0
+        width: 40
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.89285713}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 317336c1391e01b90800000000000000
+      internalID: -7273065376250644717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocket_thruster_add_08
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 0
+        width: 40
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.89285713}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0f1a71cc0aaf5430800000000000000
+      internalID: 3773921984522100492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocket_thruster_add_09
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 0
+        width: 40
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.89285713}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79380b3300f65a420800000000000000
+      internalID: 2640638803180553111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocket_thruster_add_10
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 0
+        width: 40
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.89285713}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdcd48d186e75e9c0800000000000000
+      internalID: -3898570916782351141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocket_thruster_add_11
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 0
+        width: 40
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.89285713}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf0e50fc96a7340f0800000000000000
+      internalID: -1133928086303809285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocket_thruster_add_12
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 0
+        width: 40
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.89285713}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d125bf51896f9d280800000000000000
+      internalID: -9017905645768453603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocket_thruster_add_13
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 0
+        width: 40
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.89285713}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 777bd219d8db9f4f0800000000000000
+      internalID: -794395443530451081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocket_thruster_add_14
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 0
+        width: 40
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.89285713}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa137713f91cd0190800000000000000
+      internalID: -7994520874038906449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocket_thruster_add_15
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 0
+        width: 40
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.89285713}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ff9b2a75e77976e0800000000000000
+      internalID: -1839307145323241482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocket_thruster_add_16
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 0
+        width: 40
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.89285713}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 376fc8ae5a7fdba00800000000000000
+      internalID: 774047002954364531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocket_thruster_add_17
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 0
+        width: 40
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.89285713}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50a7f681155206660800000000000000
+      internalID: 7376937219865410053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocket_thruster_add_18
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 0
+        width: 40
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.89285713}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0edec996eaf6652f0800000000000000
+      internalID: -984476673646989856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocket_thruster_add_19
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 0
+        width: 40
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.89285713}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4d0eef3c0524bf60800000000000000
+      internalID: 8049099168560319822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocket_thruster_add_20
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 0
+        width: 40
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.89285713}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa89f67034569bc80800000000000000
+      internalID: -8306496699146200918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocket_thruster_add_21
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 0
+        width: 40
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.89285713}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e34d39202c17ac90800000000000000
+      internalID: -7158722158225701915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocket_thruster_add_22
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 0
+        width: 40
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.89285713}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44a56aebb3297a000800000000000000
+      internalID: 47167106409978436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocket_thruster_add_23
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 0
+        width: 40
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.89285713}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e91298a5aa1235ff0800000000000000
+      internalID: -48658155423850082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocket_thruster_add_24
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 0
+        width: 40
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.89285713}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bebc5f66af7d9920800000000000000
+      internalID: 2998693279708266161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocket_thruster_add_25
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 0
+        width: 40
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.89285713}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5c7108559e98bca0800000000000000
+      internalID: -6000872139207377827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocket_thruster_add_26
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 0
+        width: 40
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.89285713}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a12734362ce615c0800000000000000
+      internalID: -4244945949921173084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocket_thruster_add_27
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 0
+        width: 40
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.89285713}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4abb4f0568565410800000000000000
+      internalID: 1465455919827237450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocket_thruster_add_28
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 0
+        width: 40
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.89285713}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfaa189e633560c40800000000000000
+      internalID: 5478157492053715707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocket_thruster_add_29
+      rect:
+        serializedVersion: 2
+        x: 1160
+        y: 0
+        width: 40
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.89285713}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39d08a162d2f07b60800000000000000
+      internalID: 7741954744845340051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocket_thruster_add_30
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 0
+        width: 40
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.89285713}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 119429e0b1fe54b80800000000000000
+      internalID: -8411053829556909807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocket_thruster_add_31
+      rect:
+        serializedVersion: 2
+        x: 1240
+        y: 0
+        width: 40
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.89285713}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9af3925cf5796a150800000000000000
+      internalID: 5883556400791633833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocket_thruster_add_32
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 0
+        width: 40
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.89285713}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6eb3e8e4b3a40b9f0800000000000000
+      internalID: -454781943782949914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocket_thruster_add_33
+      rect:
+        serializedVersion: 2
+        x: 1320
+        y: 0
+        width: 40
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.89285713}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdd73341c9a38eeb0800000000000000
+      internalID: -4690434569878143525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocket_thruster_add_34
+      rect:
+        serializedVersion: 2
+        x: 1360
+        y: 0
+        width: 40
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.89285713}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d884f423903424c0800000000000000
+      internalID: -4313269134575761197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocket_thruster_add_35
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 0
+        width: 40
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.89285713}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f4e87dc85270b5b0800000000000000
+      internalID: -5354654231213579018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 2480d251dec2c4b428a963116b5427d3
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      rocket_thruster_add_00: -227233768428106113
+      rocket_thruster_add_01: -8981797930429954800
+      rocket_thruster_add_02: 2916002016669712725
+      rocket_thruster_add_03: 3349723899276920199
+      rocket_thruster_add_04: 7867545848039976677
+      rocket_thruster_add_05: 6868783452116268259
+      rocket_thruster_add_06: -4616026493148374292
+      rocket_thruster_add_07: -7273065376250644717
+      rocket_thruster_add_08: 3773921984522100492
+      rocket_thruster_add_09: 2640638803180553111
+      rocket_thruster_add_10: -3898570916782351141
+      rocket_thruster_add_11: -1133928086303809285
+      rocket_thruster_add_12: -9017905645768453603
+      rocket_thruster_add_13: -794395443530451081
+      rocket_thruster_add_14: -7994520874038906449
+      rocket_thruster_add_15: -1839307145323241482
+      rocket_thruster_add_16: 774047002954364531
+      rocket_thruster_add_17: 7376937219865410053
+      rocket_thruster_add_18: -984476673646989856
+      rocket_thruster_add_19: 8049099168560319822
+      rocket_thruster_add_20: -8306496699146200918
+      rocket_thruster_add_21: -7158722158225701915
+      rocket_thruster_add_22: 47167106409978436
+      rocket_thruster_add_23: -48658155423850082
+      rocket_thruster_add_24: 2998693279708266161
+      rocket_thruster_add_25: -6000872139207377827
+      rocket_thruster_add_26: -4244945949921173084
+      rocket_thruster_add_27: 1465455919827237450
+      rocket_thruster_add_28: 5478157492053715707
+      rocket_thruster_add_29: 7741954744845340051
+      rocket_thruster_add_30: -8411053829556909807
+      rocket_thruster_add_31: 5883556400791633833
+      rocket_thruster_add_32: -454781943782949914
+      rocket_thruster_add_33: -4690434569878143525
+      rocket_thruster_add_34: -4313269134575761197
+      rocket_thruster_add_35: -5354654231213579018
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

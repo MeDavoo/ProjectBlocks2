@@ -1,0 +1,2256 @@
+fileFormatVersion: 2
+guid: 5a9342e9c0f24cc468f469b3a54c9b74
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4631336749209548592
+    second: summon_0
+  - first:
+      213: -2921172321250403043
+    second: summon_1
+  - first:
+      213: -5434011753326306553
+    second: summon_2
+  - first:
+      213: -1889970089500947440
+    second: summon_3
+  - first:
+      213: 1929732825256986462
+    second: summon_4
+  - first:
+      213: -6837376401183601986
+    second: summon_5
+  - first:
+      213: -6206954826654470374
+    second: summon_6
+  - first:
+      213: 5349783029451465625
+    second: summon_7
+  - first:
+      213: -4969409561192451009
+    second: summon_8
+  - first:
+      213: -5107658101304800615
+    second: summon_9
+  - first:
+      213: 235561068838156388
+    second: summon_10
+  - first:
+      213: -3757690242649732380
+    second: summon_11
+  - first:
+      213: 8717100285446280632
+    second: summon_12
+  - first:
+      213: 9219162836975785985
+    second: summon_13
+  - first:
+      213: 1947056284299362783
+    second: summon_14
+  - first:
+      213: 3843966982940851242
+    second: summon_15
+  - first:
+      213: -6159748146081782888
+    second: summon_16
+  - first:
+      213: -3176285243629496598
+    second: summon_17
+  - first:
+      213: -5049301694991069019
+    second: summon_18
+  - first:
+      213: 4954225116162198092
+    second: summon_19
+  - first:
+      213: -4535983903918080954
+    second: summon_20
+  - first:
+      213: 3501714347699474088
+    second: summon_21
+  - first:
+      213: -615202359130663636
+    second: summon_22
+  - first:
+      213: 4228523796444358760
+    second: summon_23
+  - first:
+      213: 7839918710972937414
+    second: summon_24
+  - first:
+      213: 2878226784896639612
+    second: summon_25
+  - first:
+      213: 7448924949588336857
+    second: summon_26
+  - first:
+      213: 5170376229926169541
+    second: summon_27
+  - first:
+      213: 4249793687722690013
+    second: summon_28
+  - first:
+      213: 7756282405088058670
+    second: summon_29
+  - first:
+      213: -8054189331574944129
+    second: summon_30
+  - first:
+      213: 8243026046321441787
+    second: summon_31
+  - first:
+      213: -5835445319452923300
+    second: summon_32
+  - first:
+      213: 5336536456275317229
+    second: summon_33
+  - first:
+      213: -5551033564530630686
+    second: summon_34
+  - first:
+      213: 6884118177636232911
+    second: summon_35
+  - first:
+      213: 6558884574644072390
+    second: summon_36
+  - first:
+      213: -940882809499002876
+    second: summon_37
+  - first:
+      213: -4049252915928002893
+    second: summon_38
+  - first:
+      213: -5125091956834100210
+    second: summon_39
+  - first:
+      213: -2465776280195313446
+    second: summon_40
+  - first:
+      213: -4617682701569738467
+    second: summon_41
+  - first:
+      213: 3518958137196280698
+    second: summon_42
+  - first:
+      213: 993802148464629806
+    second: summon_43
+  - first:
+      213: 310966508301559785
+    second: summon_44
+  - first:
+      213: -7058368021253863705
+    second: summon_45
+  - first:
+      213: 4263622891736562022
+    second: summon_46
+  - first:
+      213: 1317642354479396365
+    second: summon_47
+  - first:
+      213: -3482264754157253504
+    second: summon_48
+  - first:
+      213: -6048347638176921807
+    second: summon_49
+  - first:
+      213: -7812730755701483634
+    second: summon_50
+  - first:
+      213: 4670419746810997603
+    second: summon_51
+  - first:
+      213: -3395491735807244738
+    second: summon_52
+  - first:
+      213: -7495897430308561271
+    second: summon_53
+  - first:
+      213: -5459699195060650349
+    second: summon_54
+  - first:
+      213: -5230558824561476895
+    second: summon_55
+  - first:
+      213: -6771322061018160897
+    second: summon_56
+  - first:
+      213: 3422872971401836857
+    second: summon_57
+  - first:
+      213: -5803805898415440324
+    second: summon_58
+  - first:
+      213: -2251565539315758180
+    second: summon_59
+  - first:
+      213: -439011832019452117
+    second: summon_60
+  - first:
+      213: 1839032392934585230
+    second: summon_61
+  - first:
+      213: -8465734982521348019
+    second: summon_62
+  - first:
+      213: 4244143472038601737
+    second: summon_63
+  - first:
+      213: -7324960586004184142
+    second: summon_64
+  - first:
+      213: 5382030489539476273
+    second: summon_65
+  - first:
+      213: 1415309726541287653
+    second: summon_66
+  - first:
+      213: -6311454767262529872
+    second: summon_67
+  - first:
+      213: 864324956499157930
+    second: summon_68
+  - first:
+      213: 3724511715172482535
+    second: summon_69
+  - first:
+      213: -7403154206360480770
+    second: summon_70
+  - first:
+      213: -1524282552321562980
+    second: summon_71
+  - first:
+      213: -467404177531084781
+    second: summon_72
+  - first:
+      213: -8715176503244638615
+    second: summon_73
+  - first:
+      213: 6322301691882607845
+    second: summon_74
+  - first:
+      213: -2288616148029538289
+    second: summon_75
+  - first:
+      213: -4482796931806859758
+    second: summon_76
+  - first:
+      213: -6513458760646618359
+    second: summon_77
+  - first:
+      213: -1399038040881649212
+    second: summon_78
+  - first:
+      213: -5647484879246974850
+    second: summon_79
+  - first:
+      213: 3434765594994744749
+    second: summon_80
+  - first:
+      213: -8954802280745451908
+    second: summon_81
+  - first:
+      213: 8993351606928794821
+    second: summon_82
+  - first:
+      213: -1360499073464583609
+    second: summon_83
+  - first:
+      213: -4435359723682758444
+    second: summon_84
+  - first:
+      213: -1598580498439251490
+    second: summon_85
+  - first:
+      213: 7010509114680822066
+    second: summon_86
+  - first:
+      213: 974022649648587713
+    second: summon_87
+  - first:
+      213: 6651040325568873024
+    second: summon_88
+  - first:
+      213: 21520126707020964
+    second: summon_89
+  - first:
+      213: 6909472626226122620
+    second: summon_90
+  - first:
+      213: -6079031803377248292
+    second: summon_91
+  - first:
+      213: 2263848360460684850
+    second: summon_92
+  - first:
+      213: 7785518639687998606
+    second: summon_93
+  - first:
+      213: -1677810657569133495
+    second: summon_94
+  - first:
+      213: -2870309905463568366
+    second: summon_95
+  - first:
+      213: 3563334300722134667
+    second: summon_96
+  - first:
+      213: -4455801042849379951
+    second: summon_97
+  - first:
+      213: 585734802247805260
+    second: summon_98
+  - first:
+      213: -7629121406146756236
+    second: summon_99
+  - first:
+      213: 5237741532194104926
+    second: summon_100
+  - first:
+      213: -169251555930238536
+    second: summon_101
+  - first:
+      213: 2216319054622209452
+    second: summon_102
+  - first:
+      213: 7831078515386209082
+    second: summon_103
+  - first:
+      213: 5891181318940722482
+    second: summon_104
+  - first:
+      213: 8027173859983294077
+    second: summon_105
+  - first:
+      213: -7875104231604102731
+    second: summon_106
+  - first:
+      213: -9108772680677460847
+    second: summon_107
+  - first:
+      213: -1845867368905756728
+    second: summon_108
+  - first:
+      213: -228120340498818310
+    second: summon_109
+  - first:
+      213: -1744668962682509657
+    second: summon_110
+  - first:
+      213: -7904586216867758371
+    second: summon_111
+  - first:
+      213: 6844950729441338811
+    second: summon_112
+  - first:
+      213: -1656001459973827561
+    second: summon_113
+  - first:
+      213: 7132370380575192503
+    second: summon_114
+  - first:
+      213: 6535434464639948011
+    second: summon_115
+  - first:
+      213: 1302731364800427570
+    second: summon_116
+  - first:
+      213: 4711793140071205930
+    second: summon_117
+  - first:
+      213: 3495563424356196047
+    second: summon_118
+  - first:
+      213: 3752241203787914388
+    second: summon_119
+  - first:
+      213: -7701775856466684436
+    second: summon_120
+  - first:
+      213: 8789305171671208647
+    second: summon_121
+  - first:
+      213: -5581147002513007034
+    second: summon_122
+  - first:
+      213: 4772833039825891459
+    second: summon_123
+  - first:
+      213: -7405742881974349431
+    second: summon_124
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: summon_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 72
+        width: 76
+        height: 36
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d80724b3cf2abfb0800000000000000
+      internalID: -4631336749209548592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon_01
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 72
+        width: 76
+        height: 36
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1d9a283049e577d0800000000000000
+      internalID: -2921172321250403043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon_02
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 72
+        width: 76
+        height: 36
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70b10b9d9138694b0800000000000000
+      internalID: -5434011753326306553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon_03
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 72
+        width: 76
+        height: 36
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01cce23973a75c5e0800000000000000
+      internalID: -1889970089500947440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon_04
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 72
+        width: 76
+        height: 36
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e578ad8c7c9c7ca10800000000000000
+      internalID: 1929732825256986462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon_05
+      rect:
+        serializedVersion: 2
+        x: 380
+        y: 72
+        width: 76
+        height: 36
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eba00db9362cc11a0800000000000000
+      internalID: -6837376401183601986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon_06
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 72
+        width: 76
+        height: 36
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1f2d5498777cd9a0800000000000000
+      internalID: -6206954826654470374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon_07
+      rect:
+        serializedVersion: 2
+        x: 532
+        y: 72
+        width: 76
+        height: 36
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9932ed7225f3e3a40800000000000000
+      internalID: 5349783029451465625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon_08
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 72
+        width: 76
+        height: 36
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f34b1b9455c190bb0800000000000000
+      internalID: -4969409561192451009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon_09
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 72
+        width: 76
+        height: 36
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99ac495b404fd19b0800000000000000
+      internalID: -5107658101304800615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon_10
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 72
+        width: 76
+        height: 36
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46872074b81e44300800000000000000
+      internalID: 235561068838156388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon_11
+      rect:
+        serializedVersion: 2
+        x: 836
+        y: 72
+        width: 76
+        height: 36
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ea49e622a00adbc0800000000000000
+      internalID: -3757690242649732380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon_12
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 72
+        width: 76
+        height: 36
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b55b71468c59f870800000000000000
+      internalID: 8717100285446280632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon_13
+      rect:
+        serializedVersion: 2
+        x: 988
+        y: 72
+        width: 76
+        height: 36
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1089c6841cb01ff70800000000000000
+      internalID: 9219162836975785985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon_14
+      rect:
+        serializedVersion: 2
+        x: 1064
+        y: 72
+        width: 76
+        height: 36
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd10b57ef55550b10800000000000000
+      internalID: 1947056284299362783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon_15
+      rect:
+        serializedVersion: 2
+        x: 1140
+        y: 72
+        width: 76
+        height: 36
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2cf482da93885530800000000000000
+      internalID: 3843966982940851242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon_16
+      rect:
+        serializedVersion: 2
+        x: 1216
+        y: 72
+        width: 76
+        height: 36
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 893ace662bd248aa0800000000000000
+      internalID: -6159748146081782888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon_17
+      rect:
+        serializedVersion: 2
+        x: 1292
+        y: 72
+        width: 76
+        height: 36
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae6162c46619be3d0800000000000000
+      internalID: -3176285243629496598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon_18
+      rect:
+        serializedVersion: 2
+        x: 1368
+        y: 72
+        width: 76
+        height: 36
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a0974a5cd64de9b0800000000000000
+      internalID: -5049301694991069019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon_19
+      rect:
+        serializedVersion: 2
+        x: 1444
+        y: 72
+        width: 76
+        height: 36
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4a8a2a9e71f0c440800000000000000
+      internalID: 4954225116162198092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon_20
+      rect:
+        serializedVersion: 2
+        x: 1520
+        y: 72
+        width: 76
+        height: 36
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64cb21c0ca2fc01c0800000000000000
+      internalID: -4535983903918080954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon_21
+      rect:
+        serializedVersion: 2
+        x: 1596
+        y: 72
+        width: 76
+        height: 36
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ae048775a6989030800000000000000
+      internalID: 3501714347699474088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon_22
+      rect:
+        serializedVersion: 2
+        x: 1672
+        y: 72
+        width: 76
+        height: 36
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c25d80fb6bc5677f0800000000000000
+      internalID: -615202359130663636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon_23
+      rect:
+        serializedVersion: 2
+        x: 1748
+        y: 72
+        width: 76
+        height: 36
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8682a5b3dfbbeaa30800000000000000
+      internalID: 4228523796444358760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon_24
+      rect:
+        serializedVersion: 2
+        x: 1824
+        y: 72
+        width: 76
+        height: 36
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c4fa7ba78cfccc60800000000000000
+      internalID: 7839918710972937414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon_25
+      rect:
+        serializedVersion: 2
+        x: 1900
+        y: 72
+        width: 76
+        height: 36
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7267c8e20481f720800000000000000
+      internalID: 2878226784896639612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon_26
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 36
+        width: 76
+        height: 36
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d0e1ca86c5ef5760800000000000000
+      internalID: 7448924949588336857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon_27
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 36
+        width: 76
+        height: 36
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cb6fdb89cdd0c740800000000000000
+      internalID: 5170376229926169541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon_28
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 36
+        width: 76
+        height: 36
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd58865b7dc4afa30800000000000000
+      internalID: 4249793687722690013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon_29
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 36
+        width: 76
+        height: 36
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2dd2ecb0c9d3ab60800000000000000
+      internalID: 7756282405088058670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon_30
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 36
+        width: 76
+        height: 36
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7e0cb1d975c93090800000000000000
+      internalID: -8054189331574944129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon_31
+      rect:
+        serializedVersion: 2
+        x: 380
+        y: 36
+        width: 76
+        height: 36
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfb3845048c156270800000000000000
+      internalID: 8243026046321441787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon_32
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 36
+        width: 76
+        height: 36
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5aeac34665540fa0800000000000000
+      internalID: -5835445319452923300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon_33
+      rect:
+        serializedVersion: 2
+        x: 532
+        y: 36
+        width: 76
+        height: 36
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de1563ff1af2f0a40800000000000000
+      internalID: 5336536456275317229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon_34
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 36
+        width: 76
+        height: 36
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ef91e93264c6f2b0800000000000000
+      internalID: -5551033564530630686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon_35
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 36
+        width: 76
+        height: 36
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fce21d9420d498f50800000000000000
+      internalID: 6884118177636232911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon_36
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 36
+        width: 76
+        height: 36
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cfe27a25c6d50b50800000000000000
+      internalID: 6558884574644072390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon_37
+      rect:
+        serializedVersion: 2
+        x: 836
+        y: 36
+        width: 76
+        height: 36
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4085a8cd11051f2f0800000000000000
+      internalID: -940882809499002876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon_38
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 36
+        width: 76
+        height: 36
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3be85644de92ec7c0800000000000000
+      internalID: -4049252915928002893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon_39
+      rect:
+        serializedVersion: 2
+        x: 988
+        y: 36
+        width: 76
+        height: 36
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0c11b7e40400e8b0800000000000000
+      internalID: -5125091956834100210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon_40
+      rect:
+        serializedVersion: 2
+        x: 1064
+        y: 36
+        width: 76
+        height: 36
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad0df53998dc7cdd0800000000000000
+      internalID: -2465776280195313446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon_41
+      rect:
+        serializedVersion: 2
+        x: 1140
+        y: 36
+        width: 76
+        height: 36
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1938776c02baefb0800000000000000
+      internalID: -4617682701569738467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon_42
+      rect:
+        serializedVersion: 2
+        x: 1216
+        y: 36
+        width: 76
+        height: 36
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7bfd0318c9d5d030800000000000000
+      internalID: 3518958137196280698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon_43
+      rect:
+        serializedVersion: 2
+        x: 1292
+        y: 36
+        width: 76
+        height: 36
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e281144e9c1bacd00800000000000000
+      internalID: 993802148464629806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon_44
+      rect:
+        serializedVersion: 2
+        x: 1368
+        y: 36
+        width: 76
+        height: 36
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e7ab584466c05400800000000000000
+      internalID: 310966508301559785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon_45
+      rect:
+        serializedVersion: 2
+        x: 1444
+        y: 36
+        width: 76
+        height: 36
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e6cf277ea3ab0e90800000000000000
+      internalID: -7058368021253863705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon_46
+      rect:
+        serializedVersion: 2
+        x: 1520
+        y: 36
+        width: 76
+        height: 36
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6697e2e2e6e6b2b30800000000000000
+      internalID: 4263622891736562022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon_47
+      rect:
+        serializedVersion: 2
+        x: 1596
+        y: 36
+        width: 76
+        height: 36
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d06f0cf7db4394210800000000000000
+      internalID: 1317642354479396365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon_48
+      rect:
+        serializedVersion: 2
+        x: 1672
+        y: 36
+        width: 76
+        height: 36
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08c089ae7a28cafc0800000000000000
+      internalID: -3482264754157253504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon_49
+      rect:
+        serializedVersion: 2
+        x: 1748
+        y: 36
+        width: 76
+        height: 36
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 137446c5ed3ff0ca0800000000000000
+      internalID: -6048347638176921807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon_50
+      rect:
+        serializedVersion: 2
+        x: 1824
+        y: 36
+        width: 76
+        height: 36
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e87d4a475ca939390800000000000000
+      internalID: -7812730755701483634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon_51
+      rect:
+        serializedVersion: 2
+        x: 1900
+        y: 36
+        width: 76
+        height: 36
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36ba3a8c30aa0d040800000000000000
+      internalID: 4670419746810997603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon_52
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 76
+        height: 36
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e364f61a14ac0e0d0800000000000000
+      internalID: -3395491735807244738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon_53
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 0
+        width: 76
+        height: 36
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98ed1b9800939f790800000000000000
+      internalID: -7495897430308561271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon_54
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 0
+        width: 76
+        height: 36
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39e7ce142804b34b0800000000000000
+      internalID: -5459699195060650349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon_55
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 0
+        width: 76
+        height: 36
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ea7a3536725967b0800000000000000
+      internalID: -5230558824561476895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon_56
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 0
+        width: 76
+        height: 36
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff02f35267e6702a0800000000000000
+      internalID: -6771322061018160897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon_57
+      rect:
+        serializedVersion: 2
+        x: 380
+        y: 0
+        width: 76
+        height: 36
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93931b315dc708f20800000000000000
+      internalID: 3422872971401836857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon_58
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 0
+        width: 76
+        height: 36
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3e71a7094db47fa0800000000000000
+      internalID: -5803805898415440324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon_59
+      rect:
+        serializedVersion: 2
+        x: 532
+        y: 0
+        width: 76
+        height: 36
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9bc2904215d0c0e0800000000000000
+      internalID: -2251565539315758180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon_60
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 0
+        width: 76
+        height: 36
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2f7944901158e9f0800000000000000
+      internalID: -439011832019452117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon_61
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 0
+        width: 76
+        height: 36
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e837d4fb73e858910800000000000000
+      internalID: 1839032392934585230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon_62
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 0
+        width: 76
+        height: 36
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d40a73403eaa38a80800000000000000
+      internalID: -8465734982521348019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon_63
+      rect:
+        serializedVersion: 2
+        x: 836
+        y: 0
+        width: 76
+        height: 36
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90467aa500a36ea30800000000000000
+      internalID: 4244143472038601737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon_64
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 0
+        width: 76
+        height: 36
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b3cb750823885a90800000000000000
+      internalID: -7324960586004184142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon_65
+      rect:
+        serializedVersion: 2
+        x: 988
+        y: 0
+        width: 76
+        height: 36
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13b725b0730d0ba40800000000000000
+      internalID: 5382030489539476273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon_66
+      rect:
+        serializedVersion: 2
+        x: 1064
+        y: 0
+        width: 76
+        height: 36
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e016a992b034a310800000000000000
+      internalID: 1415309726541287653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon_67
+      rect:
+        serializedVersion: 2
+        x: 1140
+        y: 0
+        width: 76
+        height: 36
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b60f5524553968a0800000000000000
+      internalID: -6311454767262529872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon_68
+      rect:
+        serializedVersion: 2
+        x: 1216
+        y: 0
+        width: 76
+        height: 36
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa323a2f7f2befb00800000000000000
+      internalID: 864324956499157930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon_69
+      rect:
+        serializedVersion: 2
+        x: 1292
+        y: 0
+        width: 76
+        height: 36
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7edf2a0fbaf10b330800000000000000
+      internalID: 3724511715172482535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon_70
+      rect:
+        serializedVersion: 2
+        x: 1368
+        y: 0
+        width: 76
+        height: 36
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef3d1701976b24990800000000000000
+      internalID: -7403154206360480770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon_71
+      rect:
+        serializedVersion: 2
+        x: 1444
+        y: 0
+        width: 76
+        height: 36
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c962c8b3819a8dae0800000000000000
+      internalID: -1524282552321562980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon_72
+      rect:
+        serializedVersion: 2
+        x: 1520
+        y: 0
+        width: 76
+        height: 36
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 310e9bf70627389f0800000000000000
+      internalID: -467404177531084781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon_73
+      rect:
+        serializedVersion: 2
+        x: 1596
+        y: 0
+        width: 76
+        height: 36
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 966b54135297d0780800000000000000
+      internalID: -8715176503244638615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summon_74
+      rect:
+        serializedVersion: 2
+        x: 1672
+        y: 0
+        width: 76
+        height: 36
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e4938b44e35db750800000000000000
+      internalID: 6322301691882607845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: ce6d02eaac1c333438f7e05193541407
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      summon_00: -4631336749209548592
+      summon_01: -2921172321250403043
+      summon_02: -5434011753326306553
+      summon_03: -1889970089500947440
+      summon_04: 1929732825256986462
+      summon_05: -6837376401183601986
+      summon_06: -6206954826654470374
+      summon_07: 5349783029451465625
+      summon_08: -4969409561192451009
+      summon_09: -5107658101304800615
+      summon_10: 235561068838156388
+      summon_11: -3757690242649732380
+      summon_12: 8717100285446280632
+      summon_13: 9219162836975785985
+      summon_14: 1947056284299362783
+      summon_15: 3843966982940851242
+      summon_16: -6159748146081782888
+      summon_17: -3176285243629496598
+      summon_18: -5049301694991069019
+      summon_19: 4954225116162198092
+      summon_20: -4535983903918080954
+      summon_21: 3501714347699474088
+      summon_22: -615202359130663636
+      summon_23: 4228523796444358760
+      summon_24: 7839918710972937414
+      summon_25: 2878226784896639612
+      summon_26: 7448924949588336857
+      summon_27: 5170376229926169541
+      summon_28: 4249793687722690013
+      summon_29: 7756282405088058670
+      summon_30: -8054189331574944129
+      summon_31: 8243026046321441787
+      summon_32: -5835445319452923300
+      summon_33: 5336536456275317229
+      summon_34: -5551033564530630686
+      summon_35: 6884118177636232911
+      summon_36: 6558884574644072390
+      summon_37: -940882809499002876
+      summon_38: -4049252915928002893
+      summon_39: -5125091956834100210
+      summon_40: -2465776280195313446
+      summon_41: -4617682701569738467
+      summon_42: 3518958137196280698
+      summon_43: 993802148464629806
+      summon_44: 310966508301559785
+      summon_45: -7058368021253863705
+      summon_46: 4263622891736562022
+      summon_47: 1317642354479396365
+      summon_48: -3482264754157253504
+      summon_49: -6048347638176921807
+      summon_50: -7812730755701483634
+      summon_51: 4670419746810997603
+      summon_52: -3395491735807244738
+      summon_53: -7495897430308561271
+      summon_54: -5459699195060650349
+      summon_55: -5230558824561476895
+      summon_56: -6771322061018160897
+      summon_57: 3422872971401836857
+      summon_58: -5803805898415440324
+      summon_59: -2251565539315758180
+      summon_60: -439011832019452117
+      summon_61: 1839032392934585230
+      summon_62: -8465734982521348019
+      summon_63: 4244143472038601737
+      summon_64: -7324960586004184142
+      summon_65: 5382030489539476273
+      summon_66: 1415309726541287653
+      summon_67: -6311454767262529872
+      summon_68: 864324956499157930
+      summon_69: 3724511715172482535
+      summon_70: -7403154206360480770
+      summon_71: -1524282552321562980
+      summon_72: -467404177531084781
+      summon_73: -8715176503244638615
+      summon_74: 6322301691882607845
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

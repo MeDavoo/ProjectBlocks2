@@ -1,0 +1,1256 @@
+fileFormatVersion: 2
+guid: ca20090f895e1d049ae522bb2a82e3d2
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 386316297157769499
+    second: demon_burst_0
+  - first:
+      213: 1348370713277694658
+    second: demon_burst_1
+  - first:
+      213: 4818350000253552263
+    second: demon_burst_2
+  - first:
+      213: 3883097379087008697
+    second: demon_burst_3
+  - first:
+      213: 2671654379934810652
+    second: demon_burst_4
+  - first:
+      213: -9230091481109327
+    second: demon_burst_5
+  - first:
+      213: -4255368483668082146
+    second: demon_burst_6
+  - first:
+      213: 8756500842658309086
+    second: demon_burst_7
+  - first:
+      213: -6901649764880291543
+    second: demon_burst_8
+  - first:
+      213: 904549217326712918
+    second: demon_burst_9
+  - first:
+      213: 8186925952812286455
+    second: demon_burst_10
+  - first:
+      213: -6944307102731589722
+    second: demon_burst_11
+  - first:
+      213: -4363028944381806050
+    second: demon_burst_12
+  - first:
+      213: -7359862518814778569
+    second: demon_burst_13
+  - first:
+      213: -3764883221789268783
+    second: demon_burst_14
+  - first:
+      213: 78295342156605657
+    second: demon_burst_15
+  - first:
+      213: 1169872592557250523
+    second: demon_burst_16
+  - first:
+      213: 4598692978189919727
+    second: demon_burst_17
+  - first:
+      213: -7882338465634385128
+    second: demon_burst_18
+  - first:
+      213: -3440824457757189975
+    second: demon_burst_19
+  - first:
+      213: 2542993165055274129
+    second: demon_burst_20
+  - first:
+      213: 600809780726056959
+    second: demon_burst_21
+  - first:
+      213: -5269894701423214088
+    second: demon_burst_22
+  - first:
+      213: 3966848515560636
+    second: demon_burst_23
+  - first:
+      213: 7711889056677843301
+    second: demon_burst_24
+  - first:
+      213: -8942684076357183615
+    second: demon_burst_25
+  - first:
+      213: 5704511946815862335
+    second: demon_burst_26
+  - first:
+      213: -5536858390000035982
+    second: demon_burst_27
+  - first:
+      213: 7125174673764065007
+    second: demon_burst_28
+  - first:
+      213: 4740044081238274929
+    second: demon_burst_29
+  - first:
+      213: 1104917117293369187
+    second: demon_burst_30
+  - first:
+      213: -4377239292546205642
+    second: demon_burst_31
+  - first:
+      213: -3592403977842016027
+    second: demon_burst_32
+  - first:
+      213: 9046850910917620128
+    second: demon_burst_33
+  - first:
+      213: 4185251919282104617
+    second: demon_burst_34
+  - first:
+      213: -5405561816734448850
+    second: demon_burst_35
+  - first:
+      213: -3807261338383851715
+    second: demon_burst_36
+  - first:
+      213: 1036644492047437506
+    second: demon_burst_37
+  - first:
+      213: -2977128948207442275
+    second: demon_burst_38
+  - first:
+      213: 977725276772821440
+    second: demon_burst_39
+  - first:
+      213: 6573769015837845220
+    second: demon_burst_40
+  - first:
+      213: -7928730828396508061
+    second: demon_burst_41
+  - first:
+      213: -5286928329968002257
+    second: demon_burst_42
+  - first:
+      213: 8744572606076833302
+    second: demon_burst_43
+  - first:
+      213: 2773908621020532263
+    second: demon_burst_44
+  - first:
+      213: -1559041356392911359
+    second: demon_burst_45
+  - first:
+      213: 7433654574166144750
+    second: demon_burst_46
+  - first:
+      213: -2428988574137063613
+    second: demon_burst_47
+  - first:
+      213: 28110496811414200
+    second: demon_burst_48
+  - first:
+      213: -8322327122943691375
+    second: demon_burst_49
+  - first:
+      213: -3186859891357456261
+    second: demon_burst_50
+  - first:
+      213: -5422421694474927585
+    second: demon_burst_51
+  - first:
+      213: -1362584783193971765
+    second: demon_burst_52
+  - first:
+      213: 2503791473262874483
+    second: demon_burst_53
+  - first:
+      213: -3582681588214543614
+    second: demon_burst_54
+  - first:
+      213: 616460405782839766
+    second: demon_burst_55
+  - first:
+      213: 906297046525064975
+    second: demon_burst_56
+  - first:
+      213: 1338069449861456857
+    second: demon_burst_57
+  - first:
+      213: 5338708283893347354
+    second: demon_burst_58
+  - first:
+      213: -3597905767693714250
+    second: demon_burst_59
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: demon_burst_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 63
+        width: 90
+        height: 63
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4920635}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b19780f10a87c5500800000000000000
+      internalID: 386316297157769499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: demon_burst_01
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 63
+        width: 90
+        height: 63
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4920635}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c2057e050066b210800000000000000
+      internalID: 1348370713277694658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: demon_burst_02
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 63
+        width: 90
+        height: 63
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4920635}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 786cd98ebc73ed240800000000000000
+      internalID: 4818350000253552263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: demon_burst_03
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 63
+        width: 90
+        height: 63
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4920635}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b34bb42e7883e530800000000000000
+      internalID: 3883097379087008697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: demon_burst_04
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 63
+        width: 90
+        height: 63
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4920635}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1281a6e08f931520800000000000000
+      internalID: 2671654379934810652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: demon_burst_05
+      rect:
+        serializedVersion: 2
+        x: 450
+        y: 63
+        width: 90
+        height: 63
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4920635}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bc260cd7453fdff0800000000000000
+      internalID: -9230091481109327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: demon_burst_06
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 63
+        width: 90
+        height: 63
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4920635}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e124296f8e4e1f4c0800000000000000
+      internalID: -4255368483668082146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: demon_burst_07
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 63
+        width: 90
+        height: 63
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4920635}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed3ae0a5f17558970800000000000000
+      internalID: 8756500842658309086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: demon_burst_08
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 63
+        width: 90
+        height: 63
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4920635}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 929e628fa1a6830a0800000000000000
+      internalID: -6901649764880291543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: demon_burst_09
+      rect:
+        serializedVersion: 2
+        x: 810
+        y: 63
+        width: 90
+        height: 63
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4920635}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 658cd9c78ba9d8c00800000000000000
+      internalID: 904549217326712918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: demon_burst_10
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 63
+        width: 90
+        height: 63
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4920635}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f18dc327cdcd9170800000000000000
+      internalID: 8186925952812286455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: demon_burst_11
+      rect:
+        serializedVersion: 2
+        x: 990
+        y: 63
+        width: 90
+        height: 63
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4920635}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a7267a8b7dd0af90800000000000000
+      internalID: -6944307102731589722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: demon_burst_12
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 63
+        width: 90
+        height: 63
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4920635}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1aff599a486373c0800000000000000
+      internalID: -4363028944381806050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: demon_burst_13
+      rect:
+        serializedVersion: 2
+        x: 1170
+        y: 63
+        width: 90
+        height: 63
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4920635}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73b555a88048cd990800000000000000
+      internalID: -7359862518814778569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: demon_burst_14
+      rect:
+        serializedVersion: 2
+        x: 1260
+        y: 63
+        width: 90
+        height: 63
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4920635}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d42c6038a270cbc0800000000000000
+      internalID: -3764883221789268783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: demon_burst_15
+      rect:
+        serializedVersion: 2
+        x: 1350
+        y: 63
+        width: 90
+        height: 63
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4920635}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d8efc8e239261100800000000000000
+      internalID: 78295342156605657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: demon_burst_16
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 63
+        width: 90
+        height: 63
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4920635}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd717d7bce83c3010800000000000000
+      internalID: 1169872592557250523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: demon_burst_17
+      rect:
+        serializedVersion: 2
+        x: 1530
+        y: 63
+        width: 90
+        height: 63
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4920635}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe5e71416e6d1df30800000000000000
+      internalID: 4598692978189919727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: demon_burst_18
+      rect:
+        serializedVersion: 2
+        x: 1620
+        y: 63
+        width: 90
+        height: 63
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4920635}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 813077c8dee4c9290800000000000000
+      internalID: -7882338465634385128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: demon_burst_19
+      rect:
+        serializedVersion: 2
+        x: 1710
+        y: 63
+        width: 90
+        height: 63
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4920635}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a818ecc26cbf30d0800000000000000
+      internalID: -3440824457757189975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: demon_burst_20
+      rect:
+        serializedVersion: 2
+        x: 1800
+        y: 63
+        width: 90
+        height: 63
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4920635}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19cad5d6fc68a4320800000000000000
+      internalID: 2542993165055274129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: demon_burst_21
+      rect:
+        serializedVersion: 2
+        x: 1890
+        y: 63
+        width: 90
+        height: 63
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4920635}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff7c1c5ff41865800800000000000000
+      internalID: 600809780726056959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: demon_burst_22
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 90
+        height: 63
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4920635}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f1c4fda0b29dd6b0800000000000000
+      internalID: -5269894701423214088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: demon_burst_23
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 0
+        width: 90
+        height: 63
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4920635}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb4d5a4e3d71e0000800000000000000
+      internalID: 3966848515560636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: demon_burst_24
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 0
+        width: 90
+        height: 63
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4920635}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 561518adc32260b60800000000000000
+      internalID: 7711889056677843301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: demon_burst_25
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 0
+        width: 90
+        height: 63
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4920635}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1871032863435e380800000000000000
+      internalID: -8942684076357183615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: demon_burst_26
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 0
+        width: 90
+        height: 63
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4920635}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f367eee446f7a2f40800000000000000
+      internalID: 5704511946815862335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: demon_burst_27
+      rect:
+        serializedVersion: 2
+        x: 450
+        y: 0
+        width: 90
+        height: 63
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4920635}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 277186c31a02923b0800000000000000
+      internalID: -5536858390000035982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: demon_burst_28
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 0
+        width: 90
+        height: 63
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4920635}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fee11507d94b1e260800000000000000
+      internalID: 7125174673764065007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: demon_burst_29
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 0
+        width: 90
+        height: 63
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4920635}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17376e16af408c140800000000000000
+      internalID: 4740044081238274929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: demon_burst_30
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 0
+        width: 90
+        height: 63
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4920635}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 367158a9344755f00800000000000000
+      internalID: 1104917117293369187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: demon_burst_31
+      rect:
+        serializedVersion: 2
+        x: 810
+        y: 0
+        width: 90
+        height: 63
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4920635}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 638b6e61e0ce043c0800000000000000
+      internalID: -4377239292546205642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: demon_burst_32
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 0
+        width: 90
+        height: 63
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4920635}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e0c6039d97352ec0800000000000000
+      internalID: -3592403977842016027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: demon_burst_33
+      rect:
+        serializedVersion: 2
+        x: 990
+        y: 0
+        width: 90
+        height: 63
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4920635}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a1f921a8fedc8d70800000000000000
+      internalID: 9046850910917620128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: demon_burst_34
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 0
+        width: 90
+        height: 63
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4920635}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 929e4583270051a30800000000000000
+      internalID: 4185251919282104617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: demon_burst_35
+      rect:
+        serializedVersion: 2
+        x: 1170
+        y: 0
+        width: 90
+        height: 63
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4920635}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e23c026ea269bf4b0800000000000000
+      internalID: -5405561816734448850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: demon_burst_36
+      rect:
+        serializedVersion: 2
+        x: 1260
+        y: 0
+        width: 90
+        height: 63
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4920635}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3f5d860cf3e92bc0800000000000000
+      internalID: -3807261338383851715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: demon_burst_37
+      rect:
+        serializedVersion: 2
+        x: 1350
+        y: 0
+        width: 90
+        height: 63
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4920635}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ce4ad25ca6e26e00800000000000000
+      internalID: 1036644492047437506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: demon_burst_38
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 0
+        width: 90
+        height: 63
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4920635}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d96209fbefc1fa6d0800000000000000
+      internalID: -2977128948207442275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: demon_burst_39
+      rect:
+        serializedVersion: 2
+        x: 1530
+        y: 0
+        width: 90
+        height: 63
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4920635}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c9e6f185f3919d00800000000000000
+      internalID: 977725276772821440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: c1bafb4c4a1c30e48a710c8837bd2cba
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      demon_burst_00: 386316297157769499
+      demon_burst_01: 1348370713277694658
+      demon_burst_02: 4818350000253552263
+      demon_burst_03: 3883097379087008697
+      demon_burst_04: 2671654379934810652
+      demon_burst_05: -9230091481109327
+      demon_burst_06: -4255368483668082146
+      demon_burst_07: 8756500842658309086
+      demon_burst_08: -6901649764880291543
+      demon_burst_09: 904549217326712918
+      demon_burst_10: 8186925952812286455
+      demon_burst_11: -6944307102731589722
+      demon_burst_12: -4363028944381806050
+      demon_burst_13: -7359862518814778569
+      demon_burst_14: -3764883221789268783
+      demon_burst_15: 78295342156605657
+      demon_burst_16: 1169872592557250523
+      demon_burst_17: 4598692978189919727
+      demon_burst_18: -7882338465634385128
+      demon_burst_19: -3440824457757189975
+      demon_burst_20: 2542993165055274129
+      demon_burst_21: 600809780726056959
+      demon_burst_22: -5269894701423214088
+      demon_burst_23: 3966848515560636
+      demon_burst_24: 7711889056677843301
+      demon_burst_25: -8942684076357183615
+      demon_burst_26: 5704511946815862335
+      demon_burst_27: -5536858390000035982
+      demon_burst_28: 7125174673764065007
+      demon_burst_29: 4740044081238274929
+      demon_burst_30: 1104917117293369187
+      demon_burst_31: -4377239292546205642
+      demon_burst_32: -3592403977842016027
+      demon_burst_33: 9046850910917620128
+      demon_burst_34: 4185251919282104617
+      demon_burst_35: -5405561816734448850
+      demon_burst_36: -3807261338383851715
+      demon_burst_37: 1036644492047437506
+      demon_burst_38: -2977128948207442275
+      demon_burst_39: 977725276772821440
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,2808 @@
+fileFormatVersion: 2
+guid: 92857e26a830dd847ab5a61f5df9b9da
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6383959943796374889
+    second: Aura-H_0
+  - first:
+      213: 7834272294472381298
+    second: Aura-H_1
+  - first:
+      213: -3315161514107815127
+    second: Aura-H_2
+  - first:
+      213: 5750955357869696796
+    second: Aura-H_3
+  - first:
+      213: 6763253509483614267
+    second: Aura-H_4
+  - first:
+      213: -5648306299209954685
+    second: Aura-H_5
+  - first:
+      213: -6967300899023702924
+    second: Aura-H_6
+  - first:
+      213: 7108599481825040108
+    second: Aura-H_7
+  - first:
+      213: 2842716277934222620
+    second: Aura-H_8
+  - first:
+      213: -4335355357488093434
+    second: Aura-H_9
+  - first:
+      213: 667387217347983628
+    second: Aura-H_10
+  - first:
+      213: -1245723373140113857
+    second: Aura-H_11
+  - first:
+      213: 6476653025635522659
+    second: Aura-H_12
+  - first:
+      213: -1598745623714117634
+    second: Aura-H_13
+  - first:
+      213: -4165282452334666575
+    second: Aura-H_14
+  - first:
+      213: -4743805410296820782
+    second: Aura-H_15
+  - first:
+      213: 3096040565161513787
+    second: Aura-H_16
+  - first:
+      213: 1144608868502477874
+    second: Aura-H_17
+  - first:
+      213: 3886499660130895611
+    second: Aura-H_18
+  - first:
+      213: -7097981931738742503
+    second: Aura-H_19
+  - first:
+      213: -1037062790425088538
+    second: Aura-H_20
+  - first:
+      213: 7508879086781895827
+    second: Aura-H_21
+  - first:
+      213: 3468977876473880471
+    second: Aura-H_22
+  - first:
+      213: -1858686456255496015
+    second: Aura-H_23
+  - first:
+      213: 6910915016807298691
+    second: Aura-H_24
+  - first:
+      213: -4496911613678584334
+    second: Aura-H_25
+  - first:
+      213: -8884779436651942943
+    second: Aura-H_26
+  - first:
+      213: 2026596131241659252
+    second: Aura-H_27
+  - first:
+      213: 428566929116976836
+    second: Aura-H_28
+  - first:
+      213: 2328859787667845861
+    second: Aura-H_29
+  - first:
+      213: 1794541450721937700
+    second: Aura-H_30
+  - first:
+      213: -588466618347593185
+    second: Aura-H_31
+  - first:
+      213: 1150898517434361903
+    second: Aura-H_32
+  - first:
+      213: 459034921680818031
+    second: Aura-H_33
+  - first:
+      213: 4866612068149654815
+    second: Aura-H_34
+  - first:
+      213: -7207560648566387139
+    second: Aura-H_35
+  - first:
+      213: 5704302399176485570
+    second: Aura-H_36
+  - first:
+      213: 2257970226273208380
+    second: Aura-H_37
+  - first:
+      213: 6729035489197905191
+    second: Aura-H_38
+  - first:
+      213: 7588482673708941501
+    second: Aura-H_39
+  - first:
+      213: 2375813514239739158
+    second: Aura-H_40
+  - first:
+      213: -7746952368525079366
+    second: Aura-H_41
+  - first:
+      213: -7033151032289990783
+    second: Aura-H_42
+  - first:
+      213: -8478946066965026622
+    second: Aura-H_43
+  - first:
+      213: -8247555690847997943
+    second: Aura-H_44
+  - first:
+      213: 2364694993978416033
+    second: Aura-H_45
+  - first:
+      213: -4116408844395669693
+    second: Aura-H_46
+  - first:
+      213: -5256487667696408477
+    second: Aura-H_47
+  - first:
+      213: -8595947492563179121
+    second: Aura-H_48
+  - first:
+      213: -2861515644269013771
+    second: Aura-H_49
+  - first:
+      213: 3063739139246340855
+    second: Aura-H_50
+  - first:
+      213: -836735279585196359
+    second: Aura-H_51
+  - first:
+      213: 7084150232322560220
+    second: Aura-H_52
+  - first:
+      213: -244980123415704568
+    second: Aura-H_53
+  - first:
+      213: -1405369518654191588
+    second: Aura-H_54
+  - first:
+      213: -791929389403251573
+    second: Aura-H_55
+  - first:
+      213: -2124897930147473861
+    second: Aura-H_56
+  - first:
+      213: -5380186388174945354
+    second: Aura-H_57
+  - first:
+      213: 8940500794610694178
+    second: Aura-H_58
+  - first:
+      213: -937781565488879031
+    second: Aura-H_59
+  - first:
+      213: 8556206232396926733
+    second: Aura-H_60
+  - first:
+      213: -2838418323753783782
+    second: Aura-H_61
+  - first:
+      213: -3466982724767846193
+    second: Aura-H_62
+  - first:
+      213: 5407432276379807278
+    second: Aura-H_63
+  - first:
+      213: -4878912060162445436
+    second: Aura-H_64
+  - first:
+      213: 4369675914497896957
+    second: Aura-H_65
+  - first:
+      213: 1018427968963593165
+    second: Aura-H_66
+  - first:
+      213: -6222737958937653100
+    second: Aura-H_67
+  - first:
+      213: -852431200336932026
+    second: Aura-H_68
+  - first:
+      213: -3826721418911423399
+    second: Aura-H_69
+  - first:
+      213: 5183929096279392591
+    second: Aura-H_70
+  - first:
+      213: -2216741999427563826
+    second: Aura-H_71
+  - first:
+      213: -2400471034221288508
+    second: Aura-H_72
+  - first:
+      213: -5225763851266497561
+    second: Aura-H_73
+  - first:
+      213: -4070358479238697908
+    second: Aura-H_74
+  - first:
+      213: -409375042924028640
+    second: Aura-H_75
+  - first:
+      213: 7083759012488974984
+    second: Aura-H_76
+  - first:
+      213: 709257528599915489
+    second: Aura-H_77
+  - first:
+      213: 8921798190808124637
+    second: Aura-H_78
+  - first:
+      213: -4531925720106238110
+    second: Aura-H_79
+  - first:
+      213: -5760604038159204733
+    second: Aura-H_80
+  - first:
+      213: 2967610498194208055
+    second: Aura-H_81
+  - first:
+      213: 534726871716877937
+    second: Aura-H_82
+  - first:
+      213: -501984472182286652
+    second: Aura-H_83
+  - first:
+      213: 7202373367501179346
+    second: Aura-H_84
+  - first:
+      213: 7208193170120922498
+    second: Aura-H_85
+  - first:
+      213: -807394142067402423
+    second: Aura-H_86
+  - first:
+      213: -9200145022025738916
+    second: Aura-H_87
+  - first:
+      213: 6010971984281375412
+    second: Aura-H_88
+  - first:
+      213: -2211655518046153025
+    second: Aura-H_89
+  - first:
+      213: 1964012008692766938
+    second: Aura-H_90
+  - first:
+      213: 5848694225869671978
+    second: Aura-H_91
+  - first:
+      213: -7453166905915169663
+    second: Aura-H_92
+  - first:
+      213: 7263066433937081122
+    second: Aura-H_93
+  - first:
+      213: -6121948025883347049
+    second: Aura-H_94
+  - first:
+      213: -7723274264910710464
+    second: Aura-H_95
+  - first:
+      213: -3749395756981541756
+    second: Aura-H_96
+  - first:
+      213: -2514047965958858106
+    second: Aura-H_97
+  - first:
+      213: -8549294602124672941
+    second: Aura-H_98
+  - first:
+      213: 5743210339880120674
+    second: Aura-H_99
+  - first:
+      213: -1862449563135451981
+    second: Aura-H_100
+  - first:
+      213: 5088996745896894687
+    second: Aura-H_101
+  - first:
+      213: 4305978542299639847
+    second: Aura-H_102
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 64
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Aura-H_0
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 77
+        width: 193
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 792c1b9314e9767a0800000000000000
+      internalID: -6383959943796374889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aura-H_1
+      rect:
+        serializedVersion: 2
+        x: 707
+        y: 74
+        width: 10
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 273f5b1e42de8bc60800000000000000
+      internalID: 7834272294472381298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aura-H_2
+      rect:
+        serializedVersion: 2
+        x: 734
+        y: 79
+        width: 19
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92bbe8ada2e2ef1d0800000000000000
+      internalID: -3315161514107815127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aura-H_3
+      rect:
+        serializedVersion: 2
+        x: 772
+        y: 76
+        width: 12
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c17e3f89d6f7fcf40800000000000000
+      internalID: 5750955357869696796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aura-H_4
+      rect:
+        serializedVersion: 2
+        x: 795
+        y: 80
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b305faecb37ebdd50800000000000000
+      internalID: 6763253509483614267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aura-H_5
+      rect:
+        serializedVersion: 2
+        x: 824
+        y: 74
+        width: 24
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38a4dfcc85f2d91b0800000000000000
+      internalID: -5648306299209954685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aura-H_6
+      rect:
+        serializedVersion: 2
+        x: 856
+        y: 80
+        width: 8
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 474be662fbc2f4f90800000000000000
+      internalID: -6967300899023702924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aura-H_7
+      rect:
+        serializedVersion: 2
+        x: 871
+        y: 80
+        width: 6
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce615b4d091d6a260800000000000000
+      internalID: 7108599481825040108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aura-H_8
+      rect:
+        serializedVersion: 2
+        x: 889
+        y: 74
+        width: 22
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1d6d77b46b537720800000000000000
+      internalID: 2842716277934222620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aura-H_9
+      rect:
+        serializedVersion: 2
+        x: 918
+        y: 80
+        width: 11
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 607e5d5a549b5d3c0800000000000000
+      internalID: -4335355357488093434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aura-H_10
+      rect:
+        serializedVersion: 2
+        x: 931
+        y: 75
+        width: 26
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c09b9a16329034900800000000000000
+      internalID: 667387217347983628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aura-H_11
+      rect:
+        serializedVersion: 2
+        x: 963
+        y: 74
+        width: 11
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f360597313d46bee0800000000000000
+      internalID: -1245723373140113857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aura-H_12
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 80
+        width: 12
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 368d67eac91b1e950800000000000000
+      internalID: 6476653025635522659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aura-H_13
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 80
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef74f44635d10d9e0800000000000000
+      internalID: -1598745623714117634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aura-H_14
+      rect:
+        serializedVersion: 2
+        x: 1011
+        y: 76
+        width: 9
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bc9c6f9da1f136c0800000000000000
+      internalID: -4165282452334666575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aura-H_15
+      rect:
+        serializedVersion: 2
+        x: 1027
+        y: 74
+        width: 9
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2db8ea3fc1e9a2eb0800000000000000
+      internalID: -4743805410296820782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aura-H_16
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 80
+        width: 13
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b33d6a09d7857fa20800000000000000
+      internalID: 3096040565161513787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aura-H_17
+      rect:
+        serializedVersion: 2
+        x: 1052
+        y: 80
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23c1ad593b772ef00800000000000000
+      internalID: 1144608868502477874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aura-H_18
+      rect:
+        serializedVersion: 2
+        x: 1073
+        y: 75
+        width: 12
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf647cd69de9fe530800000000000000
+      internalID: 3886499660130895611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aura-H_19
+      rect:
+        serializedVersion: 2
+        x: 1091
+        y: 74
+        width: 58
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91142903a07ee7d90800000000000000
+      internalID: -7097981931738742503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aura-H_20
+      rect:
+        serializedVersion: 2
+        x: 1155
+        y: 74
+        width: 58
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6edefeef2ec9b91f0800000000000000
+      internalID: -1037062790425088538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aura-H_21
+      rect:
+        serializedVersion: 2
+        x: 1219
+        y: 74
+        width: 58
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3949ef4eeb5e43860800000000000000
+      internalID: 7508879086781895827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aura-H_22
+      rect:
+        serializedVersion: 2
+        x: 1283
+        y: 74
+        width: 58
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79f1aeccff8442030800000000000000
+      internalID: 3468977876473880471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aura-H_23
+      rect:
+        serializedVersion: 2
+        x: 1347
+        y: 74
+        width: 58
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b0cf0a048e9436e0800000000000000
+      internalID: -1858686456255496015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aura-H_24
+      rect:
+        serializedVersion: 2
+        x: 1411
+        y: 74
+        width: 58
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38636b9979088ef50800000000000000
+      internalID: 6910915016807298691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aura-H_25
+      rect:
+        serializedVersion: 2
+        x: 1475
+        y: 74
+        width: 58
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fdfb5886b2c791c0800000000000000
+      internalID: -4496911613678584334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aura-H_26
+      rect:
+        serializedVersion: 2
+        x: 1539
+        y: 74
+        width: 58
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1eb6aaa0d2ce2b480800000000000000
+      internalID: -8884779436651942943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aura-H_27
+      rect:
+        serializedVersion: 2
+        x: 1603
+        y: 74
+        width: 58
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47b07d9a17aef1c10800000000000000
+      internalID: 2026596131241659252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aura-H_28
+      rect:
+        serializedVersion: 2
+        x: 1667
+        y: 74
+        width: 58
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c65f74f95392f500800000000000000
+      internalID: 428566929116976836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aura-H_29
+      rect:
+        serializedVersion: 2
+        x: 1731
+        y: 74
+        width: 58
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e232a753a5c15020800000000000000
+      internalID: 2328859787667845861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aura-H_30
+      rect:
+        serializedVersion: 2
+        x: 1795
+        y: 74
+        width: 58
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 429cef801fd77e810800000000000000
+      internalID: 1794541450721937700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aura-H_31
+      rect:
+        serializedVersion: 2
+        x: 1859
+        y: 74
+        width: 58
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f12673b7ab855d7f0800000000000000
+      internalID: -588466618347593185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aura-H_32
+      rect:
+        serializedVersion: 2
+        x: 1923
+        y: 74
+        width: 58
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f28e2389a10d8ff00800000000000000
+      internalID: 1150898517434361903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aura-H_33
+      rect:
+        serializedVersion: 2
+        x: 1987
+        y: 74
+        width: 58
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6fc84644d1de5600800000000000000
+      internalID: 459034921680818031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aura-H_34
+      rect:
+        serializedVersion: 2
+        x: 2051
+        y: 74
+        width: 58
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1570bd34eda98340800000000000000
+      internalID: 4866612068149654815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aura-H_35
+      rect:
+        serializedVersion: 2
+        x: 2115
+        y: 74
+        width: 58
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3ecd1507c999fb90800000000000000
+      internalID: -7207560648566387139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aura-H_36
+      rect:
+        serializedVersion: 2
+        x: 2179
+        y: 74
+        width: 58
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2caa2523fc0c92f40800000000000000
+      internalID: 5704302399176485570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aura-H_37
+      rect:
+        serializedVersion: 2
+        x: 2243
+        y: 74
+        width: 58
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c384c6225fbe55f10800000000000000
+      internalID: 2257970226273208380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aura-H_38
+      rect:
+        serializedVersion: 2
+        x: 2307
+        y: 74
+        width: 58
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72553ae1026526d50800000000000000
+      internalID: 6729035489197905191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aura-H_39
+      rect:
+        serializedVersion: 2
+        x: 2371
+        y: 74
+        width: 58
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db0c0a649c4bf4960800000000000000
+      internalID: 7588482673708941501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aura-H_40
+      rect:
+        serializedVersion: 2
+        x: 2435
+        y: 74
+        width: 58
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61505d8bdc598f020800000000000000
+      internalID: 2375813514239739158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aura-H_41
+      rect:
+        serializedVersion: 2
+        x: 2499
+        y: 74
+        width: 58
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abc013eaddb4d7490800000000000000
+      internalID: -7746952368525079366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aura-H_42
+      rect:
+        serializedVersion: 2
+        x: 2563
+        y: 74
+        width: 58
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 187eeac366a356e90800000000000000
+      internalID: -7033151032289990783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aura-H_43
+      rect:
+        serializedVersion: 2
+        x: 2627
+        y: 74
+        width: 58
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c8aad8b97bb45a80800000000000000
+      internalID: -8478946066965026622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aura-H_44
+      rect:
+        serializedVersion: 2
+        x: 2691
+        y: 74
+        width: 58
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 900f0cdebcbca8d80800000000000000
+      internalID: -8247555690847997943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aura-H_45
+      rect:
+        serializedVersion: 2
+        x: 2755
+        y: 74
+        width: 58
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ab5a3e719511d020800000000000000
+      internalID: 2364694993978416033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aura-H_46
+      rect:
+        serializedVersion: 2
+        x: 2819
+        y: 74
+        width: 58
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 347158737f39fd6c0800000000000000
+      internalID: -4116408844395669693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aura-H_47
+      rect:
+        serializedVersion: 2
+        x: 2883
+        y: 74
+        width: 58
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 368ebb8f0543d07b0800000000000000
+      internalID: -5256487667696408477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aura-H_48
+      rect:
+        serializedVersion: 2
+        x: 2947
+        y: 74
+        width: 58
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f89acdd7c4f05b880800000000000000
+      internalID: -8595947492563179121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aura-H_49
+      rect:
+        serializedVersion: 2
+        x: 3035
+        y: 80
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f45f18beaad948d0800000000000000
+      internalID: -2861515644269013771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aura-H_50
+      rect:
+        serializedVersion: 2
+        x: 3049
+        y: 75
+        width: 31
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fa3d37c386948a20800000000000000
+      internalID: 3063739139246340855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aura-H_51
+      rect:
+        serializedVersion: 2
+        x: 3100
+        y: 80
+        width: 19
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b6894942b15364f0800000000000000
+      internalID: -836735279585196359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aura-H_52
+      rect:
+        serializedVersion: 2
+        x: 3119
+        y: 75
+        width: 24
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd056155a15ff4260800000000000000
+      internalID: 7084150232322560220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aura-H_53
+      rect:
+        serializedVersion: 2
+        x: 3160
+        y: 80
+        width: 12
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80c86ce20e7a99cf0800000000000000
+      internalID: -244980123415704568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aura-H_54
+      rect:
+        serializedVersion: 2
+        x: 3171
+        y: 77
+        width: 24
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1884766edf1f7ce0800000000000000
+      internalID: -1405369518654191588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aura-H_55
+      rect:
+        serializedVersion: 2
+        x: 3224
+        y: 80
+        width: 21
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8c5d698a608205f0800000000000000
+      internalID: -791929389403251573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aura-H_56
+      rect:
+        serializedVersion: 2
+        x: 3244
+        y: 79
+        width: 6
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b36d8993798d282e0800000000000000
+      internalID: -2124897930147473861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aura-H_57
+      rect:
+        serializedVersion: 2
+        x: 3252
+        y: 77
+        width: 7
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b3c0734cfcb555b0800000000000000
+      internalID: -5380186388174945354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aura-H_58
+      rect:
+        serializedVersion: 2
+        x: 3287
+        y: 80
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2283ed89a1a031c70800000000000000
+      internalID: 8940500794610694178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aura-H_59
+      rect:
+        serializedVersion: 2
+        x: 3299
+        y: 80
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94a202082a45cf2f0800000000000000
+      internalID: -937781565488879031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aura-H_60
+      rect:
+        serializedVersion: 2
+        x: 3315
+        y: 77
+        width: 8
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0f80035c30cdb670800000000000000
+      internalID: 8556206232396926733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aura-H_61
+      rect:
+        serializedVersion: 2
+        x: 3362
+        y: 78
+        width: 83
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1e22b8b299eb98d0800000000000000
+      internalID: -2838418323753783782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aura-H_62
+      rect:
+        serializedVersion: 2
+        x: 714
+        y: 4
+        width: 78
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc0fbc7a49dc2efc0800000000000000
+      internalID: -3466982724767846193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aura-H_63
+      rect:
+        serializedVersion: 2
+        x: 815
+        y: 4
+        width: 43
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2ea99c610f0b0b40800000000000000
+      internalID: 5407432276379807278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aura-H_64
+      rect:
+        serializedVersion: 2
+        x: 881
+        y: 5
+        width: 25
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48fe5a3b45f9a4cb0800000000000000
+      internalID: -4878912060162445436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aura-H_65
+      rect:
+        serializedVersion: 2
+        x: 913
+        y: 4
+        width: 14
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df13a3bb71534ac30800000000000000
+      internalID: 4369675914497896957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aura-H_66
+      rect:
+        serializedVersion: 2
+        x: 945
+        y: 5
+        width: 10
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc3c56787de222e00800000000000000
+      internalID: 1018427968963593165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aura-H_67
+      rect:
+        serializedVersion: 2
+        x: 963
+        y: 5
+        width: 13
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4909e2bbbc464a9a0800000000000000
+      internalID: -6222737958937653100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aura-H_68
+      rect:
+        serializedVersion: 2
+        x: 979
+        y: 4
+        width: 14
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6431574f65e8b24f0800000000000000
+      internalID: -852431200336932026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aura-H_69
+      rect:
+        serializedVersion: 2
+        x: 1010
+        y: 5
+        width: 11
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 954e763f421c4eac0800000000000000
+      internalID: -3826721418911423399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aura-H_70
+      rect:
+        serializedVersion: 2
+        x: 1027
+        y: 5
+        width: 16
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f418b842c0401f740800000000000000
+      internalID: 5183929096279392591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aura-H_71
+      rect:
+        serializedVersion: 2
+        x: 1048
+        y: 4
+        width: 14
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ece4e6575ec8c31e0800000000000000
+      internalID: -2216741999427563826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aura-H_72
+      rect:
+        serializedVersion: 2
+        x: 1071
+        y: 6
+        width: 14
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c320a70050dfaed0800000000000000
+      internalID: -2400471034221288508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aura-H_73
+      rect:
+        serializedVersion: 2
+        x: 1091
+        y: 4
+        width: 58
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e3ee2de67b5a77b0800000000000000
+      internalID: -5225763851266497561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aura-H_74
+      rect:
+        serializedVersion: 2
+        x: 1155
+        y: 4
+        width: 58
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4c6a70678e2387c0800000000000000
+      internalID: -4070358479238697908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aura-H_75
+      rect:
+        serializedVersion: 2
+        x: 1219
+        y: 4
+        width: 58
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02d5a92419b915af0800000000000000
+      internalID: -409375042924028640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aura-H_76
+      rect:
+        serializedVersion: 2
+        x: 1283
+        y: 4
+        width: 58
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88290ed5a419e4260800000000000000
+      internalID: 7083759012488974984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aura-H_77
+      rect:
+        serializedVersion: 2
+        x: 1347
+        y: 4
+        width: 58
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1eb2876e6f9c7d900800000000000000
+      internalID: 709257528599915489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aura-H_78
+      rect:
+        serializedVersion: 2
+        x: 1411
+        y: 4
+        width: 58
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddc47d05f2890db70800000000000000
+      internalID: 8921798190808124637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aura-H_79
+      rect:
+        serializedVersion: 2
+        x: 1475
+        y: 4
+        width: 58
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26f7c98919d5b11c0800000000000000
+      internalID: -4531925720106238110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aura-H_80
+      rect:
+        serializedVersion: 2
+        x: 1539
+        y: 4
+        width: 58
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38ef6d5f5293e00b0800000000000000
+      internalID: -5760604038159204733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aura-H_81
+      rect:
+        serializedVersion: 2
+        x: 1603
+        y: 4
+        width: 58
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 735f59866021f2920800000000000000
+      internalID: 2967610498194208055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aura-H_82
+      rect:
+        serializedVersion: 2
+        x: 1667
+        y: 4
+        width: 58
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1765a88b14bbb6700800000000000000
+      internalID: 534726871716877937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aura-H_83
+      rect:
+        serializedVersion: 2
+        x: 1731
+        y: 4
+        width: 58
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c610dc38c79809f0800000000000000
+      internalID: -501984472182286652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aura-H_84
+      rect:
+        serializedVersion: 2
+        x: 1795
+        y: 4
+        width: 58
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d944adfa68f3f360800000000000000
+      internalID: 7202373367501179346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aura-H_85
+      rect:
+        serializedVersion: 2
+        x: 1859
+        y: 4
+        width: 58
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28554716f75a80460800000000000000
+      internalID: 7208193170120922498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aura-H_86
+      rect:
+        serializedVersion: 2
+        x: 1923
+        y: 4
+        width: 58
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94957583e4f8bc4f0800000000000000
+      internalID: -807394142067402423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aura-H_87
+      rect:
+        serializedVersion: 2
+        x: 1987
+        y: 4
+        width: 58
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c55d310d8d4825080800000000000000
+      internalID: -9200145022025738916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aura-H_88
+      rect:
+        serializedVersion: 2
+        x: 2051
+        y: 4
+        width: 58
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b29ae51c234b6350800000000000000
+      internalID: 6010971984281375412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aura-H_89
+      rect:
+        serializedVersion: 2
+        x: 2115
+        y: 4
+        width: 58
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb69351360f9e41e0800000000000000
+      internalID: -2211655518046153025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aura-H_90
+      rect:
+        serializedVersion: 2
+        x: 2179
+        y: 4
+        width: 58
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad8dbb02482914b10800000000000000
+      internalID: 1964012008692766938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aura-H_91
+      rect:
+        serializedVersion: 2
+        x: 2243
+        y: 4
+        width: 58
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2e07d4296cba2150800000000000000
+      internalID: 5848694225869671978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aura-H_92
+      rect:
+        serializedVersion: 2
+        x: 2307
+        y: 4
+        width: 58
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 184aa390038019890800000000000000
+      internalID: -7453166905915169663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aura-H_93
+      rect:
+        serializedVersion: 2
+        x: 2371
+        y: 4
+        width: 58
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22302e6b0789bc460800000000000000
+      internalID: 7263066433937081122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aura-H_94
+      rect:
+        serializedVersion: 2
+        x: 2435
+        y: 4
+        width: 58
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 797b1d7b4b87a0ba0800000000000000
+      internalID: -6121948025883347049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aura-H_95
+      rect:
+        serializedVersion: 2
+        x: 2499
+        y: 4
+        width: 58
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 049b419c9fa61d490800000000000000
+      internalID: -7723274264910710464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aura-H_96
+      rect:
+        serializedVersion: 2
+        x: 2563
+        y: 4
+        width: 58
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48422c69c6877fbc0800000000000000
+      internalID: -3749395756981541756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aura-H_97
+      rect:
+        serializedVersion: 2
+        x: 2627
+        y: 4
+        width: 58
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68a9ab8e1be4c1dd0800000000000000
+      internalID: -2514047965958858106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aura-H_98
+      rect:
+        serializedVersion: 2
+        x: 2691
+        y: 4
+        width: 58
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 350c1300bddca5980800000000000000
+      internalID: -8549294602124672941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aura-H_99
+      rect:
+        serializedVersion: 2
+        x: 2755
+        y: 4
+        width: 58
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 261b7e2106bf3bf40800000000000000
+      internalID: 5743210339880120674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aura-H_100
+      rect:
+        serializedVersion: 2
+        x: 2819
+        y: 4
+        width: 58
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bcda317dff3726e0800000000000000
+      internalID: -1862449563135451981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aura-H_101
+      rect:
+        serializedVersion: 2
+        x: 2883
+        y: 4
+        width: 58
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd0ad46e39fbf9640800000000000000
+      internalID: 5088996745896894687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aura-H_102
+      rect:
+        serializedVersion: 2
+        x: 2947
+        y: 4
+        width: 94
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72079309ba8e1cb30800000000000000
+      internalID: 4305978542299639847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Aura-H_0: -6383959943796374889
+      Aura-H_1: 7834272294472381298
+      Aura-H_10: 667387217347983628
+      Aura-H_100: -1862449563135451981
+      Aura-H_101: 5088996745896894687
+      Aura-H_102: 4305978542299639847
+      Aura-H_11: -1245723373140113857
+      Aura-H_12: 6476653025635522659
+      Aura-H_13: -1598745623714117634
+      Aura-H_14: -4165282452334666575
+      Aura-H_15: -4743805410296820782
+      Aura-H_16: 3096040565161513787
+      Aura-H_17: 1144608868502477874
+      Aura-H_18: 3886499660130895611
+      Aura-H_19: -7097981931738742503
+      Aura-H_2: -3315161514107815127
+      Aura-H_20: -1037062790425088538
+      Aura-H_21: 7508879086781895827
+      Aura-H_22: 3468977876473880471
+      Aura-H_23: -1858686456255496015
+      Aura-H_24: 6910915016807298691
+      Aura-H_25: -4496911613678584334
+      Aura-H_26: -8884779436651942943
+      Aura-H_27: 2026596131241659252
+      Aura-H_28: 428566929116976836
+      Aura-H_29: 2328859787667845861
+      Aura-H_3: 5750955357869696796
+      Aura-H_30: 1794541450721937700
+      Aura-H_31: -588466618347593185
+      Aura-H_32: 1150898517434361903
+      Aura-H_33: 459034921680818031
+      Aura-H_34: 4866612068149654815
+      Aura-H_35: -7207560648566387139
+      Aura-H_36: 5704302399176485570
+      Aura-H_37: 2257970226273208380
+      Aura-H_38: 6729035489197905191
+      Aura-H_39: 7588482673708941501
+      Aura-H_4: 6763253509483614267
+      Aura-H_40: 2375813514239739158
+      Aura-H_41: -7746952368525079366
+      Aura-H_42: -7033151032289990783
+      Aura-H_43: -8478946066965026622
+      Aura-H_44: -8247555690847997943
+      Aura-H_45: 2364694993978416033
+      Aura-H_46: -4116408844395669693
+      Aura-H_47: -5256487667696408477
+      Aura-H_48: -8595947492563179121
+      Aura-H_49: -2861515644269013771
+      Aura-H_5: -5648306299209954685
+      Aura-H_50: 3063739139246340855
+      Aura-H_51: -836735279585196359
+      Aura-H_52: 7084150232322560220
+      Aura-H_53: -244980123415704568
+      Aura-H_54: -1405369518654191588
+      Aura-H_55: -791929389403251573
+      Aura-H_56: -2124897930147473861
+      Aura-H_57: -5380186388174945354
+      Aura-H_58: 8940500794610694178
+      Aura-H_59: -937781565488879031
+      Aura-H_6: -6967300899023702924
+      Aura-H_60: 8556206232396926733
+      Aura-H_61: -2838418323753783782
+      Aura-H_62: -3466982724767846193
+      Aura-H_63: 5407432276379807278
+      Aura-H_64: -4878912060162445436
+      Aura-H_65: 4369675914497896957
+      Aura-H_66: 1018427968963593165
+      Aura-H_67: -6222737958937653100
+      Aura-H_68: -852431200336932026
+      Aura-H_69: -3826721418911423399
+      Aura-H_7: 7108599481825040108
+      Aura-H_70: 5183929096279392591
+      Aura-H_71: -2216741999427563826
+      Aura-H_72: -2400471034221288508
+      Aura-H_73: -5225763851266497561
+      Aura-H_74: -4070358479238697908
+      Aura-H_75: -409375042924028640
+      Aura-H_76: 7083759012488974984
+      Aura-H_77: 709257528599915489
+      Aura-H_78: 8921798190808124637
+      Aura-H_79: -4531925720106238110
+      Aura-H_8: 2842716277934222620
+      Aura-H_80: -5760604038159204733
+      Aura-H_81: 2967610498194208055
+      Aura-H_82: 534726871716877937
+      Aura-H_83: -501984472182286652
+      Aura-H_84: 7202373367501179346
+      Aura-H_85: 7208193170120922498
+      Aura-H_86: -807394142067402423
+      Aura-H_87: -9200145022025738916
+      Aura-H_88: 6010971984281375412
+      Aura-H_89: -2211655518046153025
+      Aura-H_9: -4335355357488093434
+      Aura-H_90: 1964012008692766938
+      Aura-H_91: 5848694225869671978
+      Aura-H_92: -7453166905915169663
+      Aura-H_93: 7263066433937081122
+      Aura-H_94: -6121948025883347049
+      Aura-H_95: -7723274264910710464
+      Aura-H_96: -3749395756981541756
+      Aura-H_97: -2514047965958858106
+      Aura-H_98: -8549294602124672941
+      Aura-H_99: 5743210339880120674
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,962 @@
+fileFormatVersion: 2
+guid: 650af9860f4e8a94f899874ff43cce37
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6091251748264182589
+    second: MagicBoost_0
+  - first:
+      213: 4294478380819529501
+    second: MagicBoost_1
+  - first:
+      213: -1325653638489217105
+    second: MagicBoost_2
+  - first:
+      213: 2868076472271009935
+    second: MagicBoost_3
+  - first:
+      213: 6889365185872133947
+    second: MagicBoost_4
+  - first:
+      213: -3584727021729913688
+    second: MagicBoost_5
+  - first:
+      213: -3183015297663693276
+    second: MagicBoost_6
+  - first:
+      213: -5377736375712937766
+    second: MagicBoost_7
+  - first:
+      213: 4333635892757296519
+    second: MagicBoost_8
+  - first:
+      213: -5614741256481699271
+    second: MagicBoost_9
+  - first:
+      213: 8601467137278078081
+    second: MagicBoost_10
+  - first:
+      213: 945590910266197285
+    second: MagicBoost_11
+  - first:
+      213: -1310860957205223270
+    second: MagicBoost_12
+  - first:
+      213: 8692487457790668061
+    second: MagicBoost_13
+  - first:
+      213: 3785349995466274220
+    second: MagicBoost_14
+  - first:
+      213: 8595120618632080713
+    second: MagicBoost_15
+  - first:
+      213: 5060057884089572866
+    second: MagicBoost_16
+  - first:
+      213: 2600317978544222878
+    second: MagicBoost_17
+  - first:
+      213: 7286872817262965565
+    second: MagicBoost_18
+  - first:
+      213: 3525659676262587178
+    second: MagicBoost_19
+  - first:
+      213: -4968241274358461112
+    second: MagicBoost_20
+  - first:
+      213: 9058337054920858049
+    second: MagicBoost_21
+  - first:
+      213: 3384445804898978706
+    second: MagicBoost_22
+  - first:
+      213: 5245930050063268364
+    second: MagicBoost_23
+  - first:
+      213: -6051117839378066239
+    second: MagicBoost_24
+  - first:
+      213: -6233542777385137878
+    second: MagicBoost_25
+  - first:
+      213: -1818999326175140083
+    second: MagicBoost_26
+  - first:
+      213: 1119241012101202384
+    second: MagicBoost_27
+  - first:
+      213: 6936022016697657559
+    second: MagicBoost_28
+  - first:
+      213: -4914303568139616299
+    second: MagicBoost_29
+  - first:
+      213: 1829359121800417519
+    second: MagicBoost_30
+  - first:
+      213: 2855106418023350834
+    second: MagicBoost_31
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 64
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: MagicBoost_0
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 12
+        width: 39
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3383c43139788450800000000000000
+      internalID: 6091251748264182589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MagicBoost_1
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 12
+        width: 39
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1fb750955d099b30800000000000000
+      internalID: 4294478380819529501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MagicBoost_2
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 26
+        width: 21
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa765a61a055a9de0800000000000000
+      internalID: -1325653638489217105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MagicBoost_3
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 36
+        width: 20
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f887e561b547dc720800000000000000
+      internalID: 2868076472271009935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MagicBoost_4
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 30
+        width: 22
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3ff9d79221fb9f50800000000000000
+      internalID: 6889365185872133947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MagicBoost_5
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 35
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a46b0534cd704ec0800000000000000
+      internalID: -3584727021729913688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MagicBoost_6
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 34
+        width: 24
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42e0f1c7378a3d3d0800000000000000
+      internalID: -3183015297663693276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MagicBoost_7
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 29
+        width: 23
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad80fed32417e55b0800000000000000
+      internalID: -5377736375712937766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MagicBoost_8
+      rect:
+        serializedVersion: 2
+        x: 529
+        y: 28
+        width: 25
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7857ea542ea242c30800000000000000
+      internalID: 4333635892757296519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MagicBoost_9
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 38
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93a8dad439e6412b0800000000000000
+      internalID: -5614741256481699271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MagicBoost_10
+      rect:
+        serializedVersion: 2
+        x: 596
+        y: 23
+        width: 23
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18ce7a0f9cc8e5770800000000000000
+      internalID: 8601467137278078081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MagicBoost_11
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 20
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52541454ce96f1d00800000000000000
+      internalID: 945590910266197285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MagicBoost_12
+      rect:
+        serializedVersion: 2
+        x: 664
+        y: 17
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a98aad797e2eecde0800000000000000
+      internalID: -1310860957205223270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MagicBoost_13
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 15
+        width: 26
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1da620c94be1a870800000000000000
+      internalID: 8692487457790668061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MagicBoost_14
+      rect:
+        serializedVersion: 2
+        x: 733
+        y: 19
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca53b46e3c3488430800000000000000
+      internalID: 3785349995466274220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MagicBoost_15
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 12
+        width: 39
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94d633be9a0084770800000000000000
+      internalID: 8595120618632080713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MagicBoost_16
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 29
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20ed21416dfe83640800000000000000
+      internalID: 5060057884089572866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MagicBoost_17
+      rect:
+        serializedVersion: 2
+        x: 541
+        y: 24
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e92b036ac6f261420800000000000000
+      internalID: 2600317978544222878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MagicBoost_18
+      rect:
+        serializedVersion: 2
+        x: 546
+        y: 25
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d33b864483c202560800000000000000
+      internalID: 7286872817262965565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MagicBoost_19
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 26
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2bdc8abbc8ade030800000000000000
+      internalID: 3525659676262587178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MagicBoost_20
+      rect:
+        serializedVersion: 2
+        x: 614
+        y: 27
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84d0e6342e24d0bb0800000000000000
+      internalID: -4968241274358461112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MagicBoost_21
+      rect:
+        serializedVersion: 2
+        x: 788
+        y: 23
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c9d05eee8da5bd70800000000000000
+      internalID: 9058337054920858049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MagicBoost_22
+      rect:
+        serializedVersion: 2
+        x: 796
+        y: 22
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29b809a2787f7fe20800000000000000
+      internalID: 3384445804898978706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MagicBoost_23
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 19
+        width: 75
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0a719e16994dc840800000000000000
+      internalID: 5245930050063268364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MagicBoost_24
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 12
+        width: 39
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c457d1a26c160ca0800000000000000
+      internalID: -6051117839378066239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MagicBoost_25
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 12
+        width: 39
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a29c1c5eed10e79a0800000000000000
+      internalID: -6233542777385137878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MagicBoost_26
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 12
+        width: 39
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d07e7a410cd91c6e0800000000000000
+      internalID: -1818999326175140083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MagicBoost_27
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 12
+        width: 39
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d1475045c7588f00800000000000000
+      internalID: 1119241012101202384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MagicBoost_28
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 12
+        width: 20
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d86d8b8643b14060800000000000000
+      internalID: 6936022016697657559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MagicBoost_29
+      rect:
+        serializedVersion: 2
+        x: 481
+        y: 13
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5df7a9e11f2eccbb0800000000000000
+      internalID: -4914303568139616299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MagicBoost_30
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 12
+        width: 35
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe0d88dcd60336910800000000000000
+      internalID: 1829359121800417519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MagicBoost_31
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 17
+        width: 13
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 232483209206f9720800000000000000
+      internalID: 2855106418023350834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      MagicBoost_0: 6091251748264182589
+      MagicBoost_1: 4294478380819529501
+      MagicBoost_10: 8601467137278078081
+      MagicBoost_11: 945590910266197285
+      MagicBoost_12: -1310860957205223270
+      MagicBoost_13: 8692487457790668061
+      MagicBoost_14: 3785349995466274220
+      MagicBoost_15: 8595120618632080713
+      MagicBoost_16: 5060057884089572866
+      MagicBoost_17: 2600317978544222878
+      MagicBoost_18: 7286872817262965565
+      MagicBoost_19: 3525659676262587178
+      MagicBoost_2: -1325653638489217105
+      MagicBoost_20: -4968241274358461112
+      MagicBoost_21: 9058337054920858049
+      MagicBoost_22: 3384445804898978706
+      MagicBoost_23: 5245930050063268364
+      MagicBoost_24: -6051117839378066239
+      MagicBoost_25: -6233542777385137878
+      MagicBoost_26: -1818999326175140083
+      MagicBoost_27: 1119241012101202384
+      MagicBoost_28: 6936022016697657559
+      MagicBoost_29: -4914303568139616299
+      MagicBoost_3: 2868076472271009935
+      MagicBoost_30: 1829359121800417519
+      MagicBoost_31: 2855106418023350834
+      MagicBoost_4: 6889365185872133947
+      MagicBoost_5: -3584727021729913688
+      MagicBoost_6: -3183015297663693276
+      MagicBoost_7: -5377736375712937766
+      MagicBoost_8: 4333635892757296519
+      MagicBoost_9: -5614741256481699271
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

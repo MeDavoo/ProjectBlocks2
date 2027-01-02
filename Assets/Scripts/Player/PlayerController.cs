@@ -52,6 +52,9 @@ public class PlayerController : MonoBehaviour
     [Tooltip("Degrees above horizontal the Builder gets tossed — 0 = straight forward, 90 = straight up.")]
     [SerializeField] private float throwAngle = 45f;
 
+    [Tooltip("Walk speed while charging a throw. 0 = stand still, 0.3 = slow shuffle.")]
+    [SerializeField, Range(0f, 1f)] private float chargeMoveSpeedMultiplier = 0f;
+
     [Header("Death / Respawn")]
     [Tooltip("Any collider with this tag kills the Player on touch and respawns at the last checkpoint.")]
     [SerializeField] private string deathTag = "Death";
@@ -82,6 +85,13 @@ public class PlayerController : MonoBehaviour
     private float _time;
     private bool _movementLocked;
 
+    // short timed freeze (e.g. a hard landing) - separate from the solo-mode lock above
+    private float _frozenUntil;
+    private bool _wasFrozen;
+    private Vector2 _rawMoveInput; // what the player is really holding, even while frozen
+
+    public bool IsFrozen => Time.time < _frozenUntil;
+
     // Throw internals
     private int _facingDirection = 1; // 1 = right, -1 = left
     private float _throwCharge;
@@ -100,6 +110,7 @@ public class PlayerController : MonoBehaviour
 
     // 0-1, how charged the current throw is — handy later for a charge-bar UI.
     public float ThrowChargeRatio => Mathf.Clamp01(_throwCharge / maxChargeTime);
+    public bool IsChargingThrow => IsCarryingBuilder && _throwCharge > 0f;
 
     // Builder carry — useful later for animations (e.g. a "carrying" pose/anim trigger).
     public Transform BuilderCarrySlot => builderCarrySlot;
@@ -131,13 +142,15 @@ public class PlayerController : MonoBehaviour
 
     public void OnMove(InputValue value)
     {
-        if (_movementLocked)
+        _rawMoveInput = value.Get<Vector2>();
+
+        if (_movementLocked || IsFrozen)
         {
             _moveInput = Vector2.zero;
             return;
         }
 
-        _moveInput = value.Get<Vector2>();
+        _moveInput = _rawMoveInput;
     }
 
     public void OnJump(InputValue value)
@@ -149,6 +162,8 @@ public class PlayerController : MonoBehaviour
 
         if (value.isPressed)
         {
+            if (IsFrozen) return;
+
             _jumpToConsume = true;
             _timeJumpWasPressed = _time;
             _jumpHeld = true;
@@ -163,6 +178,12 @@ public class PlayerController : MonoBehaviour
     private void Update()
     {
         _time += Time.deltaTime;
+
+        // freeze just ended: pick the held direction back up without needing a re-press
+        bool frozen = IsFrozen;
+        if (_wasFrozen && !frozen && !_movementLocked) _moveInput = _rawMoveInput;
+        _wasFrozen = frozen;
+
         HandleThrowInput();
     }
 
@@ -213,6 +234,7 @@ public class PlayerController : MonoBehaviour
     private void HandleThrowInput()
     {
         if (_movementLocked || Keyboard.current == null) return;
+        if (IsFrozen) { _throwCharge = 0f; return; }
 
         bool keyHeld = Keyboard.current[throwKey].isPressed;
         bool keyReleased = Keyboard.current[throwKey].wasReleasedThisFrame;
@@ -324,8 +346,7 @@ public class PlayerController : MonoBehaviour
 
         _onWall = !_grounded &&
           _frameVelocity.y < 0f &&
-          (wallLeft || wallRight) && 
-          IsCarryingBuilder;
+          (wallLeft || wallRight);
 
         if (wallLeft)
             _wallDirection = -1;
@@ -396,6 +417,9 @@ public class PlayerController : MonoBehaviour
         if (_sprinting)
             targetSpeed *= sprintMultiplier;
 
+        if (IsChargingThrow && _grounded)
+            targetSpeed *= chargeMoveSpeedMultiplier;
+
         if (moveX == 0f)
         {
             float decel = _grounded ? groundDeceleration : airDeceleration;
@@ -455,6 +479,20 @@ public class PlayerController : MonoBehaviour
     }
 
     // ── Freeze Inputs ───────────────────────────────────────────────────────────
+    // Blocks move, jump and throw for a set time, then gives control back on its own.
+    public void Freeze(float seconds)
+    {
+        if (seconds <= 0f) return;
+
+        _frozenUntil = Mathf.Max(_frozenUntil, Time.time + seconds);
+
+        _moveInput = Vector2.zero;
+        _jumpToConsume = false;
+        _bufferedJumpUsable = false;
+        _jumpHeld = false;
+        _throwCharge = 0f;
+    }
+
     public void SetMovementLocked(bool locked)
     {
         // In real co-op, movement never locks — each player always controls

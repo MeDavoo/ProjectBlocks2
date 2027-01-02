@@ -19,6 +19,12 @@ public class GameManager : MonoBehaviour
     // Mirrors isMultiplayer so other scripts can check it without a reference to this object.
     public static bool IsMultiplayer { get; private set; }
 
+    public static GameManager Instance { get; private set; }
+
+    // true when the Builder's controls should be live: always in co-op, only while focused in solo
+    public static bool BuilderCanBuild =>
+        IsMultiplayer || (Instance != null && Instance.CurrentFocus == Focus.Builder);
+
     [Header("Cameras")]
     [SerializeField] private CinemachineCamera playerCamera;
     [SerializeField] private CinemachineCamera builderCamera;
@@ -45,6 +51,7 @@ public class GameManager : MonoBehaviour
 
     private void Awake()
     {
+        Instance = this;
         IsMultiplayer = isMultiplayer;
     }
 
